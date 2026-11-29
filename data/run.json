@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T16:11:02+00:00",
+ "at": "2026-11-29T18:11:02+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
+   "cards": 21,
    "new": 0,
    "new_check": 0
   },
@@ -89,26 +89,7 @@
    "nav_hints": [
     "Louer",
     "Acheter",
-    "Nouvelles constructions",
-    "Services",
-    "Notre régie",
-    "Contact",
-    "Espace personnel",
-    "Contact",
-    "TYPE DE BIENS",
-    "TYPE DE BIENS",
-    "PIÈCES & SURFACES",
-    "PIÈCES & SURFACES",
-    "PRIX",
-    "PRIX",
-    "LOCALITÉS",
-    "LOCALITÉS",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "Close"
+    "N"
    ],
    "cards": 28,
    "new": 0,
@@ -2837,8 +2818,8 @@
    "http": 202,
    "url": "https://www.immobilier.ch/fr/carte/agence/gerard-baezner-cie-17/louer/page-1?gr=1&clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/thonex/5-pieces-3eme-etage-thonex-1596706",
-   "title": "Appartement 5 pces 145 m2 à louer à Thônex | CHF 3'500.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/geneve/5-pieces-traversant-coeur-champel-1602897",
+   "title": "Appartement 5 pces 159 m2 à louer à Genève | CHF 5'400.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2933,8 +2914,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
-   "new_check": 0
+   "new": 3,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2952,7 +2933,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a622e99d2c325861 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6239a2909a6a364 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
