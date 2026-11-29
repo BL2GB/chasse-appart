@@ -1,0 +1,37 @@
+{
+ "at": "2026-11-29T12:09:33+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "2831d0a49e050e36",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/n20-immobilier-sarl-2874/bel-appartement-familial-5-pieces-1622086",
+   "text": "1 2 3 NEW CHF 3'000.-/mois (+310.- charges) Appartement 5 pièces 1203 Genève, Contactez l'agence pour l'adresse 103 m25",
+   "pre": "check",
+   "weak": false,
+   "detail": "Pour visiter Contactez N20 Immobilier 076.../ Appeler pour visiter Inf.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 5 pièces CHF 3'000.-/mois (+310.- charges) 1203 Genève, Demander l'adresse exacte 103 m² • 5 pièces Votre garantie de loyer Bel appartement familial de 5 pièces Description du bien Spacieux appartement offrant un vaste séjour lumineux, une cuisine entièrement équipée et agencée, trois belles chambres, deux salles de bains ainsi que de nombreux espaces de rangement. Un grand balcon et une cave complètent ce bien. Informations complémentaires 4ème étage Disponible dès le 15.12.2026 Référence WW.1203 Équipements Ascenseur Adapté aux enfants Vue Balcon Accessibilité handicapés Animaux admis Garantie de loyer flexible, avec ou sans dépôt bancaire Prévoyez votre garantie de loyer et économisez 20% DÉBUT DE VOTRE BAIL MONTANT (ESTIMÉ) DE LA GARANTIE DE LOYER i CHF VOTRE PRIME 2026 CHF CHF PRIME ANNUELLE DÈS 2027 CHF Obtenir ma remise de 20% Localisation Bien proposé par N20 Immobilier Sàrl N20 Immobilier Sàrl Cours des Bastions 13 Genève Site internet de N20 Immobilier Sàrl Tous les objets résidentiels à louer Pour visiter Contactez N20 Immobilier 076.../ Appeler pour visiter Inf.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "d82418d84efaa4e4",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "516 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "0ff679a2a2d866e3",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "516 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
