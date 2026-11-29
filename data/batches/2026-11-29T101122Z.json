@@ -1,0 +1,17 @@
+{
+ "at": "2026-11-29T10:11:22+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "eaac92757dc112fe",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1205-genf/86590905/",
+   "text": "Priority Location 1’170 CHF Appartement 4 pièces 1205 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  }
+ ]
+}
