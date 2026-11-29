@@ -1,0 +1,90 @@
+{
+ "at": "2026-11-29T08:11:02+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "f6918e7f111a6a72",
+   "source_id": "regimo",
+   "source": "Régimo Genève",
+   "kind": "regie",
+   "href": "https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/arcade-situee-entre-cornavin-et-les-nations",
+   "text": "Arcade située entre Cornavin et les Nations Rue Richard-Wagner 1, 1202 Genève Commerce 117 m² CHF/mois 6'000 .–",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "b2234685c2b4cfd0",
+   "source_id": "bernard-nicod",
+   "source": "Bernard Nicod",
+   "kind": "regie",
+   "href": "https://www.bernard-nicod.ch/fr/annonces/duplex-renove-avec-terrasse-8969",
+   "text": "Yverdon-Les-Bains 3.5 pièces Duplex rénové avec terrasse CHF 1'914.-",
+   "pre": "check",
+   "weak": false,
+   "detail": "Précédent Duplex rénové avec terrasse — ref 023025.01.210013 Partager sur LinkedIn Partager par email Copier le lien Photos Voir tout Détails Nature de l'offre Location Étage 1er Surface habitable 80 m2 Nombre de pièces 3.5 Disponibilité Available from 2026-10-16 Référence 023025.01.210013 Loyer net CHF 1'914.- Charges CHF 300.- Emplacement 1400 Yverdon-les-Bains, Chemin de Sous-Bois 9A Géolocalisation Description Object description Logement en duplex de 3.5 pièces au 1er étage comprenant Au premier niveau : Hall avec armoire murale Cuisine agencée ouverte Séjour / salle à manger Terrasse WC séparé Au second niveau : 2 chambres Hall avec armoires murales Salle-de-douche/WC avec colonne de lavage Places de parc intérieures CHF 100.-/place Disponible de suite ou à convenir Contacter Image Image Justine Fahrni +41 24 424 24 23 justine.fahrni@bernard-nicod.ch Yverdon-les-Bains Contacter Garantie de loyer sans dépôt bancaire Calculez votre prime Biens à proximité Appartement Yverdon-Les-Bains 3.5 pièces Appartement rénové avec balcon CHF 1'879.- Appartement Adresse Yverdon-Les-Bains 1.5 pièces Studio neuf de 1.5 pièces CHF 360'000.- Appartement Yverdon-Les-Bains 3 pièces Appartement de 3 pièces à Yverdon-les-Bains CHF 1'780.- Appartement Yverdon-Les-Bains 3.5 pièces Appartement de 3.5 pièces à Yverdon-les-Bains CHF 1'710.- Appartement Adresse Yverdon-Les-Bains 3.5 pièces Spacieux appartement de 3,5 pièces avec balcon au cœur d’Yverdon-les-Bains CHF 1'990.- Appartement Yverdon-Les-Bains 3 pièces Appartement de 3 pièces entièrement rénové à Yverdon-les-Bains CHF 1'500.- Appartement Adresse Yverdon-Les-Bains 4.5 pièces Nouvelle promotion : Appartement de 4.5 pièces avec balcons et terrasse CHF 1'045'000.- Appartement Adresse Yverdon-Les-Bains 2.5 pièces Nouvelle promotion : Appartement de 2.5 pièces avec balcon et terrasse CHF 541'000.- Appartement Adresse Yverdon-Les-Bains 2.5 pièces Nouvelle promotion : Appartement de 2.5 pièces avec balcon et terrasse CHF 551'000.- Appartement Adresse Yverdon-Les-Bains 2.5 pièces Nouvelle promotion : Appartement de 2.5 pièces avec terrasse CHF 613'000.-"
+  },
+  {
+   "hash": "7715bbf702203148",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/zimmermann-immobilier-772/4-pieces-aux-acacias-1608074",
+   "text": "123456 CHF 2'392.-/mois (+425.- charges) Appartement 4 piècesCarouge GE, Rue Caroline82 m24",
+   "pre": "check",
+   "weak": true
+  },
+  {
+   "hash": "96d21a19b1ea16d3",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/agences/geneve/geneve/zimmermann-immobilier-772",
+   "text": "123456 CHF 2'392.-/mois (+425.- charges) Appartement 4 piècesCarouge GE, Rue Caroline82 m24",
+   "pre": "check",
+   "weak": false,
+   "detail": "2107 2178 + – © MapTiler © OpenStreetMap contributors Accueil / Agences Zimmermann Immobilier Contacter l'agence Zimmermann Immobilier Rue de Richemont 19 1202 Genève Téléphone: 058 201 ... https://zimmo.ch/ ...eve@zimmo.ch Afficher tous les objets résidentiels en vente ou à louer Afficher tous les objets commerciaux en vente ou à louer Remplissez le formulaire pour que nous prenions contact avec vous Civilité * Nom * Prénom * Adresse * NPA * Ville * E-mail * Confirmer l'e-mail * Téléphone * Saisissez votre demande * Je souhaite recevoir la newsletter d'immobilier.ch Envoyer"
+  },
+  {
+   "hash": "0e5a1113f90c91a9",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1202-genf/86590382/",
+   "text": "Priority Location 900 CHF Appartement 2 pièces 1202 Genf",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "2963a1a5cc6f1c42",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/chemin-de-grange-canal-23-1208-genf/86590381/",
+   "text": "Priority Location 2’655 CHF Appartement 4 pièces 1208 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "9b545c42be1625d6",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/chantepoulet-1201-genf/86590380/",
+   "text": "Priority Location 3’360 CHF Appartement 4 pièces 1201 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": "Recherche Publier une annonce Business A propos de nous Se connecter Français Priority Appartement 3 ½ pièces à louer à Genf Chantepoulet, 1201 Genf - CHF 3’595 Favorites Partager Loyer Loyer brut (charges incluses): CHF 3’595 par mois Détails Référence: ..1073796061 Nombre de pièces: 3 ½ Surface: 67 m² Disponibilité: Sur demande Votre assurance ménage: Calculer la prime Nouveau logement? Protégez-le avec l’assurance ménage de la Mobilière. Extrait du registre des poursuites: Commander maintenant Livré directement par e-mail en 2 jours maximum. Environnement Description Reprise de bail - centre Genève Plein centre de Genève, entre le lac et la gare à deux minutes. Aperçu sur le lac. Spacieux appartement 4 pièces idéalement situé, immeuble rénové en 2025, avec triple vitrage. Grand séjour lumineux 2 chambres Cuisine séparée, et équipée WC + Salle de bains Cave incluse Parking Cornavin accessible en tant que résident (tarif préférentiel) Loyer mensuel : CHF 3360.- charges comprises Disponible Mai/Juin à convenir (Reprise de bail) Emplacement central : proche transports, commerces et restaurants. Visites possibles - Dossier complet requis (3 fiches de salaire, attestation de poursuites, pièce d'identité). Dossiers complets prioritaires. Premier contact via anibis svp Contacter l'annonceur Message Encore 13 jours avant de pouvoir écrire à cet annonceur. Avec Flatfox Priority, vous pouvez le faire tout de suite. Toujours accompagné dans vos affaires juridiques Assurance protection juridique avec consultation gratuite et prise en charge des frais de justice. Découvrez tous les avantages Inscrivez-vous pour annonces à Genève Être averti instantanément lorsque des annonces similaires à Genève arrivent. Créer une alerte e-mail Annonces similaires autour de Genève Location 2’780 CHF Appartement en attique 4 pièces Rue Jean-Dassier 20 1201 Genève Location 3’950 CHF Appartement 4 pièces Rue du Mont-Blanc 9 1201 Genève Location 2’977 CHF Appartement 4 ½ pièces Place Cornavin 14-20 1201 Genève Afficher plus... Flatfox AG A propos de nous Contact Impression CGV Politique des Données Paramètres de Confidentialité Nos Produits Business Rechercher un appartement Publier une annonce gratuitement Commander extrait du registre des poursuites Résiliation du bail à loyer Assurance responsabilité civile privée Publicité Explorer FAQ Postes vacants Blog ImmoScout24 Sur les Réseaux Sociaux Langue English Deutsch Italiano Français © Flatfox – Made in Switzerland with ♥"
+  },
+  {
+   "hash": "5e15495939989de7",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/jonction-1205-genf/86590376/",
+   "text": "Priority Location 1’000 CHF Appartement 2 pièces 1205 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
