@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T12:11:06+00:00",
+ "at": "2026-11-30T13:56:39+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,15 +14,15 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 30,
-   "new": 1,
+   "cards": 20,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -43,9 +43,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 97,
-   "new": 5,
-   "new_check": 2
+   "cards": 96,
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "comptoir-immo",
@@ -73,21 +73,37 @@
    "id": "moser-vernet",
    "name": "Moser Vernet",
    "niveau": 1,
-   "status": "ok",
+   "status": "partial",
    "robots": "ok",
    "http": 200,
    "url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "resolved_url": null,
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
-   "pages": 2,
-   "end": "incremental",
+   "pages": 1,
+   "end": "error",
    "more_capped": null,
-   "stopped_early": true,
-   "error": null,
+   "stopped_early": null,
+   "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": null,
-   "cards": 29,
+   "nav_hints": [
+    "Louer",
+    "Acheter",
+    "Nouvelles constructions",
+    "Services",
+    "Notre régie",
+    "Contact",
+    "Espace personnel",
+    "Contact",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS"
+   ],
+   "cards": 28,
    "new": 0,
    "new_check": 0
   },
@@ -145,13 +161,13 @@
     "Ecran suivant",
     "Ecran précédent",
     "Ecran suivant",
-    "Ecran précédent",
-    "Ecran suivant",
     "Précédent",
-    "Suivant"
+    "Suivant",
+    "Louer",
+    "Acheter"
    ],
    "cards": 20,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -410,6 +426,10 @@
     "Salon",
     "Surface du terrain",
     "Surface du terrain",
+    "CHF 115.-",
+    "CHF 115.-",
+    "CHF 115.-",
+    "Rive Droite (campagne) | Vernier",
     "CHF 315.-",
     "CHF 315.-",
     "CHF 315.-",
@@ -421,15 +441,11 @@
     "4  2  1  102 m2",
     "4  2  1  102 m2",
     "4",
-    "4",
-    "2",
-    "2",
-    "1",
-    "1"
+    "4"
    ],
-   "cards": 32,
-   "new": 0,
-   "new_check": 0
+   "cards": 31,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "fm-management",
@@ -591,7 +607,7 @@
     "Zoom out"
    ],
    "cards": 36,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1435,7 +1451,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 35,
+   "cards": 34,
    "new": 0,
    "new_check": 0
   },
@@ -1448,18 +1464,18 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C61&fake_maxi_interval_etage=61&p=2",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
-   "pages": 2,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C61&fake_maxi_interval_etage=61&p=3",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
-   "new_check": 0
+   "cards": 33,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "cgi",
@@ -1499,7 +1515,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "Louer Prestige Acheter Nos prestations A propos Nos actualités Contact Votre espace FR|EN Acheter Louer + 0 km + 2 km + 5 km + 10 km + 15 km + 20 km + 30 km + 40 km Tous types de biens et surtout le vôtre Bienvenue sur le site de GEROFINANCE - RÉGIE DU RHÔNE. Présents sur le marché depuis 1886 et leaders immobiliers en Suisse romande, nous gérons plus de 2'006 immeubles pour un état locatif de 864 millions. Pionniers et instigateurs de la gestion de copropriétés en Suisse, nous administrons 481 PPE représentant environ 13'910 lots. Services & Prestations Copropriétés Mises en valeur Achat - Vente GERANCE A la une Au22 En savoir plus LES ACACIAS En savoir plus Velâdzo En savoir plus VOIR TOUS NOS PROJETS NEUFS A LOUER Gerofinance I Régie du Rhône @gerofinance 707 Posts 4.1K Followers 590 Following Follow Dernières actualités Gestion locative : définition, missions et conseils... Marché immobilier , Conseils , 30 oct. 2026 Plateforme Climat de l'économie Genève x Gerofinance... Actualité , Médias , 21 oct. 2026 Le Grand Tour de Gerofinance - Régie du Rhône Actualité , Médias , 20 oct. 2026 Appartement PPE : tout ce qu’il faut savoir sur la... Marché immobilier , Conseils , 24 août 2026 Copropriété : fonctionnement, règles et rôle de la... Marché immobilier , Conseils , 02 juil. 2026 Gérance Lausanne (Pully) Marché immobilier , Conseils , 27 mai 2026 Liste des régies à Genève Actualités , Médias , 18 mai 2026 Copropriété à Genève : fonctionnement, obligations... Marché immobil",
+   "page_excerpt": "Louer Prestige Acheter Nos prestations A propos Nos actualités Contact Votre espace FR|EN Acheter Louer + 0 km + 2 km + 5 km + 10 km + 15 km + 20 km + 30 km + 40 km Tous types de biens et surtout le vôtre Bienvenue sur le site de GEROFINANCE - RÉGIE DU RHÔNE. Présents sur le marché depuis 1886 et leaders immobiliers en Suisse romande, nous gérons plus de 2'006 immeubles pour un état locatif de 864 millions. Pionniers et instigateurs de la gestion de copropriétés en Suisse, nous administrons 481 PPE représentant environ 13'910 lots. Services & Prestations Copropriétés Mises en valeur Achat - Vente GERANCE A la une Au22 En savoir plus LES ACACIAS En savoir plus Velâdzo En savoir plus VOIR TOUS NOS PROJETS NEUFS A LOUER Gerofinance I Régie du Rhône @gerofinance 708 Posts 4.1K Followers 590 Following Follow Dernières actualités Gestion locative : définition, missions et conseils... Marché immobilier , Conseils , 30 oct. 2026 Plateforme Climat de l'économie Genève x Gerofinance... Actualité , Médias , 21 oct. 2026 Le Grand Tour de Gerofinance - Régie du Rhône Actualité , Médias , 20 oct. 2026 Appartement PPE : tout ce qu’il faut savoir sur la... Marché immobilier , Conseils , 24 août 2026 Copropriété : fonctionnement, règles et rôle de la... Marché immobilier , Conseils , 02 juil. 2026 Gérance Lausanne (Pully) Marché immobilier , Conseils , 27 mai 2026 Liste des régies à Genève Actualités , Médias , 18 mai 2026 Copropriété à Genève : fonctionnement, obligations... Marché immobil",
    "nav_hints": [
     "open/close navigation",
     "Louer",
@@ -2836,17 +2852,17 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/for-u-relocation-sarl-810/divers-appartements-meubles-residence-carouge-286438",
-   "title": "Appartement meublé 2 pces à louer à Carouge GE | CHF 2'500.-/mois",
-   "pages": 3,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-2?t=rent&c=1&p=c9611&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Carouge GE (GE)",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 42,
-   "new": 1,
+   "cards": 40,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2910,7 +2926,7 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 5,
+   "new": 1,
    "new_check": 1
   },
   {
@@ -2929,7 +2945,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a629c869b9d3fa1b Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a62a62c3d9aaa21b Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
