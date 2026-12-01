@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T16:15:45+00:00",
+ "at": "2026-12-01T18:11:07+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -56,17 +56,17 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
+   "cards": 72,
+   "new": 2,
    "new_check": 0
   },
   {
@@ -129,8 +129,8 @@
     "2"
    ],
    "cards": 41,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bory",
@@ -599,7 +599,7 @@
    "nav_hints": null,
    "cards": 49,
    "new": 1,
-   "new_check": 1
+   "new_check": 0
   },
   {
    "id": "vpi",
@@ -809,17 +809,17 @@
    "http": 200,
    "url": "https://regieducentre.ch/locations/",
    "resolved_url": null,
-   "final_url": "https://regieducentre.ch/locations/page/3/",
+   "final_url": "https://regieducentre.ch/locations/page/2/",
    "title": "Régie du Centre - Locations",
-   "pages": 3,
-   "end": "empty",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 5,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1447,16 +1447,16 @@
    "resolved_url": null,
    "final_url": "https://www.bernard-nicod.ch/fr/recherche/residentiel/location",
    "title": "Appartements et maisons à louer en Suisse romande",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
-   "new": 0,
-   "new_check": 0
+   "cards": 35,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "naef",
@@ -1476,7 +1476,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
+   "cards": 34,
    "new": 0,
    "new_check": 0
   },
@@ -1511,18 +1511,18 @@
    "http": 200,
    "url": "https://www.gerances.ch/a-louer",
    "resolved_url": null,
-   "final_url": "https://www.gerances.ch/a-louer/page/2",
-   "title": "À Louer – Page 2 – GPF Gestion de Patrimoine Foncier SA | Votre agence immobilière à Genève",
-   "pages": 2,
+   "final_url": "https://www.gerances.ch/a-louer/page/3",
+   "title": "À Louer – Page 3 – GPF Gestion de Patrimoine Foncier SA | Votre agence immobilière à Genève",
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
-   "new": 0,
-   "new_check": 0
+   "cards": 36,
+   "new": 5,
+   "new_check": 5
   },
   {
    "id": "dunand",
@@ -1647,8 +1647,8 @@
     "Vendre"
    ],
    "cards": 7,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "psp",
@@ -2396,7 +2396,7 @@
    "http": 200,
    "url": "https://www.c-re.ch",
    "resolved_url": "https://c-re.ch/a-louer/",
-   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40#",
+   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40&show_map=false&paged=1&listing_type=rent#",
    "title": "À louer - Classicus",
    "pages": 1,
    "end": "same",
@@ -2443,7 +2443,7 @@
     "LISTE CARTE",
     "LISTE",
     "CARTE",
-    "Le plus proche",
+    "6 annonces trouvées",
     "Le plus proche"
    ],
    "cards": 6,
@@ -2899,18 +2899,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-7?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 7 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 7,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-6?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 6 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 6,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 186,
-   "new": 5,
-   "new_check": 3
+   "cards": 161,
+   "new": 6,
+   "new_check": 2
   },
   {
    "id": "flatfox",
@@ -2951,8 +2951,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 3,
-   "new_check": 1
+   "new": 10,
+   "new_check": 4
   },
   {
    "id": "homegate",
@@ -2970,7 +2970,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6336bc699f5a218 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a634158e7eebf063 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
