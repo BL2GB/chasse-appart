@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T10:11:07+00:00",
+ "at": "2026-12-01T12:11:22+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 23,
+   "cards": 21,
    "new": 0,
    "new_check": 0
   },
@@ -34,17 +34,17 @@
    "http": 200,
    "url": "https://www.rosset.ch/louer",
    "resolved_url": null,
-   "final_url": "https://www.rosset.ch/louer?page=2",
+   "final_url": "https://www.rosset.ch/louer?page=3",
    "title": "Biens à louer | Rosset",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
+   "cards": 73,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -109,7 +109,7 @@
     "+ DE CRITÈRES",
     "+ DE CRITÈRES",
     "Close",
-    "42 Appartements en location à Genève",
+    "43 Appartements en location à Genève",
     "AFFICHER LA LISTE",
     "AFFICHER LA LISTE",
     "3",
@@ -128,9 +128,9 @@
     "m2",
     "2"
    ],
-   "cards": 38,
-   "new": 5,
-   "new_check": 5
+   "cards": 39,
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "bory",
@@ -217,8 +217,8 @@
     "J'ai compris"
    ],
    "cards": 36,
-   "new": 2,
-   "new_check": 2
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "daudin",
@@ -484,15 +484,15 @@
    "final_url": "https://fm-management.ch/rental-listings/page/2/",
    "title": "Biens à la location - Page 2 sur 2 - FM Management",
    "pages": 2,
-   "end": "no_next",
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 31,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "besuchet",
@@ -766,7 +766,7 @@
     "Pièces",
     "Surface",
     "Prix",
-    "Précédent12345Suivant",
+    "Précédent123456Suivant",
     "Précédent",
     "Précédent",
     "1",
@@ -784,21 +784,21 @@
     "5",
     "5",
     "5",
+    "6",
+    "6",
+    "6",
     "Suivant",
     "Suivant",
+    "Page dot 1",
     "Page dot 1",
     "Page dot 2",
     "Page dot 3",
     "Page dot 4",
-    "Page dot 5",
-    "Page dot 6",
-    "Page dot 7",
-    "Page dot 8",
-    "Page dot 9"
+    "Page dot 1"
    ],
-   "cards": 52,
-   "new": 0,
-   "new_check": 0
+   "cards": 53,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "regie-centre",
@@ -1164,9 +1164,9 @@
     "Notre régie",
     "Nos valeurs"
    ],
-   "cards": 22,
-   "new": 0,
-   "new_check": 0
+   "cards": 23,
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "bersier",
@@ -2899,18 +2899,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-6?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 6 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 6,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-8?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 8 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 8,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 152,
-   "new": 5,
-   "new_check": 0
+   "cards": 211,
+   "new": 9,
+   "new_check": 5
   },
   {
    "id": "flatfox",
@@ -2951,8 +2951,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
-   "new_check": 0
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2970,7 +2970,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63155b229595f7f Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63205aa0c3d072c Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
