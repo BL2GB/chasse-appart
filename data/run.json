@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T12:11:01+00:00",
+ "at": "2026-12-02T14:12:09+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
+   "cards": 21,
    "new": 0,
    "new_check": 0
   },
@@ -34,18 +34,18 @@
    "http": 200,
    "url": "https://www.rosset.ch/louer",
    "resolved_url": null,
-   "final_url": "https://www.rosset.ch/louer?page=3",
+   "final_url": "https://www.rosset.ch/louer?page=2",
    "title": "Biens à louer | Rosset",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 73,
-   "new": 1,
-   "new_check": 1
+   "cards": 48,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "comptoir-immo",
@@ -90,18 +90,7 @@
     "Louer",
     "Acheter",
     "Nouvelles constructions",
-    "Services",
-    "Notre régie",
-    "Contact",
-    "Espace personnel",
-    "Contact",
-    "TYPE DE BIENS",
-    "TYPE DE BIENS",
-    "TYPE DE BIENS",
-    "TYPE DE BIENS",
-    "TYPE DE BIENS",
-    "TYPE DE BIENS",
-    "TYPE DE BIENS"
+    "Services"
    ],
    "cards": 45,
    "new": 5,
@@ -159,16 +148,16 @@
     "Ecran suivant",
     "Ecran précédent",
     "Ecran suivant",
-    "Ecran précédent",
-    "Ecran suivant",
     "Précédent",
     "Suivant",
     "Louer",
-    "Acheter"
+    "Acheter",
+    "Vendre",
+    "Gérance"
    ],
    "cards": 20,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "burger",
@@ -191,7 +180,7 @@
     "Plus d’informations",
     "J'ai compris"
    ],
-   "cards": 30,
+   "cards": 36,
    "new": 0,
    "new_check": 0
   },
@@ -255,7 +244,7 @@
     "Mise en valeur & financement"
    ],
    "cards": 21,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -517,12 +506,12 @@
     "Galerie\nListe",
     "Galerie\nListe",
     "Galerie\nListe",
-    "CHF 4'600.-",
-    "CHF 4'600.-",
-    "CHF 4'600.-",
-    "Genève | Genève",
-    "5  3  2",
-    "5  3  2",
+    "CHF 4'100.-",
+    "CHF 4'100.-",
+    "CHF 4'100.-",
+    "Genève | Vieille ville",
+    "5  3  2  100 m2",
+    "5  3  2  100 m2",
     "5",
     "5",
     "3",
@@ -573,8 +562,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 49,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "vpi",
@@ -606,9 +595,9 @@
     "Zoom in",
     "Zoom out"
    ],
-   "cards": 38,
-   "new": 1,
-   "new_check": 1
+   "cards": 37,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "regisseurs-leman",
@@ -881,9 +870,9 @@
     "+",
     "−"
    ],
-   "cards": 28,
-   "new": 0,
-   "new_check": 0
+   "cards": 29,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "nettilac-nm",
@@ -1077,8 +1066,8 @@
     "m2"
    ],
    "cards": 3,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "pilet-renaud",
@@ -1140,7 +1129,7 @@
     "Nos valeurs"
    ],
    "cards": 25,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1515,7 +1504,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "Louer Prestige Acheter Nos prestations A propos Nos actualités Contact Votre espace FR|EN Acheter Louer + 0 km + 2 km + 5 km + 10 km + 15 km + 20 km + 30 km + 40 km Tous types de biens et surtout le vôtre Bienvenue sur le site de GEROFINANCE - RÉGIE DU RHÔNE. Présents sur le marché depuis 1886 et leaders immobiliers en Suisse romande, nous gérons plus de 2'006 immeubles pour un état locatif de 864 millions. Pionniers et instigateurs de la gestion de copropriétés en Suisse, nous administrons 481 PPE représentant environ 13'910 lots. Services & Prestations Copropriétés Mises en valeur Achat - Vente GERANCE A la une Au22 En savoir plus LES ACACIAS En savoir plus Velâdzo En savoir plus VOIR TOUS NOS PROJETS NEUFS A LOUER Gerofinance I Régie du Rhône @gerofinance 708 Posts 4.1K Followers 590 Following Follow Dernières actualités Gestion locative : définition, missions et conseils... Marché immobilier , Conseils , 30 oct. 2026 Plateforme Climat de l'économie Genève x Gerofinance... Actualité , Médias , 21 oct. 2026 Le Grand Tour de Gerofinance - Régie du Rhône Actualité , Médias , 20 oct. 2026 Appartement PPE : tout ce qu’il faut savoir sur la... Marché immobilier , Conseils , 24 août 2026 Copropriété : fonctionnement, règles et rôle de la... Marché immobilier , Conseils , 02 juil. 2026 Gérance Lausanne (Pully) Marché immobilier , Conseils , 27 mai 2026 Liste des régies à Genève Actualités , Médias , 18 mai 2026 Copropriété à Genève : fonctionnement, obligations... Marché immobil",
+   "page_excerpt": "Louer Prestige Acheter Nos prestations A propos Nos actualités Contact Votre espace FR|EN Acheter Louer + 0 km + 2 km + 5 km + 10 km + 15 km + 20 km + 30 km + 40 km Tous types de biens et surtout le vôtre Bienvenue sur le site de GEROFINANCE - RÉGIE DU RHÔNE. Présents sur le marché depuis 1886 et leaders immobiliers en Suisse romande, nous gérons plus de 2'006 immeubles pour un état locatif de 864 millions. Pionniers et instigateurs de la gestion de copropriétés en Suisse, nous administrons 481 PPE représentant environ 13'910 lots. Services & Prestations Copropriétés Mises en valeur Achat - Vente GERANCE A la une Au22 En savoir plus LES ACACIAS En savoir plus Velâdzo En savoir plus VOIR TOUS NOS PROJETS NEUFS A LOUER Gerofinance I Régie du Rhône @gerofinance 711 Posts 4.1K Followers 590 Following Follow Dernières actualités Gestion locative : définition, missions et conseils... Marché immobilier , Conseils , 30 oct. 2026 Plateforme Climat de l'économie Genève x Gerofinance... Actualité , Médias , 21 oct. 2026 Le Grand Tour de Gerofinance - Régie du Rhône Actualité , Médias , 20 oct. 2026 Appartement PPE : tout ce qu’il faut savoir sur la... Marché immobilier , Conseils , 24 août 2026 Copropriété : fonctionnement, règles et rôle de la... Marché immobilier , Conseils , 02 juil. 2026 Gérance Lausanne (Pully) Marché immobilier , Conseils , 27 mai 2026 Liste des régies à Genève Actualités , Médias , 18 mai 2026 Copropriété à Genève : fonctionnement, obligations... Marché immobil",
    "nav_hints": [
     "open/close navigation",
     "Louer",
@@ -1622,8 +1611,8 @@
     "Vendre"
    ],
    "cards": 6,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "psp",
@@ -2884,8 +2873,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 186,
-   "new": 14,
-   "new_check": 5
+   "new": 7,
+   "new_check": 7
   },
   {
    "id": "flatfox",
@@ -2945,7 +2934,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63a4364aca0495d Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63af412dd0eacf4 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
