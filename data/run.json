@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T10:10:59+00:00",
+ "at": "2026-12-02T12:11:01+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 20,
+   "cards": 24,
    "new": 0,
    "new_check": 0
   },
@@ -34,18 +34,18 @@
    "http": 200,
    "url": "https://www.rosset.ch/louer",
    "resolved_url": null,
-   "final_url": "https://www.rosset.ch/louer?page=2",
+   "final_url": "https://www.rosset.ch/louer?page=3",
    "title": "Biens à louer | Rosset",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
-   "new_check": 0
+   "cards": 73,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "comptoir-immo",
@@ -73,7 +73,7 @@
    "id": "moser-vernet",
    "name": "Moser Vernet",
    "niveau": 1,
-   "status": "ok",
+   "status": "partial",
    "robots": "ok",
    "http": 200,
    "url": "https://www.moservernet.ch/louer/appartements-geneve/",
@@ -81,10 +81,10 @@
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
    "pages": 1,
-   "end": "same",
+   "end": "error",
    "more_capped": null,
    "stopped_early": null,
-   "error": null,
+   "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
    "nav_hints": [
     "Louer",
@@ -95,42 +95,17 @@
     "Contact",
     "Espace personnel",
     "Contact",
-    "APPARTEMENTS",
-    "APPARTEMENTS",
-    "APPARTEMENTS",
-    "PIÈCES & SURFACES",
-    "PIÈCES & SURFACES",
-    "PRIX",
-    "PRIX",
-    "LOCALITÉS",
-    "LOCALITÉS",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "Close",
-    "44 Appartements en location à Genève",
-    "PRIX CROISSANT",
-    "PRIX CROISSANT",
-    "PRIX CROISSANT",
-    "AFFICHER LA LISTE",
-    "AFFICHER LA LISTE",
-    "3",
-    "3",
-    "3",
-    "3",
-    "3",
-    "Slide suivante",
-    "CHF 1’250.- / mois",
-    "Rue Faller 9",
-    "Servette",
-    "35\nm2\n2p",
-    "35\nm2"
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS"
    ],
-   "cards": 40,
-   "new": 0,
-   "new_check": 0
+   "cards": 45,
+   "new": 5,
+   "new_check": 5
   },
   {
    "id": "bory",
@@ -216,8 +191,8 @@
     "Plus d’informations",
     "J'ai compris"
    ],
-   "cards": 36,
-   "new": 1,
+   "cards": 30,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -279,8 +254,8 @@
     "Promotions",
     "Mise en valeur & financement"
    ],
-   "cards": 20,
-   "new": 0,
+   "cards": 21,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -317,11 +292,11 @@
     "Filtres :",
     "Catégorie\nAppartement\nParking",
     "Catégorie\nAppartement\nParking",
-    "Surface\n50 à 100 m²",
-    "Surface\n50 à 100 m²",
+    "Surface\n50 à 100 m²\n100 à 150 m²",
+    "Surface\n50 à 100 m²\n100 à 150 m²",
     "Pièces\n2 à 4\n4 à 6",
     "Pièces\n2 à 4\n4 à 6",
-    "14 annonces disponibles",
+    "15 annonces disponibles",
     "Supprimer les filtres",
     "Supprimer les filtres",
     "1'650 CHF",
@@ -342,7 +317,7 @@
     "ONEX",
     "Chemin du Pré-Longet 4"
    ],
-   "cards": 14,
+   "cards": 15,
    "new": 0,
    "new_check": 0
   },
@@ -569,15 +544,15 @@
    "final_url": "https://eam-sa.com/rental-listings/page/2/",
    "title": "Biens à la location Archive - Page 2 sur 2 - Estate Agency Management",
    "pages": 2,
-   "end": "same",
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 11,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "millenium",
@@ -631,9 +606,9 @@
     "Zoom in",
     "Zoom out"
    ],
-   "cards": 37,
-   "new": 0,
-   "new_check": 0
+   "cards": 38,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "regisseurs-leman",
@@ -856,6 +831,7 @@
     "Espace Propriétaire",
     "Espace Propriétaire",
     "Espace Propriétaire",
+    "Menu",
     "Accueil",
     "Accueil",
     "Accueil",
@@ -877,7 +853,6 @@
     "Direction de travaux & Rénovation",
     "Direction de travaux & Rénovation",
     "Direction de travaux & Rénovation",
-    "Achats & Locations",
     "Achats & Locations",
     "Achats & Locations"
    ],
@@ -906,7 +881,7 @@
     "+",
     "−"
    ],
-   "cards": 29,
+   "cards": 28,
    "new": 0,
    "new_check": 0
   },
@@ -1088,10 +1063,6 @@
     "simplicité",
     "À la location",
     "À la location",
-    "CHF 500.-",
-    "Genève",
-    "Genève",
-    "Genève",
     "CHF 5'900.-",
     "Vessy",
     "Vessy",
@@ -1099,11 +1070,15 @@
     "3\n 3\n 135 m2\n 300 m2",
     "3",
     "3",
-    "3"
+    "3",
+    "3",
+    "135 m2",
+    "135 m2",
+    "m2"
    ],
    "cards": 3,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "pilet-renaud",
@@ -1164,7 +1139,7 @@
     "Notre régie",
     "Nos valeurs"
    ],
-   "cards": 24,
+   "cards": 25,
    "new": 1,
    "new_check": 0
   },
@@ -1476,7 +1451,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 34,
+   "cards": 35,
    "new": 0,
    "new_check": 0
   },
@@ -1489,17 +1464,17 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
-   "pages": 3,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
-   "new": 1,
+   "cards": 22,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1647,8 +1622,8 @@
     "Vendre"
    ],
    "cards": 6,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "psp",
@@ -2855,8 +2830,8 @@
    "http": 202,
    "url": "https://www.immobilier.ch/fr/carte/agence/gerard-baezner-cie-17/louer/page-1?gr=1&clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/geneve/5-pieces-traversant-coeur-champel-1602897",
-   "title": "Appartement 5 pces 159 m2 à louer à Genève | CHF 5'400.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/anieres/appartement-4-pieces-dernier-etage-1609214",
+   "title": "Appartement 4 pces 128 m2 à louer à Anières | CHF 2'995.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2877,18 +2852,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/zimmermann-immobilier-772/4-pieces-aux-acacias-1608074",
-   "title": "Appartement 4 pces 82 m2 à louer à Carouge GE | CHF 2'392.-/mois",
-   "pages": 3,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-2?t=rent&c=1&p=c9611&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Carouge GE (GE)",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 39,
-   "new": 2,
-   "new_check": 1
+   "cards": 41,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "immobilier-geneve",
@@ -2909,8 +2884,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 186,
-   "new": 7,
-   "new_check": 4
+   "new": 14,
+   "new_check": 5
   },
   {
    "id": "flatfox",
@@ -2951,8 +2926,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 3,
-   "new_check": 1
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "homegate",
@@ -2970,7 +2945,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63992993cc58417 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63a4364aca0495d Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
