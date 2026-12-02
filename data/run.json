@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T16:13:24+00:00",
+ "at": "2026-12-02T18:11:03+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -56,18 +56,18 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
-   "new_check": 0
+   "cards": 72,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "moser-vernet",
@@ -88,7 +88,9 @@
    "page_excerpt": null,
    "nav_hints": [
     "Louer",
-    "Acheter"
+    "Acheter",
+    "Nouvelles constructions",
+    "Services"
    ],
    "cards": 45,
    "new": 0,
@@ -305,8 +307,8 @@
     "Chemin du Pré-Longet 4"
    ],
    "cards": 16,
-   "new": 2,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "tournier",
@@ -368,8 +370,8 @@
     "3 290 CHF.–/mois"
    ],
    "cards": 26,
-   "new": 2,
-   "new_check": 2
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bordier-schmidhauser",
@@ -504,20 +506,20 @@
     "Galerie\nListe",
     "Galerie\nListe",
     "Galerie\nListe",
-    "CHF 4'100.-",
-    "CHF 4'100.-",
-    "CHF 4'100.-",
-    "Genève | Vieille ville",
-    "5  3  2  100 m2",
-    "5  3  2  100 m2",
-    "5",
-    "5",
+    "CHF 8'300.-",
+    "CHF 8'300.-",
+    "CHF 8'300.-",
+    "Genève | Genève",
+    "6  3  2  190 m2",
+    "6  3  2  190 m2",
+    "6",
+    "6",
     "3",
     "3"
    ],
    "cards": 10,
-   "new": 0,
-   "new_check": 0
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "eam",
@@ -531,15 +533,15 @@
    "final_url": "https://eam-sa.com/rental-listings/page/2/",
    "title": "Biens à la location Archive - Page 2 sur 2 - Estate Agency Management",
    "pages": 2,
-   "end": "incremental",
+   "end": "same",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 11,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "millenium",
@@ -560,7 +562,7 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 49,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -728,7 +730,7 @@
     "Pièces",
     "Surface",
     "Prix",
-    "Précédent123456Suivant",
+    "Précédent12345Suivant",
     "Précédent",
     "Précédent",
     "1",
@@ -746,20 +748,20 @@
     "5",
     "5",
     "5",
-    "6",
-    "6",
-    "6",
     "Suivant",
     "Suivant",
-    "Page dot 1",
     "Page dot 1",
     "Page dot 2",
     "Page dot 3",
     "Page dot 4",
-    "Page dot 1"
+    "Page dot 5",
+    "Page dot 6",
+    "Page dot 7",
+    "Page dot 8",
+    "Page dot 9"
    ],
-   "cards": 53,
-   "new": 0,
+   "cards": 54,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -1372,7 +1374,7 @@
     "Mes favoris",
     "Mes favoris"
    ],
-   "cards": 4,
+   "cards": 3,
    "new": 0,
    "new_check": 0
   },
@@ -1438,7 +1440,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 35,
+   "cards": 32,
    "new": 0,
    "new_check": 0
   },
@@ -1609,8 +1611,8 @@
     "Vendre"
    ],
    "cards": 6,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "psp",
@@ -2817,8 +2819,8 @@
    "http": 202,
    "url": "https://www.immobilier.ch/fr/carte/agence/gerard-baezner-cie-17/louer/page-1?gr=1&clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/thonex/5-pieces-3eme-etage-thonex-1596706",
-   "title": "Appartement 5 pces 145 m2 à louer à Thônex | CHF 3'500.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/geneve/5-pieces-traversant-coeur-champel-1602897",
+   "title": "Appartement 5 pces 159 m2 à louer à Genève | CHF 5'400.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2848,7 +2850,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 37,
+   "cards": 41,
    "new": 0,
    "new_check": 0
   },
@@ -2861,18 +2863,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 2,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-10?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 10 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 10,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 61,
-   "new": 0,
-   "new_check": 0
+   "cards": 261,
+   "new": 10,
+   "new_check": 9
   },
   {
    "id": "flatfox",
@@ -2913,8 +2915,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
-   "new_check": 1
+   "new": 2,
+   "new_check": 0
   },
   {
    "id": "homegate",
@@ -2932,7 +2934,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63ba5649d845114 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63c5238aec81ee8 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
