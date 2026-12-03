@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T18:11:03+00:00",
+ "at": "2026-12-03T02:37:43+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
+   "cards": 21,
    "new": 0,
    "new_check": 0
   },
@@ -56,18 +56,18 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 72,
-   "new": 1,
-   "new_check": 1
+   "cards": 48,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "moser-vernet",
@@ -448,15 +448,15 @@
    "final_url": "https://fm-management.ch/rental-listings/page/2/",
    "title": "Biens à la location - Page 2 sur 2 - FM Management",
    "pages": 2,
-   "end": "no_next",
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 32,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "besuchet",
@@ -518,30 +518,30 @@
     "3"
    ],
    "cards": 10,
-   "new": 2,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "eam",
    "name": "EAM SA",
    "niveau": 1,
-   "status": "ok",
-   "robots": "ok",
-   "http": 200,
+   "status": "error",
+   "robots": "illisible",
+   "http": null,
    "url": "https://eam-sa.com/rental-listings/",
    "resolved_url": null,
-   "final_url": "https://eam-sa.com/rental-listings/page/2/",
-   "title": "Biens à la location Archive - Page 2 sur 2 - Estate Agency Management",
-   "pages": 2,
-   "end": "same",
+   "final_url": null,
+   "title": null,
+   "pages": 0,
+   "end": null,
    "more_capped": null,
    "stopped_early": null,
-   "error": null,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://eam-sa.com/rental-listings/\nCall log:\nnavigating to \"https://eam-sa.com/rental-listings/\", waiting until \"domcontentloaded\"\n",
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 11,
-   "new": 1,
-   "new_check": 1
+   "cards": 0,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "millenium",
@@ -761,7 +761,7 @@
     "Page dot 9"
    ],
    "cards": 54,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1128,8 +1128,8 @@
     "Notre régie",
     "Nos valeurs"
    ],
-   "cards": 24,
-   "new": 0,
+   "cards": 27,
+   "new": 3,
    "new_check": 0
   },
   {
@@ -1440,7 +1440,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 32,
+   "cards": 35,
    "new": 0,
    "new_check": 0
   },
@@ -2819,8 +2819,8 @@
    "http": 202,
    "url": "https://www.immobilier.ch/fr/carte/agence/gerard-baezner-cie-17/louer/page-1?gr=1&clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/geneve/5-pieces-traversant-coeur-champel-1602897",
-   "title": "Appartement 5 pces 159 m2 à louer à Genève | CHF 5'400.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/thonex/5-pieces-3eme-etage-thonex-1596706",
+   "title": "Appartement 5 pces 145 m2 à louer à Thônex | CHF 3'500.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2863,18 +2863,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-10?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 10 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 10,
-   "end": "incremental",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-29?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 29 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 29,
+   "end": "no_next",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 261,
-   "new": 10,
-   "new_check": 9
+   "cards": 719,
+   "new": 36,
+   "new_check": 31
   },
   {
    "id": "flatfox",
@@ -2915,7 +2915,7 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 2,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -2934,7 +2934,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63c5238aec81ee8 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a63f3804fbf23e80 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
