@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T14:20:04+00:00",
+ "at": "2026-12-03T16:10:59+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
+   "cards": 21,
    "new": 0,
    "new_check": 0
   },
@@ -34,17 +34,17 @@
    "http": 200,
    "url": "https://www.rosset.ch/louer",
    "resolved_url": null,
-   "final_url": "https://www.rosset.ch/louer?page=3",
+   "final_url": "https://www.rosset.ch/louer?page=2",
    "title": "Biens à louer | Rosset",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 72,
-   "new": 1,
+   "cards": 48,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -56,18 +56,18 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 72,
-   "new": 2,
-   "new_check": 1
+   "cards": 48,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "moser-vernet",
@@ -86,10 +86,12 @@
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": [],
+   "nav_hints": [
+    "Louer"
+   ],
    "cards": 46,
-   "new": 2,
-   "new_check": 2
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bory",
@@ -591,8 +593,8 @@
     "Zoom out"
    ],
    "cards": 38,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "regisseurs-leman",
@@ -768,17 +770,17 @@
    "http": 200,
    "url": "https://regieducentre.ch/locations/",
    "resolved_url": null,
-   "final_url": "https://regieducentre.ch/locations/page/2/",
+   "final_url": "https://regieducentre.ch/locations/page/3/",
    "title": "Régie du Centre - Locations",
-   "pages": 2,
-   "end": "incremental",
+   "pages": 3,
+   "end": "empty",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 6,
-   "new": 0,
+   "cards": 7,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -891,8 +893,8 @@
     "−"
    ],
    "cards": 3,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "vimova",
@@ -1435,7 +1437,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 34,
+   "cards": 35,
    "new": 0,
    "new_check": 0
   },
@@ -1448,17 +1450,17 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
-   "pages": 3,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
-   "new": 1,
+   "cards": 22,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1470,17 +1472,17 @@
    "http": 200,
    "url": "https://www.gerances.ch/a-louer",
    "resolved_url": null,
-   "final_url": "https://www.gerances.ch/a-louer/page/3",
-   "title": "À Louer – Page 3 – GPF Gestion de Patrimoine Foncier SA | Votre agence immobilière à Genève",
-   "pages": 3,
+   "final_url": "https://www.gerances.ch/a-louer/page/2",
+   "title": "À Louer – Page 2 – GPF Gestion de Patrimoine Foncier SA | Votre agence immobilière à Genève",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 36,
-   "new": 1,
+   "cards": 24,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2355,7 +2357,7 @@
    "http": 200,
    "url": "https://www.c-re.ch",
    "resolved_url": "https://c-re.ch/a-louer/",
-   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40&show_map=false&paged=1&listing_type=rent#",
+   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40#",
    "title": "À louer - Classicus",
    "pages": 1,
    "end": "same",
@@ -2402,7 +2404,7 @@
     "LISTE CARTE",
     "LISTE",
     "CARTE",
-    "6 annonces trouvées",
+    "Le plus proche",
     "Le plus proche"
    ],
    "cards": 6,
@@ -2814,8 +2816,8 @@
    "http": 202,
    "url": "https://www.immobilier.ch/fr/carte/agence/gerard-baezner-cie-17/louer/page-1?gr=1&clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/geneve/5-pieces-traversant-coeur-champel-1602897",
-   "title": "Appartement 5 pces 159 m2 à louer à Genève | CHF 5'400.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/anieres/appartement-4-pieces-dernier-etage-1609214",
+   "title": "Appartement 4 pces 128 m2 à louer à Anières | CHF 2'995.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2910,8 +2912,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 5,
-   "new_check": 3
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2929,7 +2931,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6433d33bd589b4f Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a643df3f7e85b7d4 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
