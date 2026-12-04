@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T12:11:01+00:00",
+ "at": "2026-12-04T14:11:33+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,15 +14,15 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
+   "cards": 27,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -43,9 +43,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 74,
-   "new": 3,
-   "new_check": 2
+   "cards": 72,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "comptoir-immo",
@@ -56,17 +56,17 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
+   "cards": 72,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -80,16 +80,16 @@
    "resolved_url": null,
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
-   "pages": 1,
+   "pages": 2,
    "end": "error",
    "more_capped": null,
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": [],
-   "cards": 43,
-   "new": 0,
-   "new_check": 0
+   "nav_hints": null,
+   "cards": 31,
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "bory",
@@ -151,8 +151,8 @@
     "Gérance"
    ],
    "cards": 20,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "burger",
@@ -557,7 +557,7 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 49,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -591,8 +591,8 @@
     "Zoom out"
    ],
    "cards": 37,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "regisseurs-leman",
@@ -630,8 +630,8 @@
     "Zoom out"
    ],
    "cards": 8,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "regimo",
@@ -756,8 +756,8 @@
     "Page dot 2"
    ],
    "cards": 55,
-   "new": 2,
-   "new_check": 2
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "regie-centre",
@@ -866,8 +866,8 @@
     "−"
    ],
    "cards": 34,
-   "new": 2,
-   "new_check": 2
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "nettilac-nm",
@@ -891,8 +891,8 @@
     "−"
    ],
    "cards": 3,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "vimova",
@@ -1061,7 +1061,7 @@
     "m2"
    ],
    "cards": 2,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1285,7 +1285,7 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 7,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1314,7 +1314,7 @@
    "id": "brun",
    "name": "Régie Brun",
    "niveau": 2,
-   "status": "ok",
+   "status": "no_cards",
    "robots": "ok",
    "http": 200,
    "url": "https://www.regiebrun.ch/louer/",
@@ -1326,7 +1326,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": null,
+   "page_excerpt": "Louer Acheter Estimer en ligne Notre société Besoin d’aide ? Contact Se Connecter Le bien que vous recherchez à la location Type de bien Tous les biens Appartement Villa Local commercial Parking Autre Appartement ▾ Secteur Tous les secteurs Campagne, Rive gauche Campagne, Rive droite Genève, Rive gauche Genève, Rive droite Périphérie, Rive gauche Périphérie, Rive droite Tous les secteurs ▾ Surface Surface Pièces Nb de pièce(s) Mes favoris Créer une alerte Plus récentes Plus anciennes Prix croissant Prix décroissant Pièces croissant Pièces décroissant Surface croissant Surface décroissant Plus récentes ▾ NAVIGATION & CONTACT Louer Acheter Estimer en ligne Notre Métier Qui sommes-nous ? FAQ Rue Sillem 6 1207 Genève Vous souhaitez nous contacter ? Appelez le +41 (0)22 718 19 60 © 2026 Edouard Brun & Cie. Politique de cookies Mentions légales et Politique de confidentialité Design par Procab Studio Gérer le consentement",
    "nav_hints": [
     "Louer",
     "Louer",
@@ -1369,7 +1369,7 @@
     "Mes favoris",
     "Mes favoris"
    ],
-   "cards": 3,
+   "cards": 0,
    "new": 0,
    "new_check": 0
   },
@@ -1426,18 +1426,18 @@
    "http": 200,
    "url": "https://www.naef.ch/louer/",
    "resolved_url": null,
-   "final_url": "https://www.naef.ch/louer/appartements-maisons/page-3/?sortingField=prix_desc&zoom=8",
+   "final_url": "https://www.naef.ch/louer/appartements-maisons/page-2/?sortingField=prix_desc&zoom=8",
    "title": "Location Appartements et Maisons en Suisse | Appartements et Maisons à Louer | Naef Immobilier",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 1,
-   "new_check": 1
+   "cards": 33,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "gerofinance",
@@ -1499,7 +1499,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "Louer Prestige Acheter Nos prestations A propos Nos actualités Contact Votre espace FR|EN Acheter Louer + 0 km + 2 km + 5 km + 10 km + 15 km + 20 km + 30 km + 40 km Tous types de biens et surtout le vôtre Bienvenue sur le site de GEROFINANCE - RÉGIE DU RHÔNE. Présents sur le marché depuis 1886 et leaders immobiliers en Suisse romande, nous gérons plus de 2'006 immeubles pour un état locatif de 864 millions. Pionniers et instigateurs de la gestion de copropriétés en Suisse, nous administrons 481 PPE représentant environ 13'910 lots. Services & Prestations Copropriétés Mises en valeur Achat - Vente GERANCE A la une Au22 En savoir plus LES ACACIAS En savoir plus Velâdzo En savoir plus VOIR TOUS NOS PROJETS NEUFS A LOUER Gerofinance I Régie du Rhône @gerofinance 711 Posts 4.1K Followers 590 Following Follow Dernières actualités Gestion locative : définition, missions et conseils... Marché immobilier , Conseils , 30 oct. 2026 Plateforme Climat de l'économie Genève x Gerofinance... Actualité , Médias , 21 oct. 2026 Le Grand Tour de Gerofinance - Régie du Rhône Actualité , Médias , 20 oct. 2026 Appartement PPE : tout ce qu’il faut savoir sur la... Marché immobilier , Conseils , 24 août 2026 Copropriété : fonctionnement, règles et rôle de la... Marché immobilier , Conseils , 02 juil. 2026 Gérance Lausanne (Pully) Marché immobilier , Conseils , 27 mai 2026 Liste des régies à Genève Actualités , Médias , 18 mai 2026 Copropriété à Genève : fonctionnement, obligations... Marché immobil",
+   "page_excerpt": "Louer Prestige Acheter Nos prestations A propos Nos actualités Contact Votre espace FR|EN Acheter Louer + 0 km + 2 km + 5 km + 10 km + 15 km + 20 km + 30 km + 40 km Tous types de biens et surtout le vôtre Bienvenue sur le site de GEROFINANCE - RÉGIE DU RHÔNE. Présents sur le marché depuis 1886 et leaders immobiliers en Suisse romande, nous gérons plus de 2'006 immeubles pour un état locatif de 864 millions. Pionniers et instigateurs de la gestion de copropriétés en Suisse, nous administrons 481 PPE représentant environ 13'910 lots. Services & Prestations Copropriétés Mises en valeur Achat - Vente GERANCE A la une Au22 En savoir plus LES ACACIAS En savoir plus Velâdzo En savoir plus VOIR TOUS NOS PROJETS NEUFS A LOUER Gerofinance I Régie du Rhône @gerofinance 712 Posts 4.1K Followers 590 Following Follow Dernières actualités Gestion locative : définition, missions et conseils... Marché immobilier , Conseils , 30 oct. 2026 Plateforme Climat de l'économie Genève x Gerofinance... Actualité , Médias , 21 oct. 2026 Le Grand Tour de Gerofinance - Régie du Rhône Actualité , Médias , 20 oct. 2026 Appartement PPE : tout ce qu’il faut savoir sur la... Marché immobilier , Conseils , 24 août 2026 Copropriété : fonctionnement, règles et rôle de la... Marché immobilier , Conseils , 02 juil. 2026 Gérance Lausanne (Pully) Marché immobilier , Conseils , 27 mai 2026 Liste des régies à Genève Actualités , Médias , 18 mai 2026 Copropriété à Genève : fonctionnement, obligations... Marché immobil",
    "nav_hints": [
     "open/close navigation",
     "Louer",
@@ -2814,8 +2814,8 @@
    "http": 202,
    "url": "https://www.immobilier.ch/fr/carte/agence/gerard-baezner-cie-17/louer/page-1?gr=1&clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/anieres/appartement-4-pieces-dernier-etage-1609214",
-   "title": "Appartement 4 pces 128 m2 à louer à Anières | CHF 2'995.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/geneve/5-pieces-traversant-coeur-champel-1602897",
+   "title": "Appartement 5 pces 159 m2 à louer à Genève | CHF 5'400.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2836,17 +2836,17 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/desormiere-vanhalst-sarl-1796/superbe-attique-3-pieces-carouge-pinchat-1614838",
-   "title": "Appartement 3 pces 52 m2 à louer à Carouge GE | CHF 3'500.-/mois",
-   "pages": 3,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-2?t=rent&c=1&p=c9611&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Carouge GE (GE)",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 44,
-   "new": 1,
+   "cards": 41,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-10?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 10 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 10,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 261,
-   "new": 7,
-   "new_check": 4
+   "cards": 61,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "flatfox",
@@ -2910,8 +2910,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 5,
-   "new_check": 3
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "homegate",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a64abdc42995849c Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a64b6e2ebbc73988 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
