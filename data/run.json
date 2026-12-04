@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:15:41+00:00",
+ "at": "2026-12-04T18:11:29+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,16 +14,16 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 4,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 37,
-   "new": 1,
-   "new_check": 1
+   "cards": 23,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "rosset",
@@ -56,18 +56,18 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
-   "new_check": 0
+   "cards": 72,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "moser-vernet",
@@ -88,8 +88,8 @@
    "page_excerpt": null,
    "nav_hints": [],
    "cards": 30,
-   "new": 2,
-   "new_check": 2
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bory",
@@ -591,7 +591,7 @@
     "Zoom out"
    ],
    "cards": 38,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -725,7 +725,7 @@
     "Pièces",
     "Surface",
     "Prix",
-    "Précédent1234567Suivant",
+    "Précédent12345Suivant",
     "Précédent",
     "Précédent",
     "1",
@@ -743,21 +743,21 @@
     "5",
     "5",
     "5",
-    "6",
-    "6",
-    "6",
-    "7",
-    "7",
-    "7",
     "Suivant",
     "Suivant",
     "Page dot 1",
-    "Page dot 1",
-    "Page dot 2"
+    "Page dot 2",
+    "Page dot 3",
+    "Page dot 4",
+    "Page dot 5",
+    "Page dot 6",
+    "Page dot 7",
+    "Page dot 8",
+    "Page dot 9"
    ],
-   "cards": 55,
-   "new": 0,
-   "new_check": 0
+   "cards": 56,
+   "new": 4,
+   "new_check": 2
   },
   {
    "id": "regie-centre",
@@ -1124,8 +1124,8 @@
     "Nos valeurs"
    ],
    "cards": 27,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bersier",
@@ -1413,7 +1413,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
+   "cards": 22,
    "new": 0,
    "new_check": 0
   },
@@ -1435,7 +1435,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 34,
+   "cards": 33,
    "new": 0,
    "new_check": 0
   },
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-8?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 8 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 8,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 211,
-   "new": 5,
-   "new_check": 3
+   "cards": 61,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "flatfox",
@@ -2910,7 +2910,7 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
+   "new": 4,
    "new_check": 1
   },
   {
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a64c240e397c1ee4 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a64cccb4ac78c4a7 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
