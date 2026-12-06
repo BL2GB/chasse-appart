@@ -1,0 +1,16 @@
+{
+ "at": "2026-12-06T16:11:00+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "f025dfc2eb7b5554",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/insky-immobilier-2440/charmant-appartement-studio-aux-eaux-vives-1625817",
+   "text": "1 2 3 4 5 NEW CHF 1'580.-/mois (+80.- charges) Appartement 1 pièce 1207 Genève, Contactez l'agence pour l'adresse 30 m211",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
