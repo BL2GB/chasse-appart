@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T13:47:15+00:00",
+ "at": "2026-12-07T14:11:04+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,16 +14,16 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 4,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
-   "new": 1,
-   "new_check": 1
+   "cards": 21,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "rosset",
@@ -351,6 +351,9 @@
     "PARKINGS",
     "PARKINGS",
     "PARKINGS",
+    "2 600 CHF.–/mois\n3 pièces",
+    "2 600 CHF.–/mois",
+    "3 pièces",
     "1 800 CHF.–/mois\n4 pièces",
     "1 800 CHF.–/mois",
     "4 pièces",
@@ -358,15 +361,12 @@
     "2 100 CHF.–/mois\n4 pièces",
     "2 100 CHF.–/mois",
     "4 pièces",
-    "3 290 CHF.–/mois\n4.5 pièces",
-    "3 290 CHF.–/mois",
-    "4.5 pièces",
-    "3 290 CHF.–/mois",
-    "3 290 CHF.–/mois"
+    "4 pièces à louer à Plainpalais",
+    "2 100 CHF.–/mois"
    ],
-   "cards": 26,
-   "new": 0,
-   "new_check": 0
+   "cards": 27,
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "bordier-schmidhauser",
@@ -450,8 +450,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 33,
-   "new": 2,
-   "new_check": 1
+   "new": 3,
+   "new_check": 0
   },
   {
    "id": "besuchet",
@@ -629,7 +629,7 @@
     "Zoom in",
     "Zoom out"
    ],
-   "cards": 8,
+   "cards": 7,
    "new": 0,
    "new_check": 0
   },
@@ -1406,16 +1406,16 @@
    "resolved_url": null,
    "final_url": "https://www.bernard-nicod.ch/fr/recherche/residentiel/location",
    "title": "Appartements et maisons à louer en Suisse romande",
-   "pages": 6,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 68,
-   "new": 2,
-   "new_check": 1
+   "cards": 24,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "naef",
@@ -1435,7 +1435,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
+   "cards": 34,
    "new": 0,
    "new_check": 0
   },
@@ -2836,18 +2836,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/remax-immobilier-morges-2977/louer-superbe-appartement-moderne-5-pieces-116-m-carouge-centre-1618860",
-   "title": "Appartement 5 pces 116 m2 à louer à Carouge GE | CHF 4'450.-/mois",
-   "pages": 3,
-   "end": "same",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-2?t=rent&c=1&p=c9611&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Carouge GE (GE)",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 44,
-   "new": 3,
-   "new_check": 1
+   "cards": 42,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "immobilier-geneve",
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 2,
-   "end": "incremental",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-28?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 28 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 28,
+   "end": "no_next",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 61,
-   "new": 0,
-   "new_check": 0
+   "cards": 707,
+   "new": 35,
+   "new_check": 30
   },
   {
    "id": "flatfox",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a66402975b554ca0 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6642516e9dd091a Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
