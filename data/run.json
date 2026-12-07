@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T14:11:04+00:00",
+ "at": "2026-12-07T16:14:13+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 21,
+   "cards": 23,
    "new": 0,
    "new_check": 0
   },
@@ -73,20 +73,61 @@
    "id": "moser-vernet",
    "name": "Moser Vernet",
    "niveau": 1,
-   "status": "ok",
+   "status": "partial",
    "robots": "ok",
    "http": 200,
    "url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "resolved_url": null,
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
-   "pages": 2,
-   "end": "incremental",
+   "pages": 1,
+   "end": "error",
    "more_capped": null,
-   "stopped_early": true,
-   "error": null,
+   "stopped_early": null,
+   "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": null,
+   "nav_hints": [
+    "Louer",
+    "Acheter",
+    "Nouvelles constructions",
+    "Services",
+    "Notre régie",
+    "Contact",
+    "Espace personnel",
+    "Contact",
+    "APPARTEMENTS",
+    "APPARTEMENTS",
+    "APPARTEMENTS",
+    "PIÈCES & SURFACES",
+    "PIÈCES & SURFACES",
+    "PRIX",
+    "PRIX",
+    "LOCALITÉS",
+    "LOCALITÉS",
+    "+ DE CRITÈRES",
+    "+ DE CRITÈRES",
+    "+ DE CRITÈRES",
+    "+ DE CRITÈRES",
+    "+ DE CRITÈRES",
+    "Close",
+    "34 Appartements en location à Genève",
+    "PRIX CROISSANT",
+    "PRIX CROISSANT",
+    "PRIX CROISSANT",
+    "AFFICHER LA LISTE",
+    "AFFICHER LA LISTE",
+    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
+    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
+    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
+    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
+    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "Slide suivante"
+   ],
    "cards": 30,
    "new": 0,
    "new_check": 0
@@ -365,8 +406,8 @@
     "2 100 CHF.–/mois"
    ],
    "cards": 27,
-   "new": 2,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bordier-schmidhauser",
@@ -413,7 +454,7 @@
     "CHF 1'500.-",
     "CHF 1'500.-",
     "CHF 1'500.-",
-    "Genève | Plainpalais",
+    "Genève | Genève",
     "2  1",
     "2  1",
     "2",
@@ -450,7 +491,7 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 33,
-   "new": 3,
+   "new": 2,
    "new_check": 0
   },
   {
@@ -629,9 +670,9 @@
     "Zoom in",
     "Zoom out"
    ],
-   "cards": 7,
-   "new": 0,
-   "new_check": 0
+   "cards": 9,
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "regimo",
@@ -1448,18 +1489,18 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
-   "pages": 2,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
-   "new_check": 0
+   "cards": 33,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "cgi",
@@ -2814,8 +2855,8 @@
    "http": 202,
    "url": "https://www.immobilier.ch/fr/carte/agence/gerard-baezner-cie-17/louer/page-1?gr=1&clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/geneve/5-pieces-traversant-coeur-champel-1602897",
-   "title": "Appartement 5 pces 159 m2 à louer à Genève | CHF 5'400.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/agence/gerard-baezner-cie-17/louer/appartement/geneve/thonex/5-pieces-3eme-etage-thonex-1596706",
+   "title": "Appartement 5 pces 145 m2 à louer à Thônex | CHF 3'500.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2845,7 +2886,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 42,
+   "cards": 38,
    "new": 0,
    "new_check": 0
   },
@@ -2867,9 +2908,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 707,
-   "new": 35,
-   "new_check": 30
+   "cards": 709,
+   "new": 40,
+   "new_check": 33
   },
   {
    "id": "flatfox",
@@ -2910,8 +2951,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 0,
-   "new_check": 0
+   "new": 5,
+   "new_check": 2
   },
   {
    "id": "homegate",
@@ -2929,7 +2970,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6642516e9dd091a Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a664d98c7a25c6d7 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
