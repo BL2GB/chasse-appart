@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T14:11:57+00:00",
+ "at": "2026-12-08T14:39:09+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,16 +14,16 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 23,
-   "new": 0,
-   "new_check": 0
+   "cards": 29,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "rosset",
@@ -36,7 +36,7 @@
    "resolved_url": null,
    "final_url": "https://www.rosset.ch/louer?page=3",
    "title": "Biens à louer | Rosset",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
@@ -44,7 +44,7 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 72,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -56,17 +56,17 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 72,
-   "new": 1,
+   "cards": 48,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -80,16 +80,16 @@
    "resolved_url": null,
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
-   "pages": 3,
-   "end": "empty",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 30,
-   "new": 2,
-   "new_check": 2
+   "cards": 29,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bory",
@@ -302,8 +302,8 @@
     "LIRE LA SUITE"
    ],
    "cards": 16,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "tournier",
@@ -410,14 +410,6 @@
     "Salon",
     "Surface du terrain",
     "Surface du terrain",
-    "CHF 115.-",
-    "CHF 115.-",
-    "CHF 115.-",
-    "Rive Droite (campagne) | Vernier",
-    "CHF 315.-",
-    "CHF 315.-",
-    "CHF 315.-",
-    "Genève | Nations / Servette",
     "CHF 4'900.-",
     "CHF 4'900.-",
     "CHF 4'900.-",
@@ -425,10 +417,18 @@
     "4  2  1  102 m2",
     "4  2  1  102 m2",
     "4",
-    "4"
+    "4",
+    "2",
+    "2",
+    "1",
+    "1",
+    "102 m2",
+    "102 m2",
+    "2",
+    "CHF 1'220.-"
    ],
-   "cards": 29,
-   "new": 0,
+   "cards": 30,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -998,7 +998,7 @@
     "En images\nEn vidéo\nPublications"
    ],
    "cards": 8,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1435,7 +1435,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 34,
+   "cards": 33,
    "new": 0,
    "new_check": 0
   },
@@ -1448,17 +1448,17 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
-   "pages": 3,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
-   "new": 2,
+   "cards": 22,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2845,7 +2845,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 42,
+   "cards": 39,
    "new": 0,
    "new_check": 0
   },
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/room-estate-1443/confort-coliving-cur-geneve-1618753",
-   "title": "Chambre 1 pce 9 m2 à louer à Genève | CHF 1'290.-/mois",
-   "pages": 29,
-   "end": "same",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 706,
-   "new": 40,
-   "new_check": 32
+   "cards": 61,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "flatfox",
@@ -2910,8 +2910,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 2,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "homegate",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a66c63f61fede762 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a66c8be37d12647d Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
