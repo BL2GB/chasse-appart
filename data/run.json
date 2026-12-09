@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T10:11:07+00:00",
+ "at": "2026-12-09T12:11:02+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
+   "cards": 21,
    "new": 0,
    "new_check": 0
   },
@@ -34,17 +34,17 @@
    "http": 200,
    "url": "https://www.rosset.ch/louer",
    "resolved_url": null,
-   "final_url": "https://www.rosset.ch/louer?page=2",
+   "final_url": "https://www.rosset.ch/louer?page=3",
    "title": "Biens à louer | Rosset",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
+   "cards": 73,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -176,8 +176,8 @@
     "J'ai compris"
    ],
    "cards": 30,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "daudin",
@@ -365,8 +365,8 @@
     "1 800 CHF.–/mois"
    ],
    "cards": 28,
-   "new": 2,
-   "new_check": 2
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bordier-schmidhauser",
@@ -427,7 +427,7 @@
     "1",
     "1"
    ],
-   "cards": 31,
+   "cards": 30,
    "new": 0,
    "new_check": 0
   },
@@ -591,7 +591,7 @@
     "Zoom out"
    ],
    "cards": 40,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -756,7 +756,7 @@
     "Page dot 3"
    ],
    "cards": 57,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-14?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 14 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 14,
-   "end": "incremental",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-29?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 29 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 29,
+   "end": "no_next",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 361,
-   "new": 17,
-   "new_check": 13
+   "cards": 713,
+   "new": 37,
+   "new_check": 33
   },
   {
    "id": "flatfox",
@@ -2910,8 +2910,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a67340e77b8cb7fd Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a673f0456c7e1c75 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
