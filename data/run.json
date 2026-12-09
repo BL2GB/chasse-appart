@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T16:11:09+00:00",
+ "at": "2026-12-09T16:59:33+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,16 +14,16 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
-   "new_check": 0
+   "cards": 25,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "rosset",
@@ -86,10 +86,12 @@
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": [],
+   "nav_hints": [
+    "Louer"
+   ],
    "cards": 30,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bory",
@@ -151,8 +153,8 @@
     "Acheter"
    ],
    "cards": 20,
-   "new": 13,
-   "new_check": 11
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "burger",
@@ -364,7 +366,7 @@
     "4 pièces",
     "1 800 CHF.–/mois"
    ],
-   "cards": 28,
+   "cards": 27,
    "new": 0,
    "new_check": 0
   },
@@ -725,7 +727,7 @@
     "Pièces",
     "Surface",
     "Prix",
-    "Précédent1234567Suivant",
+    "Précédent12345Suivant",
     "Précédent",
     "Précédent",
     "1",
@@ -743,19 +745,19 @@
     "5",
     "5",
     "5",
-    "6",
-    "6",
-    "6",
-    "7",
-    "7",
-    "7",
     "Suivant",
     "Suivant",
     "Page dot 1",
     "Page dot 2",
-    "Page dot 3"
+    "Page dot 1",
+    "Page dot 1",
+    "Page dot 1",
+    "Page dot 2",
+    "Page dot 3",
+    "Page dot 1",
+    "Page dot 2"
    ],
-   "cards": 57,
+   "cards": 56,
    "new": 0,
    "new_check": 0
   },
@@ -1406,16 +1408,16 @@
    "resolved_url": null,
    "final_url": "https://www.bernard-nicod.ch/fr/recherche/residentiel/location",
    "title": "Appartements et maisons à louer en Suisse romande",
-   "pages": 4,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 2,
-   "new_check": 1
+   "cards": 24,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "naef",
@@ -2355,7 +2357,7 @@
    "http": 200,
    "url": "https://www.c-re.ch",
    "resolved_url": "https://c-re.ch/a-louer/",
-   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40#",
+   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40&show_map=false&paged=1&listing_type=rent#",
    "title": "À louer - Classicus",
    "pages": 1,
    "end": "same",
@@ -2402,7 +2404,7 @@
     "LISTE CARTE",
     "LISTE",
     "CARTE",
-    "Le plus proche",
+    "6 annonces trouvées",
     "Le plus proche"
    ],
    "cards": 6,
@@ -2845,7 +2847,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 38,
+   "cards": 40,
    "new": 0,
    "new_check": 0
   },
@@ -2858,18 +2860,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-9?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 9 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 9,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 236,
-   "new": 32,
-   "new_check": 20
+   "cards": 61,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "flatfox",
@@ -2910,8 +2912,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 2,
-   "new_check": 1
+   "new": 3,
+   "new_check": 0
   },
   {
    "id": "homegate",
@@ -2929,7 +2931,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a675506a89473295 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a67596536ae4d12a Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,

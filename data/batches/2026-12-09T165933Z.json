@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-09T16:59:33+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "bf7645b10da1e08c",
+   "source_id": "spg",
+   "source": "SPG",
+   "kind": "regie",
+   "href": "https://www.spg.ch/location/appt-appartement/geneve/appartement-geneve-2/",
+   "text": "Appartements Previous Next Genève (GE) 98 m² 4 pièces 3,000 CHF",
+   "pre": "check",
+   "weak": false,
+   "detail": "Appartement – Genève Accueil Appartement – Genève Previous Next 1 / 3 REF 11146_40002 Détails Bel appartement d'environ 98m2, plafonds hauts avec corniches : hall, cuisine non équipée, séjour, 2 chambres, 1 salle de bains, wc séparés. Loyer net mensuel : CHF 3'000.- P.sur charges mensuelles : CHF 245.- Téléréseau : CHF 27.50 Visites . Visite groupée le 15.12.2026 - inscription impérative par téléphone Points forts du quartier Écoles Commerces Restaurants Parking Transports Santé Plan Satellite Raccourcis clavier Données cartographiques ©2026 Google Conditions d'utilisation Signaler une erreur cartographique Appartement LOCATION REF 11146_40002 3,000 CHF CHARGES : 273 ADRESSE Rue Monnier 5 Genève 1206 SURFACE HABITABLE 98 m² AGENCE Locations Générales DISPONIBILITÉ 2027-01-01 Prendre rendez-vous Postuler en ligne Anaïs Bizeul Locations Générales Plus de biens disponibles Parkings/Box Genève (GE) 160 CHF Appartements Bernex (GE) 80 m² 5 pièces 2,200 CHF Appartements Genève (GE) 98 m² 4 pièces 3,000 CHF Appartements Chernex (VD) 125 m² 4 pièces 2,800 CHF Parkings/Box Genève (GE) 250 CHF Parkings/Box Genève (GE) 250 CHF Parkings/Box Genève (GE) 160 CHF Appartements Bernex (GE) 80 m² 5 pièces 2,200 CHF Appartements Genève (GE) 98 m² 4 pièces 3,000 CHF Appartements Chernex (VD) 125 m² 4 pièces 2,800 CHF Parkings/Box Genève (GE) 250 CHF Parkings/Box Genève (GE) 250 CHF Parkings/Box Genève (GE) 160 CHF Appartements Bernex (GE) 80 m² 5 pièces 2,200 CHF Appartements Genève (GE) 98 m² 4 pièces 3,000 CHF Appartements Chernex (VD) 125 m² 4 pièces 2,800 CHF 1 2 3 4 5 6"
+  },
+  {
+   "hash": "913b83568bce82e2",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-jacques-grosselin-1227-les-acacias/86622427/",
+   "text": "Location 950 CHF Chambre individuelle 1 pièce 1227 Les Acacias",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "5f5db3cb968e12c1",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-jean-dassier-18-1201-geneve/86415261/",
+   "text": "Location 2’700 CHF Appartement 3 pièces 1201 Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "3ad110766b0341dc",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-jean-dassier-18-1201-geneve/86415260/",
+   "text": "Location 2’500 CHF Appartement 3 pièces 1201 Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
