@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T12:11:02+00:00",
+ "at": "2026-12-09T14:11:01+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 21,
+   "cards": 23,
    "new": 0,
    "new_check": 0
   },
@@ -36,15 +36,15 @@
    "resolved_url": null,
    "final_url": "https://www.rosset.ch/louer?page=3",
    "title": "Biens à louer | Rosset",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 73,
-   "new": 1,
+   "cards": 72,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -151,8 +151,8 @@
     "Suivant"
    ],
    "cards": 20,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "burger",
@@ -175,7 +175,7 @@
     "Plus d’informations",
     "J'ai compris"
    ],
-   "cards": 30,
+   "cards": 36,
    "new": 0,
    "new_check": 0
   },
@@ -590,9 +590,9 @@
     "Zoom in",
     "Zoom out"
    ],
-   "cards": 40,
-   "new": 0,
-   "new_check": 0
+   "cards": 41,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "regisseurs-leman",
@@ -756,7 +756,7 @@
     "Page dot 3"
    ],
    "cards": 57,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-29?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 29 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 29,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-28?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 28 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 28,
    "end": "no_next",
    "more_capped": null,
    "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 713,
-   "new": 37,
-   "new_check": 33
+   "cards": 696,
+   "new": 44,
+   "new_check": 34
   },
   {
    "id": "flatfox",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a673f0456c7e1c75 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a674a025fd6bff84 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
