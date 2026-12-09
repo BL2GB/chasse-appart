@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T14:11:01+00:00",
+ "at": "2026-12-09T16:11:09+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 23,
+   "cards": 22,
    "new": 0,
    "new_check": 0
   },
@@ -88,8 +88,8 @@
    "page_excerpt": null,
    "nav_hints": [],
    "cards": 30,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "bory",
@@ -145,14 +145,14 @@
     "Ecran suivant",
     "Ecran précédent",
     "Ecran suivant",
-    "Ecran précédent",
-    "Ecran suivant",
     "Précédent",
-    "Suivant"
+    "Suivant",
+    "Louer",
+    "Acheter"
    ],
    "cards": 20,
-   "new": 1,
-   "new_check": 1
+   "new": 13,
+   "new_check": 11
   },
   {
    "id": "burger",
@@ -591,8 +591,8 @@
     "Zoom out"
    ],
    "cards": 41,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "regisseurs-leman",
@@ -1406,16 +1406,16 @@
    "resolved_url": null,
    "final_url": "https://www.bernard-nicod.ch/fr/recherche/residentiel/location",
    "title": "Appartements et maisons à louer en Suisse romande",
-   "pages": 2,
+   "pages": 4,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
-   "new": 0,
-   "new_check": 0
+   "cards": 48,
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "naef",
@@ -2355,7 +2355,7 @@
    "http": 200,
    "url": "https://www.c-re.ch",
    "resolved_url": "https://c-re.ch/a-louer/",
-   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40&show_map=false&paged=1&listing_type=rent#",
+   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40#",
    "title": "À louer - Classicus",
    "pages": 1,
    "end": "same",
@@ -2402,7 +2402,7 @@
     "LISTE CARTE",
     "LISTE",
     "CARTE",
-    "6 annonces trouvées",
+    "Le plus proche",
     "Le plus proche"
    ],
    "cards": 6,
@@ -2845,7 +2845,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 40,
+   "cards": 38,
    "new": 0,
    "new_check": 0
   },
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-28?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 28 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 28,
-   "end": "no_next",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-9?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 9 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 9,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 696,
-   "new": 44,
-   "new_check": 34
+   "cards": 236,
+   "new": 32,
+   "new_check": 20
   },
   {
    "id": "flatfox",
@@ -2910,7 +2910,7 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
+   "new": 2,
    "new_check": 1
   },
   {
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a674a025fd6bff84 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a675506a89473295 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
