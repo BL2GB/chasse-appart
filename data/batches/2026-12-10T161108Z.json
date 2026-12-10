@@ -1,0 +1,48 @@
+{
+ "at": "2026-12-10T16:11:08+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "bf5f7b08ed674022",
+   "source_id": "regisseurs-leman",
+   "source": "Régisseurs du Léman",
+   "kind": "regie",
+   "href": "https://www.regisseursduleman.ch/fr/o/a-louer-parking-souterrain-le-grand-saconnex-6371965",
+   "text": "Parking souterrain Le Grand-Saconnex CHF 230.-/mois",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "ddb20f0aa735e21c",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1209-geneve/86625008/",
+   "text": "Location 5’090 CHF Appartement 5 pièces 1209 Genève",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "af48e44bb6f6c9a7",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1207-genf/86624810/",
+   "text": "Priority Location 2’780 CHF Appartement 4 pièces 1207 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "3b50b529818f9600",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/avenue-theodore-weber-34-1208-geneve/86547002/",
+   "text": "Location 2’450 CHF Appartement 3 pièces 1208 Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
