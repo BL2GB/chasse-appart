@@ -1,0 +1,131 @@
+{
+ "at": "2026-12-10T14:11:02+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "ce1ae05da22157a7",
+   "source_id": "rosset",
+   "source": "Rosset & Cie",
+   "kind": "regie",
+   "href": "https://www.rosset.ch/louer/bureau/bureaux-denv-200-m2-au-rez-1139011391",
+   "text": "Nouveau Genève, Rue Gourgas 23 Bureaux d'env. 200 m² au rez CHF 5’000/mois (+ acompte charges) Régime: Libre 200 m2 1 p. 01.01.2027",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "d27e45fe8ec7e53a",
+   "source_id": "moser-vernet",
+   "source": "Moser Vernet",
+   "kind": "regie",
+   "href": "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1207/appartement-face-au-lac-4/",
+   "text": "Appartement face au lac Eaux-Vives 103 m2 5p 2",
+   "pre": "check",
+   "weak": false,
+   "detail": "QUAI GUSTAVE-ADOR 60, 1207 GENÈVE 15 Appartement face au lac REF. 2538.450020 Réservé VOIR D'AUTRES BIENS 103 m2 5p 2 6 Dans une résidence de standing idéalement située au bord du Léman, à proximité du parc des Eaux Vives, de la nouvelle plage et de toutes les commodités, ce lumineux appartement traversant au 5ᵉ étage séduit par ses deux loggias et sa vue spectaculaire sur le lac et le Jet d’eau. Il se distribue comme suit : Un vaste hall d’entrée avec armoires, un vaste séjour donnant sur une loggia face au lac, une cuisine entièrement équipée (plaques, four, hotte, réfrigérateur, congélateur, lave-vaisselle) avec coin repas avec accès à la loggia, deux chambres côté cour, une salle de bains, un wc séparé. Cave N°21 et à disposition. Charges mensuelles : CHF 250.- en sus. Frais accessoires mensuels : CHF 450.- en sus. Disponibilité : immédiate. INSCRIPTION EN LIGNE FORMULAIRE CLASSIQUE Votre garantie de loyer sans dépôt bancaire. Dès CHF 25.- CALCULEZ VOTRE PRIME Caractéristiques Commodités PLUS DE PHOTOS LOCALISER LE BIEN SUR GOOGLE MAP Autres biens à découvrir 6 CHF 5’200.- / mois Superbe duplex avec terrasse Genève 193 m2 6 4 2 CHF 3’300.- / mois Bel appartement traversant Genève 73 m2 4 2 9 CHF 3’500.- / mois Proche de l'Université et des HUG Genève 117 m2 5 3 1 CHF 4’000.- / mois Appartement traversant entièrement renové Genève 75 m2 4.5 2 12 CHF 3’400.- / mois Attique avec vue sur le Mont-Blanc Cologny 76 m2 3 1"
+  },
+  {
+   "hash": "0f957951ff721a63",
+   "source_id": "regie-centre",
+   "source": "Régie du Centre",
+   "kind": "regie",
+   "href": "https://regieducentre.ch/location/elegant-5-pieces-denviron-120-m2-avec-terrasse-en-vieille-ville/",
+   "text": "Elégant 5 pièces d’environ 120 m2 avec terrasse en Vieille-Ville",
+   "pre": "check",
+   "weak": false,
+   "detail": "Elégant 5 pièces d'environ 120 m2 avec terrasse en Vieille-Ville Idéalement situé au pied de la Vieille-Ville de Genève, face au Collège Calvin, ce bel appartement traversant de 120 m2 a été rénové avec goût en 2021. Il allie le charme de l’ancien au confort contemporain. L’appartement se compose comme suit : – Séjour lumineux avec cheminée fonctionnelle, ouvert sur une cuisine – Terrasse de 15m2 accessible depuis le séjour – Cuisine agencée et entièrement équipée avec îlot central – Réduit attenant à la cuisine (Espace buanderie avec machines intégrées) – Chambre parentale avec salle de douches privative – Chambre – Bureau – Salle de bains – WC séparé avec lave-mains Demande de location (s'ouvre dans un nouvel onglet) Imprimer (s'ouvre dans un nouvel onglet) Adresse Rue Mina-Audemars 3 1204 Genève, Suisse Caractéristiques Prix : CHF 5'050.00 Loyer net : CHF 4'800.00 Charges : CHF 250.00 Nombre de pièces : 5 Etage : 3ème étage Disponible dès : 01/01/2027 Ascenseur, accès aux transports publics, proximité des commerces, terrasse, digicode, interphone. Imprimer Visite RÉGIE DU CENTRE SA, Service location +41(0)22 319 65 65 location@regieducentre.ch"
+  },
+  {
+   "hash": "f4110d4cbb3c2700",
+   "source_id": "gerofinance",
+   "source": "Gerofinance / Régie du Rhône",
+   "kind": "regie",
+   "href": "https://www.gerofinance.ch/immo-3157-100277539-joli-appartement-pieces-7eme-etage.html",
+   "text": "Joli appartement de 2 pièces au 7ème étage Aigle 2 pièce(s) • CHF 890.- Découvrir ce bien",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "fd90ea5edc2fb524",
+   "source_id": "gerofinance",
+   "source": "Gerofinance / Régie du Rhône",
+   "kind": "regie",
+   "href": "https://www.gerofinance.ch/281890-101010-la-tour-de-peilz-appartement-de-4-5-pieces-au-1er-etage",
+   "text": "Appartement de 4.5 pièces au 1er étage La Tour-de-Peilz 4.5 pièce(s) • CHF 2'490.- Découvrir ce bien",
+   "pre": "check",
+   "weak": false,
+   "detail": "11 photos LA TOUR-DE-PEILZ | APPARTEMENT Appartement de 4.5 pièces au 1er étage 4.5 Référence 281890.101010 Fiche du bien Loyer net : CHF 2'490.- Charges : CHF 250.- CONTACT FORMULAIRE D'INSCRIPTION Visite: HAEMMERLI Vanessa vanessa.haemmerli@grrsa.ch +41 21 925 71 49 Caractéristiques Type : Appartement Loyer net : CHF 2'490.- Charges : CHF 250.- Pièce(s) : 4.5 Etage(s) : 1 Disponibilité : 15/12/2026 Année de construction : 0 Descriptif Dans un quartier résidentiel calme et agréable de la Tour-de-Peilz, logement proche des transports publics Nous vous proposons un bel appartement de 4.5 pièces au 1er étage comprenant: - un hall - une cuisine agencée et équipée - un séjour/salle à manger avec balcon - une salle de douche avec colonne de lavage - une salle de bains - trois chambres dont une avec des armoires murales - 3 balcons - un grenier Une place de parc est proposées avec ce bien au loyer de CHF 100.00/ mois Photos non contractuelles Votre garantie de loyer sans dépôt bancaire Dès CHF 25.-CALCULEZ VOTRE PRIME ‹ › Emplacement du bien - Route de Sichoz 24, 1814 - La Tour-de-Peilz, Suisse Emplacement du bien - Route de Sichoz 24, 1814 - La Tour-de-Peilz, Suisse Contact visite: HAEMMERLI Vanessa vanessa.haemmerli@grrsa.ch +41 21 925 71 49 Contactez-nous pour plus d'informations Je souhaite être contacté Je désire recevoir le dossier complet Je souhaite visiter ce bien * Champs obligatoire En remplissant ce formulaire, je reconnais avoir lu et compris la politique de confidentialité et j'accepte que mes informations soient traitées et utilisées conformément à celle-ci. Les biens aux alentours Exclusif : Élégance contemporaine et douceur de... La Tour-de-Peilz 2.5 pièce(s) • 1 chambre(s) CHF 1'450.- Découvrir ce bien L'art de vivre en triplex entre esprit maison et... La Tour-de-Peilz 6.5 pièce(s) • 4 chambre(s) CHF 4'000.- Découvrir ce bien"
+  },
+  {
+   "hash": "9ed739ce1aeee30f",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/superbe-appartement-moderne-champel-1628821",
+   "text": "1 2 3 4 NEW CHF 5'000.-/mois Appartement 4 pièces 1206 Genève, Contactez l'agence pour l'adresse 110 m2214",
+   "pre": "check",
+   "weak": false,
+   "detail": "Afficher toutes les photos Pour visiter Contactez Soline FLORENTIN 078.../ Appeler pour visiter hel.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 4 pièces CHF 5'000.-/mois 1206 Genève, Demander l'adresse exacte 110 m² • 2 chambres • 1 salle de bain • 4 pièces Votre garantie de loyer Superbe appartement moderne-CHAMPEL Description du bien Magnifique appartement de 110m2 idéalement situé dans une résidence très calme, à proximité de toutes les commodités et à 2 minutes du Parc Bertrand. La partie jour se compose d'un magnifique séjour, d'une sublime cuisine ouverte récente tout équipée, de placards de rangement et d'un balcon. La partie nuit donne accès à 2 belles chambres dont une avec un magnifique dressing italien, un toilette séparé et une salle de bain. Une cave, un box et une place de parking extérieure complètent ce bien. Loyer : CHF 4'700.- Charges : CHF 300.- Bail long terme. Disponible tout de suite. Appartement meublé. À saisir très rapidement ! Afficher plus Informations complémentaires 4ème étage 110 m² (surface utilisable) Disponibilité sur demande Référence 87691779I Équipements Ascenseur Parking Garage Balcon Meublé Garantie de loyer flexible, avec ou sans dépôt bancaire Prévoyez votre garantie de loyer et économisez 20% DÉBUT DE VOTRE BAIL MONTANT (ESTIMÉ) DE LA GARANTIE DE LOYER i CHF VOTRE PRIME 2026 CHF CHF PRIME ANNUELLE DÈS 2027 CHF Obtenir ma remise de 20% Localisation Bien proposé par Luxity Suisse Luxity Suisse Soline FLORENTIN Rue Rodolphe-Toepffer 8 Genève Site internet de Luxity Suisse Tous les objets résidentiels en vente ou à louer Pour visiter Contactez Soline FLORENTIN 078.../ Appeler pour visiter hel.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "5ba45d988e4f3f13",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/bel-appartement-balcon-champel-1628822",
+   "text": "1 2 3 4 NEW CHF 3'210.-/mois (+350.- charges) Appartement 4 pièces 1206 Genève, Contactez l'agence pour l'adresse 90 m2214",
+   "pre": "check",
+   "weak": false,
+   "detail": "Afficher toutes les photos Pour visiter Contactez Soline FLORENTIN 078.../ Appeler pour visiter hel.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 4 pièces CHF 3'210.-/mois (+350.- charges) 1206 Genève, Demander l'adresse exacte 90 m² • 2 chambres • 1 salle de bain • 4 pièces Votre garantie de loyer Bel appartement avec balcon à Champel Description du bien Situé au coeur de Champel, à seulement 5 minutes à pied de la gare, cet agréable appartement traversant bénéficie d'une belle luminosité et d'une vue dégagée sur le Jura. Il offre deux chambres, un spacieux séjour avec espace repas, une cuisine, une salle de bains, un WC séparé ainsi qu'un balcon. Une cave complète ce bien, avec possibilité de louer un box de garage. Loyer : CHF 3'560.? charges comprises Garage : CHF 250.?/mois en sus. Afficher plus Informations complémentaires 5ème étage Disponibilité sur demande Référence 87689360 Garantie de loyer flexible, avec ou sans dépôt bancaire Prévoyez votre garantie de loyer et économisez 20% DÉBUT DE VOTRE BAIL MONTANT (ESTIMÉ) DE LA GARANTIE DE LOYER i CHF VOTRE PRIME 2026 CHF CHF PRIME ANNUELLE DÈS 2027 CHF Obtenir ma remise de 20% Localisation Bien proposé par Luxity Suisse Luxity Suisse Soline FLORENTIN Rue Rodolphe-Toepffer 8 Genève Site internet de Luxity Suisse Tous les objets résidentiels en vente ou à louer Pour visiter Contactez Soline FLORENTIN 078.../ Appeler pour visiter hel.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "2a07002b2971ab6b",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/comptoir-immobilier-geneve-29/tres-bel-appartement-style-ancien-rez-chaussee-terrasse-1628683",
+   "text": "1 2 3 4 5 6 7 NEW CHF 3'150.-/mois (+170.- charges) Appartement 3 pièces Genève, Avenue de Champel 65 68 m23",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "4320c1c941a1c3e1",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/pilet-renaud-locations-443/-1628766",
+   "text": "1 2 3 NEW CHF 1'900.-/mois (+225.- charges) Appartement 3 pièces Genève, Rue de Carouge 23 64 m23",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "072b5b3929711f80",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/zimmermann-immobilier-772/studio129-1628775",
+   "text": "NEW CHF 1'500.-/mois (+125.- charges) Studio 1 pièce Genève, Rue Maunoir 29 m21",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "83556239e9c48464",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-hugo-de-senger-5-1205-geneve/86624469/",
+   "text": "Location 1’590 CHF Appartement 2 pièces 1205 Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "d8c6456d0f7014de",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-hugo-de-senger-5-1205-geneve/86624458/",
+   "text": "Location 1’690 CHF Appartement 2 pièces 1205 Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
