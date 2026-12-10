@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T10:11:04+00:00",
+ "at": "2026-12-10T12:11:04+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -34,17 +34,17 @@
    "http": 200,
    "url": "https://www.rosset.ch/louer",
    "resolved_url": null,
-   "final_url": "https://www.rosset.ch/louer?page=2",
+   "final_url": "https://www.rosset.ch/louer?page=3",
    "title": "Biens à louer | Rosset",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
+   "cards": 72,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -151,7 +151,7 @@
     "Suivant"
    ],
    "cards": 20,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -175,7 +175,7 @@
     "Plus d’informations",
     "J'ai compris"
    ],
-   "cards": 36,
+   "cards": 30,
    "new": 0,
    "new_check": 0
   },
@@ -239,7 +239,7 @@
     "Mise en valeur & financement"
    ],
    "cards": 20,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -756,8 +756,8 @@
     "Page dot 2"
    ],
    "cards": 58,
-   "new": 0,
-   "new_check": 0
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "regie-centre",
@@ -1123,8 +1123,8 @@
     "Notre régie",
     "Nos valeurs"
    ],
-   "cards": 26,
-   "new": 0,
+   "cards": 25,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -1413,7 +1413,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
+   "cards": 23,
    "new": 0,
    "new_check": 0
   },
@@ -1448,17 +1448,17 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
-   "pages": 2,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
+   "cards": 33,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -1470,18 +1470,18 @@
    "http": 200,
    "url": "https://www.gerances.ch/a-louer",
    "resolved_url": null,
-   "final_url": "https://www.gerances.ch/a-louer/page/3",
-   "title": "À Louer – Page 3 – GPF Gestion de Patrimoine Foncier SA | Votre agence immobilière à Genève",
-   "pages": 3,
+   "final_url": "https://www.gerances.ch/a-louer/page/2",
+   "title": "À Louer – Page 2 – GPF Gestion de Patrimoine Foncier SA | Votre agence immobilière à Genève",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 36,
-   "new": 1,
-   "new_check": 1
+   "cards": 24,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "dunand",
@@ -2413,61 +2413,20 @@
    "id": "iseli",
    "name": "Iseli Immobilier",
    "niveau": 3,
-   "status": "no_cards",
+   "status": "no_rent_page_found",
    "robots": "ok",
    "http": 200,
    "url": "https://www.regieiseli.ch",
-   "resolved_url": "https://www.iseli-immobilier.ch/#biens",
-   "final_url": "https://www.iseli-immobilier.ch/#biens",
-   "title": "Iseli Immobilier - Régie Immobilière depuis 1972",
-   "pages": 1,
-   "end": "no_next",
+   "resolved_url": null,
+   "final_url": null,
+   "title": null,
+   "pages": 0,
+   "end": null,
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "LOUER ACHETER DOCUMENTS UTILES À PROPOS CONTACT FR RÉGIE IMMOBILIÈRE FAMILIALE DEPUIS 1972 50 ans d'expertise familiale, au plus près de vos besoins. Fondée par leur père et désormais portée par ses fils, notre régie perpétue une vision où proximité, confiance et fiabilité sont essentielles. Grâce à une expertise transmise de génération en génération, nous accompagnons propriétaires et locataires avec une attention personnalisée et un sens affirmé des responsabilités. Chaque bien compte, chaque relation aussi. Découvrez nos biens Consultez nos offres disponibles en ligne ou contactez-nous directement. N’hésitez pas à venir nous rendre visite en agence, nous vous accueillerons avec plaisir. A LOUER A ACHETER COOPÉRATIVES D’HABITATIONS Habiter autrement, construire ensemble. Partenaires engagés des coopératives d’habitation, nous accompagnons leurs projets avec une approche collaborative et durable. Notre objectif : favoriser des lieux de vie accessibles, solidaires et bien intégrés dans leur quartier. Grâce à notre expérience, nous soutenons chaque étape, de la gestion au développement, afin de créer des espaces mettant l’humain et la communauté au cœur. Nos services Copropriété Administration des PPE : organisation des assemblées, gestion financière, suivi des décisions et entretien des parties communes. Gérance Gestion quotidienne des biens immobiliers : suivi locatif, entretien, relations avec les locataires et propriétaires. Vente & Promotion Accompagnement lors de l’acqui",
-   "nav_hints": [
-    "Iseli Immobilier",
-    "LOUER",
-    "LOUER",
-    "ACHETER",
-    "ACHETER",
-    "DOCUMENTS UTILES",
-    "DOCUMENTS UTILES",
-    "À PROPOS",
-    "À PROPOS",
-    "CONTACT",
-    "CONTACT",
-    "FR",
-    "FR",
-    "FR",
-    "FR",
-    "FR",
-    "FR",
-    "FR",
-    "RÉGIE IMMOBILIÈRE FAMILIALE DEPUIS 1972",
-    "Découvrez nos biens",
-    "A LOUER",
-    "A LOUER",
-    "A LOUER",
-    "A ACHETER",
-    "A ACHETER",
-    "A ACHETER",
-    "COOPÉRATIVES D’HABITATIONS",
-    "Habiter autrement, construire ensemble.",
-    "Habiter autrement,",
-    "Nos services",
-    "Nos services",
-    "Navigation services",
-    "Service précédent",
-    "Service suivant",
-    "Copropriété",
-    "Gérance",
-    "Vente & Promotion",
-    "Technique",
-    "Coopérative",
-    "Comptabilité"
-   ],
+   "page_excerpt": null,
+   "nav_hints": null,
    "cards": 0,
    "new": 0,
    "new_check": 0
@@ -2910,8 +2869,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 2,
-   "new_check": 1
+   "new": 3,
+   "new_check": 2
   },
   {
    "id": "homegate",
@@ -2929,7 +2888,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a67b7dff0ab89881 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a67c2d76eb38ebe3 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
