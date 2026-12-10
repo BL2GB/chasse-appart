@@ -1,0 +1,48 @@
+{
+ "at": "2026-12-10T10:11:04+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "a4bb2218ab7a1e9b",
+   "source_id": "bory",
+   "source": "Bory & Cie",
+   "kind": "regie",
+   "href": "https://www.bory.ch/louer/70002-maison-rare-dans-la-campagne-genevoise",
+   "text": "Détails La Renfile 25 1254 Jussy CHF 6'200 / MOIS 7 pièces 237 m2 rez-de-chaussée",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "96f2489b6009a0d9",
+   "source_id": "cgi",
+   "source": "CGi / Gérances (Simonin)",
+   "kind": "regie",
+   "href": "https://www.gerances.ch/propriete/visite-groupee-le-11-12-2026-a-11h30-bel-appartement-de-4-pieces-et-demie-avec-balcon-a-versoix",
+   "text": "LOCATION CHF 2 250 / mois VISITE GROUPÉE LE 11.12.2026 À 11H30 – Bel appartement de 4 pièces et demie avec balcon à Versoix Versoix 78.1 m²",
+   "pre": "check",
+   "weak": false,
+   "detail": "Retour aux annonces APPARTEMENT LOCATION VISITE GROUPÉE LE 11.12.2026 À 11H30 – Bel appartement de 4 pièces et demie avec balcon à Versoix Versoix 1 / 2 TYPE DE BIEN Appartement CHF TRANSACTION Location PIÈCES 4.5 pièces SURFACE 78.1 m² Caractéristiques Type de bien Appartement Surface habitable 78.1 m² Pièces 4.5 Étage 0 Équipements et confort Balcon Oui Informations financières Loyer CHF 2 250 / mois Provisions sur charges CHF 180 Situation Ville Versoix Pays CH Adresse Avenue Théodore-Vernes 14 Description Situé dans un quartier résidentiel de Versoix, à proximité des commerces, des établissements scolaires, des transports publics et de la gare CFF, cet agréable appartement de 4 pièces et demie bénéficie d’un environnement privilégié, non loin des rives du lac Léman. Au rez-de-chaussée, il se compose comme suit : – Un hall d’entrée avec armoires de rangement ; – Une cuisine entièrement aménagée et équipée ; – Un séjour ; – Deux chambres ; – Une salle de bains avec WC ; – Un WC séparé ; – Un balcon. Une cave complète ce bien. L’immeuble dispose également d’une buanderie commune et d’un local à vélos. Une place de parc extérieure est disponible en sus, au loyer mensuel de CHF 120.00. Conditions locatives : – Loyer mensuel : CHF 2’250.00 – Charges mensuelles : CHF 180.00 – Total mensuel : CHF 2’430.00 Disponible à la location dès le 15 décembre 2026. VISITE GROUPÉE : le vendredi 11 décembre 2026 à 11h30, directement sur place, avenue Théodore-Vernes 14, 1290 Versoix. N’hésitez pas à consulter notre site internet [www.gerances.ch](https://www.gerances.ch). Vous y retrouverez l’ensemble de nos biens disponibles à la location et pourrez accéder aux différents services que nous proposons. Localisation + − Leaflet | © OpenStreetMap contributors Visite virtuelle LOYER CHF 2 250 / mois Réf. 87690041 Erika ARSENIO erika.arsenio@gerances.ch +41228090827 Je veux être contacté Votre message sera envoyé à Erika ARSENIO Réf. 87690041 — VISITE GROUPÉE LE 11.12.2026 À 11H30 – Bel appartement de 4 pièces et demie avec balcon à Versoix Votre nom Votre email Votre téléphone Message ENVOYER MA DEMANDE À DÉCOUVRIR AUSSI Biens similaires LOCATION CHF 2 500 / mois Vaste 3.5 pièces au 2ème étage Genève LOCATION CHF 2 500 / mois Un cadre de vie contemporain au cœur de la campagne genevoise Plan-les-Ouates 90 m² LOCATION CHF 2 775 / mois Appartement de 4,5 pièces au 6ème étage Le Grand-Saconnex 77 m²"
+  },
+  {
+   "hash": "46f38ac96cd5d19f",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/chemin-de-la-caroline-20-1213-petit-lancy/86623629/",
+   "text": "Location 1’750 CHF Appartement 4 pièces 1213 Petit-Lancy",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "28be69f4ecf58f86",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1213-petit-lancy/86424035/",
+   "text": "Location 900 CHF Chambre individuelle 1 pièce 1213 Petit-Lancy",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
