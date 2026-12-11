@@ -1,0 +1,110 @@
+{
+ "at": "2026-12-11T12:10:58+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "69e90bb94da998e0",
+   "source_id": "rosset",
+   "source": "Rosset & Cie",
+   "kind": "regie",
+   "href": "https://www.rosset.ch/louer/appartement/charmant-studio-au-dernier-etage-305143-000033",
+   "text": "Nouveau Gland, Rue de Malagny 4 Charmant studio au dernier étage CHF 1’100/mois (+ CHF 60 charges) Régime: Libre 32 m2 1.5 p. 15-01-2027",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "bf7927e37668ca0a",
+   "source_id": "ribordy",
+   "source": "Ribordy Immobilier",
+   "kind": "regie",
+   "href": "https://ribordysa.ch/rental-listings/a-deux-pas-du-lac-et-de-la-gare-cff-tres-beau-2-0-pieces-avec-cachet-entierement-renove/",
+   "text": "CHF 1'700.- Genève | Genève A deux pas du lac et de la gare CFF, très beau 2.0 pièces avec cachet entièrement rénové ! à Genève | Genève 2 1 1 36 m2",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "ba6c48698bb7d20f",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/belair-realestate-1187/chambre-lumiere-45-pieces-renove-champel-piscine-1614421",
+   "text": "1 2 3 4 5 6 7 8 9 10 11 12 NEW Annonce recommandée par l'agence CHF 5'780.-/mois Appartement 4.5 pièces Genève, CHAMPEL Lumineux & traversant 4.5",
+   "pre": "check",
+   "weak": false,
+   "detail": "Afficher toutes les photos Pour visiter Contactez BELAIR RealEstate 022.../ Appeler pour visiter inf.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 4.5 pièces CHF 5'780.-/mois 1206 Genève, CHAMPEL Lumineux & traversant 4.5 pièces Votre garantie de loyer Chambre & Lumière: 4,5 pièces rénové à Champel avec Piscine Description du bien Parc Bertrand – Charme et lumière À deux pas du parc Bertrand, découvrez ce superbe appartement traversant de 4,5 pièces, entièrement rénové avec des finitions soignées, au sein d’une résidence de standing avec piscine extérieure. Baigné de lumière naturelle, cet appartement conjugue le charme de l’ancien et le confort contemporain. Ses volumes généreux, ses hauts plafonds, ses moulures et son parquet lui confèrent un cachet indéniable. Le vaste séjour s’ouvre sur un agréable espace extérieur privatif, idéal pour profiter des beaux jours et recevoir en toute convivialité. La cuisine neuve, entièrement équipée, dispose également d’un espace repas. L’espace nuit se compose d’une grande suite parentale avec salle de bains privative et armoires intégrées, ainsi que d’une seconde chambre, idéale comme chambre d’enfant ou bureau. Une seconde salle d’eau avec douche, un espace bureau supplémentaire, de nombreux rangements, un emplacement prévu pour une colonne lave-linge et sèche-linge, ainsi qu’une entrée principale et une entrée de service complètent ce bien. Les atouts : Appartement traversant et particulièrement lumineux Rénovation intégrale et finitions soignées Grande suite parentale Beaux volumes et cachet de l’ancien Espace extérieur privatif Résidence de standing avec piscine extérieure Parking couvert disponible en option Proximité immédiate du parc Bertrand, des commerces et des transports publics Une adresse prisée offrant un cadre de vie privilégié, entre verdure, confort et tranquillité au cœur de Genève. Loyer mensuel : CHF 5'780.– Provision de charges : CHF 200.– Total mensuel : CHF 5'980.– Place de parking couvert disponible sur demande : CHF 300.–/mois (facultative). Afficher plus Informations complémentaires Rénové(e) en 2026 Disponible dès le 14.12.2026 Référence 126 à Champel Équipements Ascenseur Vue Parking Garage Balcon Piscine Garantie de loyer flexible, avec ou sans dépôt bancaire Prévoyez votre garantie de loyer et économisez 20% DÉBUT DE VOTRE BAIL MONTANT (ESTIMÉ) DE LA GARANTIE DE LOYER i CHF VOTRE PRIME 2026 CHF CHF PRIME ANNUELLE DÈS 2027 CHF Obtenir ma remise de 20% Localisation Calculez vos temps de trajet De : 1206 Genève, CHAMPEL Lumineux & traversant À : saisissez votre destination (travail, école…) Bien proposé par BELAIR RealEstate BELAIR RealEstate Rue de Saint-Jean 86 Genève Site internet de BELAIR RealEstate Tous les objets résidentiels à louer Pour visiter Contactez BELAIR RealEstate 022.../ Appeler pour visiter inf.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "ba079175fe3888a0",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "521 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "77678bad164aa62d",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/ribordy-immobilier-geneve-1290/deux-pas-lac-gare-cff-tres-beau-20-pieces-cachet-entierement-renove-1629887",
+   "text": "1 2 3 4 5 NEW CHF 1'700.-/mois Appartement 2 pièces Genève, Rue Sismondi 6 36 m2112",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "a26c7b90190e4397",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "521 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "ffda595ac2b22ba6",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/avenue-leon-gaud-14-1206-geneve/86609120/",
+   "text": "Location 2’055 CHF Appartement 2 ½ pièces 1206 Genève",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "0501a08a65667fca",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/ch-du-champ-baron-10-12-8-1209-geneve/86627317/",
+   "text": "Location 3’570 CHF Appartement 4 pièces 1209 Genève",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "dc2606df53810ab5",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-maunoir-1207-genf/86627257/",
+   "text": "Priority Location 2’780 CHF Appartement 4 pièces 1207 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "3230e80668205d10",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-de-vermont-42-1202-geneva/86627140/",
+   "text": "Priority Location 2’200 CHF TemporaireMeublé Appartement 3 pièces 1202 Geneva",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
