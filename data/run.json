@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:10:56+00:00",
+ "at": "2026-12-11T18:10:57+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,16 +14,16 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 4,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 32,
-   "new": 1,
-   "new_check": 1
+   "cards": 22,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "rosset",
@@ -56,17 +56,17 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
+   "cards": 72,
+   "new": 2,
    "new_check": 0
   },
   {
@@ -280,9 +280,16 @@
     "Surface\n50 à 100 m²\n100 à 150 m²",
     "Pièces\n2 à 4\n4 à 6\n6 à 8",
     "Pièces\n2 à 4\n4 à 6\n6 à 8",
-    "16 annonces disponibles",
+    "17 annonces disponibles",
     "Supprimer les filtres",
     "Supprimer les filtres",
+    "300 CHF",
+    "300 CHF",
+    "GENÈVE / Av. de Champel 71",
+    "GENÈVE",
+    "Av. de Champel 71",
+    "PARKING INTÉRIEUR N°12 AU 1ER SOUS-SOL",
+    "LIRE LA SUITE",
     "3'300 CHF",
     "3'300 CHF",
     "LE GRAND-SACONNEX",
@@ -292,17 +299,10 @@
     "1'650 CHF",
     "GENÈVE / Rue de l'Ancien-Port 14",
     "GENÈVE",
-    "Rue de l'Ancien-Port 14",
-    "LIRE LA SUITE",
-    "1'850 CHF",
-    "1'850 CHF",
-    "GENÈVE / Rue de l'Ancien-Port 14",
-    "GENÈVE",
-    "Rue de l'Ancien-Port 14",
-    "LIRE LA SUITE"
+    "Rue de l'Ancien-Port 14"
    ],
-   "cards": 16,
-   "new": 0,
+   "cards": 17,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -428,8 +428,8 @@
     "CHF 2'600.-"
    ],
    "cards": 32,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "fm-management",
@@ -525,18 +525,18 @@
    "http": 200,
    "url": "https://eam-sa.com/rental-listings/",
    "resolved_url": null,
-   "final_url": "https://eam-sa.com/rental-listings/page/3/",
-   "title": "Biens à la location Archive - Page 3 sur 3 - Estate Agency Management",
-   "pages": 3,
+   "final_url": "https://eam-sa.com/rental-listings/page/2/",
+   "title": "Biens à la location Archive - Page 2 sur 3 - Estate Agency Management",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 13,
-   "new": 3,
-   "new_check": 3
+   "cards": 11,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "millenium",
@@ -1369,9 +1369,9 @@
     "Mes favoris",
     "Mes favoris"
    ],
-   "cards": 2,
-   "new": 0,
-   "new_check": 0
+   "cards": 3,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "grange",
@@ -1435,7 +1435,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 34,
+   "cards": 33,
    "new": 0,
    "new_check": 0
   },
@@ -2817,18 +2817,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-8?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 8 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 8,
-   "end": "incremental",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-29?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 29 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 29,
+   "end": "no_next",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 211,
-   "new": 7,
-   "new_check": 5
+   "cards": 718,
+   "new": 43,
+   "new_check": 37
   },
   {
    "id": "flatfox",
@@ -2869,8 +2869,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 2,
-   "new_check": 2
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2888,7 +2888,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a685caa60ff7cb80 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6867a988a02812b Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
