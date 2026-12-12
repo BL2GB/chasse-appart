@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-12T14:10:56+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "f75c3119b9949d4a",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540433",
+   "text": "12345678910Top CHF 6'300.-/mois (+450.- charges) Duplex 7 piècesCarouge GE, Route de Drize 14160 m25 2 7",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "8ad51b271d0c77ac",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/agences/geneve/geneve/elite-relocation-2982",
+   "text": "12345678910Top CHF 6'300.-/mois (+450.- charges) Duplex 7 piècesCarouge GE, Route de Drize 14160 m25 2 7",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
