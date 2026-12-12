@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-12T18:30:51+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "8c2b34ff888888f6",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/n20-immobilier-sarl-2874/bel-appartement-4-pieces-les-acacias-1622795",
+   "text": "1234TopAnnonce recommandée par l'agence CHF 2'500.-/mois (+290.- charges) Appartement 4 pièces1227 Carouge GE, Contactez l'agence pour l'adresse73 m24",
+   "pre": "check",
+   "weak": true
+  },
+  {
+   "hash": "5088d54372e1f101",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/agences/geneve/geneve/n20-immobilier-sarl-2874",
+   "text": "1234TopAnnonce recommandée par l'agence CHF 2'500.-/mois (+290.- charges) Appartement 4 pièces1227 Carouge GE, Contactez l'agence pour l'adresse73 m24",
+   "pre": "check",
+   "weak": false,
+   "detail": "1356 2181 + – © MapTiler © OpenStreetMap contributors Accueil / Agences N20 Immobilier Sàrl Contacter l'agence N20 Immobilier Sàrl Cours des Bastions 13 1205 Genève Téléphone: 076 418 ... https://n20immobilier.ch/ ...act@n20immobilier.ch Afficher tous les objets résidentiels à louer Remplissez le formulaire pour que nous prenions contact avec vous Civilité * Nom * Prénom * Adresse * NPA * Ville * E-mail * Confirmer l'e-mail * Téléphone * Saisissez votre demande * Je souhaite recevoir la newsletter d'immobilier.ch Envoyer"
+  }
+ ]
+}
