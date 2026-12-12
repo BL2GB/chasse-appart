@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-12T18:10:58+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "ca38880177e2a5f1",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/quai-gustave-ador-2-1207-geneve/86629580/",
+   "text": "Location 3’571 CHF Appartement 3 pièces 1207 Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "3424ce392c39cc65",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1207-genf/86629553/",
+   "text": "Priority Location 15’000 CHF Appartement 2 pièces 1207 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
