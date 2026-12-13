@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-13T17:59:53+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "5562bb90b0646a59",
+   "source_id": "eam",
+   "source": "EAM SA",
+   "kind": "regie",
+   "href": "https://eam-sa.com/rental-listings/studio-meuble-a-proximite-des-hug-et-de-luniversite-de-geneve/",
+   "text": "CHF 1'660.- Genève | Plainpalais Studio meublé à proximité des HUG et de l'Université de Genève à Genève | Plainpalais 1 1 1 18 m2",
+   "pre": "check",
+   "weak": false,
+   "detail": "Suivant Studio meublé à proximité des HUG et de l'Université de Genève Suisse, Genève | Plainpalais + 0 Description Référence: A-26-034 Pièces: 1 Nb de salles de bain: 1 Nb de chambres: 1 Surfaces: 18 m2 Surface utile: 18 m2 État: Bon Description Joli studio meublé dans quartier vivant, cuisine équipée, salle de douche et wc . Situé dans le quartier de Plainpalais, l'immeuble est stratégiquement situé entre les HUG et la place des Philosophes. Idéalement proche de toutes les commodités ainsi que de l'Université de Genève, il s'agit là d'un parfait pied-à-terre ou logement étudiant. Disponibilité: 1er août 2026 Loyer: CHF 1'600.- Charges mensuelles: CHF 60.- Visites: nous contacter via l'onglet email uniquement Adresse 1205 Genève Sur la carte CHF 1'660.- Agent immobilier SANDRA SHADMAN E-mail shadman@eam-sa.com Téléphone +41 76 576 94 25 ENVOYER UN MESSAGE"
+  },
+  {
+   "hash": "ed131aff185f64b7",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/cesar-roux-1206-genf/86630641/",
+   "text": "Priority Location 2’069 CHF Appartement 3 pièces 1206 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
