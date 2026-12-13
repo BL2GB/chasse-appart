@@ -1,0 +1,70 @@
+{
+ "at": "2026-12-13T10:10:56+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "1418414f3ae880ad",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540418",
+   "text": "12345678910Top CHF 4'650.-/mois (+350.- charges) Duplex 5 piècesCarouge GE, Route de Drize 14120 m23 2 5",
+   "pre": "check",
+   "weak": true
+  },
+  {
+   "hash": "77998690a9052a38",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/agences/geneve/geneve/elite-relocation-2982",
+   "text": "12345678910Top CHF 4'650.-/mois (+350.- charges) Duplex 5 piècesCarouge GE, Route de Drize 14120 m23 2 5",
+   "pre": "check",
+   "weak": false,
+   "detail": "622 2181 + – © MapTiler © OpenStreetMap contributors Accueil / Agences Elite Relocation Contacter l'agence Elite Relocation 40, rue Maurice-Braillard 1202 Genève Téléphone: 079 432 ... https://elite-relocation.ch/ ...nfo@elite-relocation.ch Afficher tous les objets résidentiels à louer Afficher tous les objets commerciaux à louer Remplissez le formulaire pour que nous prenions contact avec vous Civilité * Nom * Prénom * Adresse * NPA * Ville * E-mail * Confirmer l'e-mail * Téléphone * Saisissez votre demande * Je souhaite recevoir la newsletter d'immobilier.ch Envoyer"
+  },
+  {
+   "hash": "8954778e6bc11800",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/dage-sarl-1361/exclusivite-penthouse-dexception-1630435",
+   "text": "1 2 3 4 NEW Annonce recommandée par l'agence CHF 12'500.-/mois (+300.- charges) Attique 11 pièces 1206 Genève, Contactez l'agence pour l'adresse 337 m211",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "eaa84e0523b142ee",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/chemin-des-crets-de-pregny-17b-geneve-1218-le-gran/86608049/",
+   "text": "Priority Location 5’500 CHF Appartement 5 pièces 1218 Le Grand-Saconnex",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "0dc17f4521856c78",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-de-saint-jean-72-1201-genf/86592381/",
+   "text": "Priority Location 4’800 CHF Appartement 6 pièces 1201 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "2b838de16c8f4d62",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/jean-antoine-gautier-5-1201-genf/86585894/",
+   "text": "Location 2’760 CHF Appartement 2 ½ pièces 1201 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  }
+ ]
+}
