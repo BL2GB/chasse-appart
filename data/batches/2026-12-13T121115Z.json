@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-13T12:11:15+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "59ee1e37401cd886",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/dage-sarl-1361/exclusivite-penthouse-dexception-1630435",
+   "text": "1 2 3 4 5 NEW Annonce recommandée par l'agence CHF 12'500.-/mois (+300.- charges) Attique 11 pièces 1206 Genève, Contactez l'agence pour l'adresse 337 m211",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "2dcfba8d81944dac",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/avenue-de-miremont-1206-genf/86630285/",
+   "text": "Location 750 CHF Chambre individuelle 1 pièce 1206 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
