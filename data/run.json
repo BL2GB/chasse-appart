@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T17:59:53+00:00",
+ "at": "2026-12-13T18:11:12+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 23,
+   "cards": 22,
    "new": 0,
    "new_check": 0
   },
@@ -86,7 +86,9 @@
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": [],
+   "nav_hints": [
+    "Louer"
+   ],
    "cards": 30,
    "new": 0,
    "new_check": 0
@@ -175,7 +177,7 @@
     "Plus d’informations",
     "J'ai compris"
    ],
-   "cards": 36,
+   "cards": 18,
    "new": 0,
    "new_check": 0
   },
@@ -525,18 +527,18 @@
    "http": 200,
    "url": "https://eam-sa.com/rental-listings/",
    "resolved_url": null,
-   "final_url": "https://eam-sa.com/rental-listings/page/3/",
-   "title": "Biens à la location Archive - Page 3 sur 3 - Estate Agency Management",
-   "pages": 3,
+   "final_url": "https://eam-sa.com/rental-listings/page/2/",
+   "title": "Biens à la location Archive - Page 2 sur 3 - Estate Agency Management",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 14,
-   "new": 1,
-   "new_check": 1
+   "cards": 11,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "millenium",
@@ -1435,7 +1437,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 34,
+   "cards": 33,
    "new": 0,
    "new_check": 0
   },
@@ -1897,25 +1899,25 @@
     "Linkedin",
     "Linkedin",
     "Linkedin",
-    "Advanced\nClear\nSearch",
-    "Advanced\nClear\nSearch",
-    "Advanced\nClear\nSearch",
-    "Advanced\nClear\nSearch",
-    "Advanced\nClear\nSearch",
-    "Advanced",
-    "Advanced",
-    "Clear",
-    "Clear",
-    "Search",
-    "Search",
-    "Chercher",
-    "Price Range",
-    "Price Range",
-    "Price Range",
-    "Price Range",
-    "Other Features"
+    "À louer\nÀ vendre\nLoué\nVendu",
+    "À louer\nÀ vendre\nLoué\nVendu",
+    "À louer\nÀ vendre\nLoué\nVendu",
+    "À louer",
+    "À vendre",
+    "Loué",
+    "Vendu",
+    "Commercial",
+    "- Office",
+    "- Shop",
+    "Residential",
+    "- Apartment",
+    "- Condo",
+    "- Single Family Home",
+    "- Studio",
+    "- Villa",
+    "All Cities\n1234\nGeneva\nGenève"
    ],
-   "cards": 5,
+   "cards": 6,
    "new": 0,
    "new_check": 0
   },
@@ -2795,8 +2797,8 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540418",
-   "title": "Duplex 5 pces 120 m2 à louer à Carouge GE | CHF 4'650.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540433",
+   "title": "Duplex 7 pces 160 m2 à louer à Carouge GE | CHF 6'300.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2865,11 +2867,10 @@
     "Alertes e-mail",
     "Zoom in",
     "Zoom out",
-    "S'abonner",
-    "Gérer mes préférences"
+    "S'abonner"
    ],
    "cards": 400,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2888,7 +2889,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a696e4c1eb5dd74d Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a696f55e3c8a1a0b Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
