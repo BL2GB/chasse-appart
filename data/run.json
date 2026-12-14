@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T14:11:08+00:00",
+ "at": "2026-12-14T16:11:02+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 21,
+   "cards": 22,
    "new": 0,
    "new_check": 0
   },
@@ -56,40 +56,40 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=4",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 4,
-   "end": "no_next",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 88,
-   "new": 2,
+   "cards": 48,
+   "new": 0,
    "new_check": 0
   },
   {
    "id": "moser-vernet",
    "name": "Moser Vernet",
    "niveau": 1,
-   "status": "partial",
+   "status": "ok",
    "robots": "ok",
    "http": 200,
    "url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "resolved_url": null,
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
-   "pages": 1,
-   "end": "error",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
-   "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+   "stopped_early": true,
+   "error": null,
    "page_excerpt": null,
-   "nav_hints": [],
+   "nav_hints": null,
    "cards": 31,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bory",
@@ -176,7 +176,7 @@
     "J'ai compris"
    ],
    "cards": 36,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -410,6 +410,10 @@
     "Salon",
     "Surface du terrain",
     "Surface du terrain",
+    "CHF 180.-",
+    "CHF 180.-",
+    "CHF 180.-",
+    "Genève | Genève",
     "CHF 2'400.-",
     "CHF 2'400.-",
     "CHF 2'400.-",
@@ -421,11 +425,7 @@
     "2",
     "2",
     "1",
-    "1",
-    "70 m2",
-    "70 m2",
-    "2",
-    "CHF 2'600.-"
+    "1"
    ],
    "cards": 32,
    "new": 0,
@@ -557,8 +557,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 48,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "vpi",
@@ -865,7 +865,7 @@
     "+",
     "−"
    ],
-   "cards": 29,
+   "cards": 27,
    "new": 0,
    "new_check": 0
   },
@@ -1448,18 +1448,18 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
-   "pages": 3,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
-   "new": 2,
-   "new_check": 2
+   "cards": 22,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "cgi",
@@ -2821,7 +2821,7 @@
     "Place souterraine",
     "Genève, Rue Micheli-du-Crest",
     "Ajouter aux favoris",
-    "CHF 300.-/mois"
+    "CHF 50.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2836,16 +2836,16 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540433",
-   "title": "Duplex 7 pces 160 m2 à louer à Carouge GE | CHF 6'300.-/mois",
-   "pages": 2,
-   "end": "same",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/nettilac-1751/appartement-3-pieces-1624289",
+   "title": "Appartement meublé 3 pces 64 m2 à louer à Carouge GE | CHF 3'200.-/mois",
+   "pages": 3,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 38,
+   "cards": 40,
    "new": 1,
    "new_check": 0
   },
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 2,
-   "end": "incremental",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-28?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 28 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 28,
+   "end": "no_next",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 61,
-   "new": 0,
-   "new_check": 0
+   "cards": 705,
+   "new": 40,
+   "new_check": 33
   },
   {
    "id": "flatfox",
@@ -2910,8 +2910,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 3,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "homegate",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a69dd2de1f8abae3 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a69e82faa91e97e3 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
