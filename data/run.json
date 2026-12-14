@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T16:11:02+00:00",
+ "at": "2026-12-14T18:20:43+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -56,37 +56,37 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=4",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 2,
+   "pages": 4,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
-   "new_check": 0
+   "cards": 89,
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "moser-vernet",
    "name": "Moser Vernet",
    "niveau": 1,
-   "status": "ok",
+   "status": "partial",
    "robots": "ok",
    "http": 200,
    "url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "resolved_url": null,
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
-   "pages": 2,
-   "end": "incremental",
+   "pages": 1,
+   "end": "error",
    "more_capped": null,
-   "stopped_early": true,
-   "error": null,
+   "stopped_early": null,
+   "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": null,
+   "nav_hints": [],
    "cards": 31,
    "new": 0,
    "new_check": 0
@@ -176,7 +176,7 @@
     "J'ai compris"
    ],
    "cards": 36,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -557,8 +557,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 48,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "vpi",
@@ -1448,17 +1448,17 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
-   "pages": 2,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=4",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 4",
+   "pages": 4,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
+   "cards": 44,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -2817,9 +2817,9 @@
     "Louer en Suisse romande.",
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
-    "CHF 300.-/mois",
+    "CHF 220.-/mois",
     "Place souterraine",
-    "Genève, Rue Micheli-du-Crest",
+    "Genève, Rue des Charmilles 28B",
     "Ajouter aux favoris",
     "CHF 50.-/mois"
    ],
@@ -2836,18 +2836,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/nettilac-1751/appartement-3-pieces-1624289",
-   "title": "Appartement meublé 3 pces 64 m2 à louer à Carouge GE | CHF 3'200.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/zimmermann-immobilier-772/meuble358-1625086",
+   "title": "Appartement meublé 3 pces 58 m2 à louer à Carouge GE | CHF 2'200.-/mois",
    "pages": 3,
-   "end": "incremental",
+   "end": "same",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 40,
-   "new": 1,
-   "new_check": 0
+   "new": 4,
+   "new_check": 1
   },
   {
    "id": "immobilier-geneve",
@@ -2867,9 +2867,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 705,
-   "new": 40,
-   "new_check": 33
+   "cards": 706,
+   "new": 33,
+   "new_check": 30
   },
   {
    "id": "flatfox",
@@ -2910,8 +2910,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 0,
-   "new_check": 0
+   "new": 4,
+   "new_check": 3
   },
   {
    "id": "homegate",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a69e82faa91e97e3 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a69f4138ca73757b Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
