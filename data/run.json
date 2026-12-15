@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T10:11:03+00:00",
+ "at": "2026-12-15T12:11:01+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 18,
+   "cards": 23,
    "new": 0,
    "new_check": 0
   },
@@ -88,8 +88,8 @@
    "page_excerpt": null,
    "nav_hints": [],
    "cards": 31,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bory",
@@ -351,6 +351,9 @@
     "PARKINGS",
     "PARKINGS",
     "PARKINGS",
+    "4 000 CHF.–/mois\n5 pièces",
+    "4 000 CHF.–/mois",
+    "5 pièces",
     "Vernier, joli local polyvalent",
     "973 CHF.–/mois\nSurface 29m2",
     "973 CHF.–/mois",
@@ -359,14 +362,11 @@
     "2 600 CHF.–/mois\n3 pièces",
     "2 600 CHF.–/mois",
     "3 pièces",
-    "4 pièces à louer à Plainpalais",
-    "2 100 CHF.–/mois\n4 pièces",
-    "2 100 CHF.–/mois",
-    "4 pièces"
+    "2 600 CHF.–/mois"
    ],
-   "cards": 26,
-   "new": 0,
-   "new_check": 0
+   "cards": 27,
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "bordier-schmidhauser",
@@ -428,7 +428,7 @@
     "CHF 180.-"
    ],
    "cards": 33,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -590,7 +590,7 @@
     "Zoom in",
     "Zoom out"
    ],
-   "cards": 46,
+   "cards": 45,
    "new": 0,
    "new_check": 0
   },
@@ -725,7 +725,7 @@
     "Pièces",
     "Surface",
     "Prix",
-    "Précédent1234567Suivant",
+    "Précédent12345Suivant",
     "Précédent",
     "Précédent",
     "1",
@@ -743,21 +743,21 @@
     "5",
     "5",
     "5",
-    "6",
-    "6",
-    "6",
-    "7",
-    "7",
-    "7",
     "Suivant",
     "Suivant",
     "Page dot 1",
+    "Page dot 1",
     "Page dot 2",
-    "Page dot 3"
+    "Page dot 3",
+    "Page dot 1",
+    "Page dot 2",
+    "Page dot 3",
+    "Page dot 1",
+    "Page dot 2"
    ],
-   "cards": 59,
-   "new": 0,
-   "new_check": 0
+   "cards": 54,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "regie-centre",
@@ -768,18 +768,18 @@
    "http": 200,
    "url": "https://regieducentre.ch/locations/",
    "resolved_url": null,
-   "final_url": "https://regieducentre.ch/locations/page/2/",
+   "final_url": "https://regieducentre.ch/locations/page/3/",
    "title": "Régie du Centre - Locations",
-   "pages": 2,
-   "end": "incremental",
+   "pages": 3,
+   "end": "empty",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 7,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "argecil",
@@ -1123,7 +1123,7 @@
     "Notre régie",
     "Nos valeurs"
    ],
-   "cards": 20,
+   "cards": 21,
    "new": 0,
    "new_check": 0
   },
@@ -1370,8 +1370,8 @@
     "Mes favoris"
    ],
    "cards": 4,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "grange",
@@ -1435,7 +1435,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
+   "cards": 35,
    "new": 0,
    "new_check": 0
   },
@@ -2817,11 +2817,11 @@
     "Louer en Suisse romande.",
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
-    "CHF 300.-/mois",
-    "Garage individuel",
-    "Genève, Avenue Eugène Pittard 7",
+    "CHF 220.-/mois",
+    "Place souterraine",
+    "Genève, Rue des Charmilles 28B",
     "Ajouter aux favoris",
-    "CHF 220.-/mois"
+    "CHF 300.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2836,18 +2836,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-2?t=rent&c=1&p=c9611&nb=false&gr=1",
-   "title": "Page 2 appartements à louer à Carouge GE (GE)",
-   "pages": 2,
-   "end": "incremental",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/moser-vernet-cie-location-gerance-352/carouge-charles-poluzzi27-110m2-1624392",
+   "title": "Appartement 4.5 pces 111 m2 à louer à Carouge GE | CHF 3'250.-/mois",
+   "pages": 3,
+   "end": "same",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 39,
-   "new": 0,
-   "new_check": 0
+   "cards": 40,
+   "new": 4,
+   "new_check": 4
   },
   {
    "id": "immobilier-geneve",
@@ -2867,9 +2867,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 697,
-   "new": 34,
-   "new_check": 31
+   "cards": 699,
+   "new": 35,
+   "new_check": 29
   },
   {
    "id": "flatfox",
@@ -2910,8 +2910,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 2,
-   "new_check": 0
+   "new": 5,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6a4b1040f8fec1b Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6a560abbaf1c74e Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
