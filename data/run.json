@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T16:24:20+00:00",
+ "at": "2026-12-15T18:11:30+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,16 +14,16 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 2,
+   "pages": 4,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 23,
-   "new": 0,
-   "new_check": 0
+   "cards": 35,
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "rosset",
@@ -56,24 +56,24 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=4",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 2,
-   "end": "incremental",
+   "pages": 4,
+   "end": "no_next",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
-   "new_check": 0
+   "cards": 88,
+   "new": 5,
+   "new_check": 4
   },
   {
    "id": "moser-vernet",
    "name": "Moser Vernet",
    "niveau": 1,
-   "status": "ok",
+   "status": "partial",
    "robots": "ok",
    "http": 200,
    "url": "https://www.moservernet.ch/louer/appartements-geneve/",
@@ -81,10 +81,10 @@
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
    "pages": 1,
-   "end": "same",
+   "end": "error",
    "more_capped": null,
    "stopped_early": null,
-   "error": null,
+   "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
    "nav_hints": [
     "Louer",
@@ -95,9 +95,8 @@
     "Contact",
     "Espace personnel",
     "Contact",
-    "APPARTEMENTS",
-    "APPARTEMENTS",
-    "APPARTEMENTS",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
     "PIÈCES & SURFACES",
     "PIÈCES & SURFACES",
     "PRIX",
@@ -110,27 +109,13 @@
     "+ DE CRITÈRES",
     "+ DE CRITÈRES",
     "Close",
-    "33 Appartements en location à Genève",
-    "PRIX CROISSANT",
-    "PRIX CROISSANT",
-    "PRIX CROISSANT",
+    "34 Appartements en location à Genève",
     "AFFICHER LA LISTE",
-    "AFFICHER LA LISTE",
-    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
-    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
-    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
-    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
-    "CLIQUEZ POUR VOIR PLUS DE PHOTOS",
-    "5",
-    "5",
-    "5",
-    "5",
-    "5",
-    "Slide suivante"
+    "AFFICHER LA LISTE"
    ],
-   "cards": 30,
-   "new": 0,
-   "new_check": 0
+   "cards": 31,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "bory",
@@ -193,7 +178,7 @@
    ],
    "cards": 20,
    "new": 1,
-   "new_check": 1
+   "new_check": 0
   },
   {
    "id": "burger",
@@ -469,7 +454,7 @@
     "CHF 3'500.-"
    ],
    "cards": 33,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -598,8 +583,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 49,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "vpi",
@@ -1467,17 +1452,17 @@
    "http": 200,
    "url": "https://www.naef.ch/louer/",
    "resolved_url": null,
-   "final_url": "https://www.naef.ch/louer/appartements-maisons/page-2/?sortingField=prix_desc&zoom=8",
+   "final_url": "https://www.naef.ch/louer/appartements-maisons/page-4/?sortingField=prix_desc&zoom=8",
    "title": "Location Appartements et Maisons en Suisse | Appartements et Maisons à Louer | Naef Immobilier",
-   "pages": 2,
+   "pages": 4,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 35,
-   "new": 0,
+   "cards": 69,
+   "new": 2,
    "new_check": 0
   },
   {
@@ -2858,11 +2843,11 @@
     "Louer en Suisse romande.",
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
-    "CHF 220.-/mois",
-    "Place souterraine",
-    "Genève, Rue des Charmilles 28B",
+    "CHF 380.-/mois",
+    "Garage individuel",
+    "Genève, Rue Micheli-du-Crest 4",
     "Ajouter aux favoris",
-    "CHF 300.-/mois"
+    "CHF 220.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2877,17 +2862,17 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/nettilac-1751/appartement-3-pieces-1624289",
-   "title": "Appartement meublé 3 pces 64 m2 à louer à Carouge GE | CHF 3'200.-/mois",
-   "pages": 3,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-2?t=rent&c=1&p=c9611&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Carouge GE (GE)",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 40,
-   "new": 1,
+   "cards": 38,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2908,9 +2893,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 693,
-   "new": 40,
-   "new_check": 31
+   "cards": 695,
+   "new": 45,
+   "new_check": 36
   },
   {
    "id": "flatfox",
@@ -2951,8 +2936,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 4,
-   "new_check": 0
+   "new": 3,
+   "new_check": 3
   },
   {
    "id": "homegate",
@@ -2970,7 +2955,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6a6d3adfa8b2c7a Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6a770aafe8e0fd0 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
