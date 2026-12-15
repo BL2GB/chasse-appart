@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T18:11:30+00:00",
+ "at": "2026-12-15T23:25:10+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,16 +14,16 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 4,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 35,
-   "new": 2,
-   "new_check": 2
+   "cards": 22,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "rosset",
@@ -56,18 +56,18 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=4",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 4,
-   "end": "no_next",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 88,
-   "new": 5,
-   "new_check": 4
+   "cards": 48,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "moser-vernet",
@@ -86,36 +86,10 @@
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": [
-    "Louer",
-    "Acheter",
-    "Nouvelles constructions",
-    "Services",
-    "Notre régie",
-    "Contact",
-    "Espace personnel",
-    "Contact",
-    "TYPE DE BIENS",
-    "TYPE DE BIENS",
-    "PIÈCES & SURFACES",
-    "PIÈCES & SURFACES",
-    "PRIX",
-    "PRIX",
-    "LOCALITÉS",
-    "LOCALITÉS",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "+ DE CRITÈRES",
-    "Close",
-    "34 Appartements en location à Genève",
-    "AFFICHER LA LISTE",
-    "AFFICHER LA LISTE"
-   ],
+   "nav_hints": [],
    "cards": 31,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bory",
@@ -177,7 +151,7 @@
     "Suivant"
    ],
    "cards": 20,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -201,7 +175,7 @@
     "Plus d’informations",
     "J'ai compris"
    ],
-   "cards": 36,
+   "cards": 30,
    "new": 0,
    "new_check": 0
   },
@@ -583,8 +557,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 49,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "vpi",
@@ -1452,17 +1426,17 @@
    "http": 200,
    "url": "https://www.naef.ch/louer/",
    "resolved_url": null,
-   "final_url": "https://www.naef.ch/louer/appartements-maisons/page-4/?sortingField=prix_desc&zoom=8",
+   "final_url": "https://www.naef.ch/louer/appartements-maisons/page-2/?sortingField=prix_desc&zoom=8",
    "title": "Location Appartements et Maisons en Suisse | Appartements et Maisons à Louer | Naef Immobilier",
-   "pages": 4,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 69,
-   "new": 2,
+   "cards": 34,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -1474,18 +1448,18 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
-   "pages": 2,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
-   "new_check": 0
+   "cards": 33,
+   "new": 3,
+   "new_check": 1
   },
   {
    "id": "cgi",
@@ -2381,7 +2355,7 @@
    "http": 200,
    "url": "https://www.c-re.ch",
    "resolved_url": "https://c-re.ch/a-louer/",
-   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40&show_map=false&paged=1&listing_type=rent#",
+   "final_url": "https://c-re.ch/a-louer/?posts_per_page=40#",
    "title": "À louer - Classicus",
    "pages": 1,
    "end": "same",
@@ -2428,7 +2402,7 @@
     "LISTE CARTE",
     "LISTE",
     "CARTE",
-    "6 annonces trouvées",
+    "Le plus proche",
     "Le plus proche"
    ],
    "cards": 6,
@@ -2847,7 +2821,7 @@
     "Garage individuel",
     "Genève, Rue Micheli-du-Crest 4",
     "Ajouter aux favoris",
-    "CHF 220.-/mois"
+    "CHF 300.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2884,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-28?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 28 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 28,
-   "end": "no_next",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 695,
-   "new": 45,
-   "new_check": 36
+   "cards": 61,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "flatfox",
@@ -2936,8 +2910,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 3,
-   "new_check": 3
+   "new": 5,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2955,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6a770aafe8e0fd0 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6a93be7fdc2e70d Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,

@@ -1,0 +1,88 @@
+{
+ "at": "2026-12-15T23:25:10+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "d8f2b244279faa71",
+   "source_id": "gerofinance",
+   "source": "Gerofinance / Régie du Rhône",
+   "kind": "regie",
+   "href": "https://www.gerofinance.ch/immo-3157-100277577-studio-deux-pas-lac.html",
+   "text": "Studio à deux pas du lac Vevey 1 pièce(s) • CHF 890.- Découvrir ce bien",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "7f5f01570b1d7d9d",
+   "source_id": "gerofinance",
+   "source": "Gerofinance / Régie du Rhône",
+   "kind": "regie",
+   "href": "https://www.gerofinance.ch/immo-3157-100277576-joli-pieces-rafraichi-2eme-etage.html",
+   "text": "Joli 2 pièces rafraîchi au 2ème étage VEVEY 2 pièce(s) • CHF 1'200.- Découvrir ce bien",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "be9730dca69e3e8f",
+   "source_id": "gerofinance",
+   "source": "Gerofinance / Régie du Rhône",
+   "kind": "regie",
+   "href": "https://www.gerofinance.ch/immo-3157-100277555-splendide-appartement-pieces-2eme-etage.html",
+   "text": "Splendide appartement de 5.5 pièces au 2ème étage Echallens 5.5 pièce(s) • CHF 2'600.- Découvrir ce bien",
+   "pre": "check",
+   "weak": false,
+   "detail": "1 photos ECHALLENS | APPARTEMENT Splendide appartement de 5.5 pièces au 2ème étage 114 m² 5.5 Référence 27054.502020 Fiche du bien Loyer net : CHF 2'600.- Charges : CHF 171.- CONTACT FORMULAIRE D'INSCRIPTION Visite: CROTTAZ Grégoire crottaz96@bluewin.ch 079.753.34.40 Caractéristiques Type : Appartement Loyer net : CHF 2'600.- Charges : CHF 171.- Pièce(s) : 5.5 Etage(s) : 2 Balcon(s) : oui Surface habitable : 114 m² Disponibilité : 01/04/2027 Année de construction : 0 Descriptif Immeuble situé dans l'Ecoquartier \"Osiris\" à Echallens Nous proposons à la location un splendide appartement de 5,5 pièces comprenant un hall d'entrée, une cuisine équipée ouverte sur le séjour et la salle à manger, quatre chambres à coucher, une salle de bains, une salle de douche, un WC visiteurs ainsi qu'une loggia. Deux places de parc intérieures complètent ce bien, au prix de CHF 150.- chacune par mois, en sus du loyer. Votre garantie de loyer sans dépôt bancaire Dès CHF 25.-CALCULEZ VOTRE PRIME ‹ › Emplacement du bien - Allée des Prés du Record 15, 1040 - Echallens, Suisse Emplacement du bien - Allée des Prés du Record 15, 1040 - Echallens, Suisse Contact visite: CROTTAZ Grégoire crottaz96@bluewin.ch 079.753.34.40 Contactez-nous pour plus d'informations Je souhaite être contacté Je désire recevoir le dossier complet Je souhaite visiter ce bien * Champs obligatoire En remplissant ce formulaire, je reconnais avoir lu et compris la politique de confidentialité et j'accepte que mes informations soient traitées et utilisées conformément à celle-ci. Les biens aux alentours Appartement de 2,5 pièces No 5C.01. de 59.5 m2 au... Echallens 2.5 pièce(s) • CHF 1'357.- Découvrir ce bien"
+  },
+  {
+   "hash": "615c6db66d46dcab",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-des-maraichers-4-1205-genf/86638033/",
+   "text": "Priority Location Sur demande Appartement 5 pièces 1205 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "a525865b50f54a22",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1202-genf/86638029/",
+   "text": "Priority Location 2’300 CHF Appartement 3 pièces 1202 Genf",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "e15068ac35f569e5",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-de-savoie-6-1207-geneve/86456151/",
+   "text": "Location 2’620 CHF Appartement 3 pièces 1207 Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "b39a552195600f6c",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-charles-cusin-10-1201-geneve/86637772/",
+   "text": "Location 1’672 CHF Meublé Appartement meublé 1 pièce 1201 Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "f763318bf735e5bb",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-charles-cusin-10-1201-geneve/86637771/",
+   "text": "Location 1’575 CHF Studio 1 pièce 1201 Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
