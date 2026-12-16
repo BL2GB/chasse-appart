@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T10:11:11+00:00",
+ "at": "2026-12-16T12:10:59+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 21,
+   "cards": 20,
    "new": 0,
    "new_check": 0
   },
@@ -73,23 +73,23 @@
    "id": "moser-vernet",
    "name": "Moser Vernet",
    "niveau": 1,
-   "status": "partial",
+   "status": "ok",
    "robots": "ok",
    "http": 200,
    "url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "resolved_url": null,
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
-   "pages": 1,
-   "end": "error",
+   "pages": 3,
+   "end": "empty",
    "more_capped": null,
    "stopped_early": null,
-   "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+   "error": null,
    "page_excerpt": null,
-   "nav_hints": [],
-   "cards": 29,
-   "new": 0,
-   "new_check": 0
+   "nav_hints": null,
+   "cards": 30,
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "bory",
@@ -238,7 +238,7 @@
     "Promotions",
     "Mise en valeur & financement"
    ],
-   "cards": 21,
+   "cards": 20,
    "new": 0,
    "new_check": 0
   },
@@ -280,7 +280,7 @@
     "Surface\n50 à 100 m²\n100 à 150 m²",
     "Pièces\n2 à 4\n4 à 6\n6 à 8",
     "Pièces\n2 à 4\n4 à 6\n6 à 8",
-    "17 annonces disponibles",
+    "16 annonces disponibles",
     "Supprimer les filtres",
     "Supprimer les filtres",
     "300 CHF",
@@ -301,7 +301,7 @@
     "GENÈVE",
     "Rue de l'Ancien-Port 14"
    ],
-   "cards": 17,
+   "cards": 16,
    "new": 0,
    "new_check": 0
   },
@@ -410,6 +410,10 @@
     "Salon",
     "Surface du terrain",
     "Surface du terrain",
+    "CHF 200.-",
+    "CHF 200.-",
+    "CHF 200.-",
+    "Carouge | Carouge",
     "CHF 6'300.-",
     "CHF 6'300.-",
     "CHF 6'300.-",
@@ -421,14 +425,10 @@
     "2",
     "2",
     "1",
-    "1",
-    "70 m2",
-    "70 m2",
-    "2",
-    "CHF 3'500.-"
+    "1"
    ],
-   "cards": 33,
-   "new": 0,
+   "cards": 34,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -591,8 +591,8 @@
     "Zoom out"
    ],
    "cards": 43,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "regisseurs-leman",
@@ -756,7 +756,7 @@
     "Page dot 2"
    ],
    "cards": 54,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -1013,7 +1013,7 @@
    "final_url": "https://progrimm.com/louer/",
    "title": "Louer - Progrimm",
    "pages": 1,
-   "end": "no_next",
+   "end": "same",
    "more_capped": null,
    "stopped_early": null,
    "error": null,
@@ -1047,20 +1047,20 @@
     "simplicité",
     "À la location",
     "À la location",
-    "CHF 5'900.-",
-    "Vessy",
-    "Vessy",
-    "Vessy",
-    "3\n 3\n 135 m2\n 300 m2",
-    "3",
-    "3",
-    "3",
-    "3",
-    "135 m2",
-    "135 m2",
+    "CHF 3'800.-",
+    "Genève",
+    "Genève",
+    "Genève",
+    "2\n 2\n 77.6 m2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "77.6 m2",
+    "77.6 m2",
     "m2"
    ],
-   "cards": 1,
+   "cards": 2,
    "new": 0,
    "new_check": 0
   },
@@ -1435,7 +1435,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
+   "cards": 34,
    "new": 0,
    "new_check": 0
   },
@@ -1448,17 +1448,17 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
-   "pages": 3,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
-   "new": 1,
+   "cards": 22,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2817,11 +2817,11 @@
     "Louer en Suisse romande.",
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
-    "CHF 300.-/mois",
-    "Place souterraine",
-    "Genève, Rue Micheli-du-Crest",
+    "CHF 50.-/mois",
+    "Place à motos couverte",
+    "Thônex, Route de Jussy 8",
     "Ajouter aux favoris",
-    "CHF 220.-/mois"
+    "CHF 380.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2867,9 +2867,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 684,
-   "new": 34,
-   "new_check": 30
+   "cards": 682,
+   "new": 39,
+   "new_check": 33
   },
   {
    "id": "flatfox",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6aceeb0da71a390 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6ad9e36ff604b18 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
