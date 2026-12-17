@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:11:01+00:00",
+ "at": "2026-12-17T18:10:57+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,15 +14,15 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 3,
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 29,
-   "new": 1,
+   "cards": 23,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -56,17 +56,17 @@
    "http": 200,
    "url": "https://comptoir-immo.ch/location/appartement",
    "resolved_url": null,
-   "final_url": "https://comptoir-immo.ch/location/appartement/?page=2",
+   "final_url": "https://comptoir-immo.ch/location/appartement/?page=3",
    "title": "Appartements en location - Comptoir Immobilier",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 48,
-   "new": 0,
+   "cards": 72,
+   "new": 2,
    "new_check": 0
   },
   {
@@ -80,13 +80,13 @@
    "resolved_url": null,
    "final_url": "https://www.moservernet.ch/louer/appartements-geneve/",
    "title": "Location Appartements à Genève • Moser Vernet & Cie",
-   "pages": 2,
+   "pages": 1,
    "end": "error",
    "more_capped": null,
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": null,
+   "nav_hints": [],
    "cards": 29,
    "new": 1,
    "new_check": 1
@@ -176,7 +176,7 @@
     "J'ai compris"
    ],
    "cards": 36,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -547,18 +547,18 @@
    "http": 200,
    "url": "https://www.milleniumproperties.ch/location-immobilier-geneve/",
    "resolved_url": null,
-   "final_url": "https://www.milleniumproperties.ch/location-immobilier-geneve/?page=4",
-   "title": "Appartements et maisons à louer à Genève · Page 4 sur 5",
-   "pages": 4,
+   "final_url": "https://www.milleniumproperties.ch/location-immobilier-geneve/?page=5",
+   "title": "Appartements et maisons à louer à Genève · Page 5 sur 5",
+   "pages": 5,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 49,
-   "new": 0,
-   "new_check": 0
+   "cards": 60,
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "vpi",
@@ -591,8 +591,8 @@
     "Zoom out"
    ],
    "cards": 44,
-   "new": 2,
-   "new_check": 2
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "regisseurs-leman",
@@ -725,7 +725,7 @@
     "Pièces",
     "Surface",
     "Prix",
-    "Précédent12345Suivant",
+    "Précédent123456Suivant",
     "Précédent",
     "Précédent",
     "1",
@@ -743,19 +743,19 @@
     "5",
     "5",
     "5",
+    "6",
+    "6",
+    "6",
     "Suivant",
     "Suivant",
-    "Page dot 1",
-    "Page dot 1",
-    "Page dot 2",
-    "Page dot 3",
     "Page dot 1",
     "Page dot 2",
     "Page dot 3",
     "Page dot 4",
-    "Page dot 5"
+    "Page dot 1",
+    "Page dot 2"
    ],
-   "cards": 52,
+   "cards": 51,
    "new": 0,
    "new_check": 0
   },
@@ -1435,7 +1435,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 32,
+   "cards": 33,
    "new": 0,
    "new_check": 0
   },
@@ -2817,11 +2817,11 @@
     "Louer en Suisse romande.",
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
-    "CHF 220.-/mois",
-    "Place souterraine",
-    "Genève, Rue des Charmilles 28B",
+    "CHF 50.-/mois",
+    "Place à motos couverte",
+    "Thônex, Route de Jussy 8",
     "Ajouter aux favoris",
-    "CHF 50.-/mois"
+    "CHF 300.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2836,17 +2836,17 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/nsr-group-1607/louer-appartement-5-pieces-carouge-place-armes-1608916",
-   "title": "Appartement 5 pces à louer à Carouge GE | CHF 3'100.-/mois",
-   "pages": 3,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-2?t=rent&c=1&p=c9611&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Carouge GE (GE)",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 40,
-   "new": 1,
+   "cards": 38,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2858,18 +2858,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-26?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 26 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 26,
-   "end": "no_next",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-19?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 19 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 19,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 660,
-   "new": 34,
-   "new_check": 29
+   "cards": 486,
+   "new": 28,
+   "new_check": 23
   },
   {
    "id": "flatfox",
@@ -2910,8 +2910,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 4,
-   "new_check": 3
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "homegate",
@@ -2929,7 +2929,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6b73af91f356124 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6b7eb58db273023 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
