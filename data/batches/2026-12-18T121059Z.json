@@ -1,0 +1,234 @@
+{
+ "at": "2026-12-18T12:10:59+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "d76057a0ea07d86f",
+   "source_id": "rosset",
+   "source": "Rosset & Cie",
+   "kind": "regie",
+   "href": "https://www.rosset.ch/louer/appartement/appartement-de-3-pieces-au-4eme-etage-11121-000042",
+   "text": "Nouveau Genève, Place Camoletti 4 Appartement de 3 pièces au 4ème étage CHF 1’800/mois (+ CHF 150 charges) Régime: Libre 39 m2 3 p. A convenir",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "978d3e62dbab671b",
+   "source_id": "rosset",
+   "source": "Rosset & Cie",
+   "kind": "regie",
+   "href": "https://www.rosset.ch/louer/appartement/appartement-de-2-pieces-au-2eme-etage-dun-immeuble-avec-ascenseur-7721-000022",
+   "text": "Nouveau Genève, Rue Cingria 10 Appartement de 2 pièces au 2ème étage d'un immeuble avec ascenseur CHF 1’200/mois (+ CHF 140 charges) Régime: Libre 2 p. 15-01-2027",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "88fd17c1e9a67d0f",
+   "source_id": "rosset",
+   "source": "Rosset & Cie",
+   "kind": "regie",
+   "href": "https://www.rosset.ch/louer/appartement/appartement-de-3-pieces-au-2eme-etage-avec-balcon-75611-000001",
+   "text": "Nouveau Avully, Route du Moulin-Roget 51 Appartement de 3 pièces au 2ème étage avec balcon CHF 2’230/mois (+ CHF 100 charges) Régime: Libre 3 p. 01-02-2027",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "c225f322818857c2",
+   "source_id": "rosset",
+   "source": "Rosset & Cie",
+   "kind": "regie",
+   "href": "https://www.rosset.ch/louer/appartement/appartement-de-3-pieces-au-7eme-etage-denviron-58m2-proche-de-toutes-commodites-7031-000073",
+   "text": "Nouveau Genève, Rue Dizerens 12 Appartement de 3 pièces au 7ème étage d'environ 58m2, proche de toutes commodités. CHF 1’800/mois (+ CHF 100 charges) Régime: Libre 58 m2 3 p. 15-01-2027",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "b6e4755cf077242b",
+   "source_id": "moser-vernet",
+   "source": "Moser Vernet",
+   "kind": "regie",
+   "href": "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1206/appartement-proche-du-parc-bertrand-10/",
+   "text": "CHF 3’800.- / mois Appartement proche du parc Bertrand Genève 98 m2 4.5p 2",
+   "pre": "check",
+   "weak": false,
+   "detail": "RUE CRESPIN 4, 1206 GENÈVE Appartement proche du parc Bertrand REF. 2131.430010 CHF 3’800.- / mois + CHARGES : CHF 180.- DISPONIBILITÉ : 15/01/2027 98 m2 4.5p 2 3 Dans le quartier résidentiel très prisé de Florissant, proche du parc Bertrand, des transports publics, des écoles et de toutes les commodités. Ce bel appartement traversant avec balcon se distribue comme suit : Hall d’entrée, cuisine agencée et équipée (plaques, four, hotte, réfrigérateur, lave-vaisselle) spacieux séjour avec une cheminée décorative, une salle à manger donnant sur un balcon, deux chambres, une salle de bains avec wc , un wc séparé pour les invités. Cave N° 6 à disposition. Parking en sous-sol N° 5 obligatoire : CHF 350.-/mois en sus. Charges mensuelles: CHF 180.- en sus. Disponibilité :15 janvier 2027. INSCRIPTION EN LIGNE FORMULAIRE CLASSIQUE Votre garantie de loyer sans dépôt bancaire. Dès CHF 25.- CALCULEZ VOTRE PRIME Pour visiter Muriel Abegg-Ghoulem +41 22 839 09 80 Envoyer un courriel ÊTRE CONTACTÉ-E Caractéristiques Commodités LOCALISER LE BIEN SUR GOOGLE MAP Autres biens à découvrir 2 CHF 4’400.- / mois Lumineux face au jet d'eau Genève 106 m2 5 2 1 CHF 4’000.- / mois Appartement traversant entièrement renové Genève 75 m2 4.5 2 7 CHF 2’850.- / mois Lumineux dans les combles Genève 98 m2 3.5 1 8 CHF 3’450.- / mois Bel appartement traversant Genève 73 m2 4 2 12 CHF 2’900.- / mois Attique avec vue sur le Mont-Blanc Cologny 76 m2 3 1 5 CHF 3’250.- / mois Chemin Charles-Poluzzi 27 Carouge 111 m2 4.5 2 CHF 4’300.- / mois Une adresse d'exeption Genève 125 m2 5 3"
+  },
+  {
+   "hash": "9e0fcc1b3b55df82",
+   "source_id": "moser-vernet",
+   "source": "Moser Vernet",
+   "kind": "regie",
+   "href": "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1204/une-adresse-dexeption/",
+   "text": "CHF 4’300.- / mois Une adresse d'exeption Genève 125 m2 5p 3",
+   "pre": "check",
+   "weak": false,
+   "detail": "RUE VERDAINE 1, 1204 GENÈVE Une adresse d'exeption REF. 2565.430020 CHF 4’300.- / mois + CHARGES : CHF 201.- + FRAIS ACCESSOIRES : CHF 295.- DISPONIBILITÉ : 15/02/2027 125 m2 5p 3 2 Au cœur de Genève, à deux pas de la Vieille-Ville et des Rues-Basses, la rue Verdaine désormais piétonne, offre un cadre de vie privilégié, alliant charme urbain et proximité immédiate des commerces et des transports publics. Ce spacieux appartement se distribue comme suit : Hall d’entrée, un grand séjour agrémenté d’une cheminée fonctionnelle, une cuisine entièrement agencée et équipée (plaques, four, hotte, réfrigérateur et congélateur, lave vaisselle), trois chambres dont une disposant d’un accès direct au balcon, une salle de bains/douche, un réduit ainsi qu’un wc visiteurs. Grenier N°31 à disposition. Charges mensuelles : CHF 201.- en sus. Frais accessoires mensuels : CHF 295.- en sus. Disponibilité : 15 février 2027. INSCRIPTION EN LIGNE FORMULAIRE CLASSIQUE Votre garantie de loyer sans dépôt bancaire. Dès CHF 25.- CALCULEZ VOTRE PRIME Pour visiter Muriel Abegg-Ghoulem +41 22 839 09 80 Envoyer un courriel ÊTRE CONTACTÉ-E Caractéristiques Commodités LOCALISER LE BIEN SUR GOOGLE MAP Autres biens à découvrir 2 CHF 4’400.- / mois Lumineux face au jet d'eau Genève 106 m2 5 2 5 CHF 3’250.- / mois Chemin Charles-Poluzzi 27 Carouge 111 m2 4.5 6 CHF 5’200.- / mois Superbe duplex avec terrasse Genève 193 m2 6 4 3 CHF 3’800.- / mois Appartement proche du parc Bertrand Genève 98 m2 4.5 2 8 CHF 3’450.- / mois Bel appartement traversant Genève 73 m2 4 2 1 CHF 4’000.- / mois Appartement traversant entièrement renové Genève 75 m2 4.5 2"
+  },
+  {
+   "hash": "3f43a3c6d0336f17",
+   "source_id": "gerofinance",
+   "source": "Gerofinance / Régie du Rhône",
+   "kind": "regie",
+   "href": "https://www.gerofinance.ch/immo-3157-100277586-magnifique-meuble-pieces-traversant.html",
+   "text": "Magnifique meublé - 3.5 pièces traversant Le Grand-Saconnex 3.5 pièce(s) • 1 chambre(s) CHF 5'500.- Découvrir ce bien",
+   "pre": "check",
+   "weak": false,
+   "detail": "11 PHOTOS APPARTEMENT LE GRAND-SACONNEX Magnifique meublé - 3.5 pièces traversant Réf B-4679 Fiche du bien 3.5 pièces 1 chambre 107 m² 2 salles de bain Loyer net : CHF 5'500.- Charges : N.C Magnifiqueappartementtraversantde3.5pièces,entièrementmeublé,situéau5eétaged’unimmeubledestanding,idéalementimplantéaucœurduGrand-Saconnex. L'appartement dans le style art-deco offre d'agréables volumes, des finitions de qualité, ainsi que la climatisation. Idéalement connecté au centre ville, tout comme à l'aéroport ou à la gare Cornavin, et disposant d'infrastructures telles que grandes loggias, jardin arboré et piscine extérieure, ce lieu de vie est idéal pour une clientèle exigeante. D'une surface habitable d'environ 107 m2 avec environ 47 m2 de loggia, l'appartement se compose comme suit : Entrée avec bibliothèque et console en essence de bois clair Cuisine équipée fermée avec accès à une loggia vue Jura Grand salon / Salle à manger Espace bureau Seconde loggia disposant d'une salle à manger de jardin Chambre parentale avec salle de bains privative complète (douche à l'italienne et baignoire) Salle de douche / WC visiteurs Buanderie encastrée équipée MIELE (lave-linge / sèche-linge) Une cave et une place de parking intérieure agrémentent les prestations de ce bien. La résidence dispose d'un vaste jardin arboré et d'une piscine extérieure. CONDITIONS LOCATIVES Loyer : CHF 5'500.-/mois Charges : Incluses dans le loyer (chauffage, eau chaude) Place de parking : Incluse dans le loyer Disponibilité : De suite Cécile Laffont +41 79 400 28 77 cecile.laffont@grrsa.ch Je souhaite être contacté Je désire recevoir le dossier complet Je souhaite visiter ce bien * Champs obligatoire En remplissant ce formulaire, je reconnais avoir lu et compris la politique de confidentialité et j'accepte que mes informations soient traitées et utilisées conformément à celle-ci."
+  },
+  {
+   "hash": "4b15754e4ea6c3d4",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=2&radius=0",
+   "text": "538 appartements de 2 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "34881f8e8e467b47",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "473 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "842a03490db2c6b8",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/spg-locations-generales-490/bel-appartement-geneve-1633463",
+   "text": "1 2 3 4 5 6 7 NEW CHF 3'200.-/mois Appartement 4 pièces Genève, Rue Marie-Brechbuhl 3-5 94 m2214",
+   "pre": "check",
+   "weak": false,
+   "detail": "Afficher toutes les photos Pour visiter Contactez Sacha DING SPG 058.../ Appeler pour visiter Sac.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 4 pièces CHF 3'200.-/mois 1202 Genève, Rue Marie-Brechbuhl 3-5 94 m² • 2 chambres • 1 salle de bain • 4 pièces Votre garantie de loyer Bel appartement - Genève Description du bien Appartement de 4 pièces au 4ème étage d'une copropriété, comprenant 2 chambres, une cuisine équipée, une salle de bains, un wc séparé, un balcon, une cave et un box fermé. - Quartier du Petit-Saconnex - À proximité des transports publics - Vue dégagée - Lumineux - Ensoleillé - Au 4ème étage - Traversant - Cave - Interphone - Parfait état - Grand balcon - Bail à durée indéterminée Afficher plus Informations complémentaires Disponible dès le 16.01.2027 Référence 11886_44042.11886.44042 Lien vers plus d'informations Votre garantie de loyer sans dépôt bancaire En savoir plus Montant(=3x loyer mensuel) CHF Début du bail Prime 2026 OFFRE GRATUITE ou Années suivantes SOUSCRIVEZ ICI Localisation Calculez vos temps de trajet De : 1202 Genève, Rue Marie-Brechbuhl 3-5 À : saisissez votre destination (travail, école…) Bien proposé par Locations Générales Locations Générales Route de Chêne 36 Genève Site internet de Locations Générales Tous les objets résidentiels à louer Tous les objets commerciaux à louer Pour visiter Contactez Sacha DING SPG 058.../ Appeler pour visiter Sac.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "4eaa73593839b287",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/pilet-renaud-locations-443/-1633462",
+   "text": "NEW CHF 1'070.-/mois (+2'555.- charges) Studio 1 pièce Genève, Rue Maunoir 8 18 m21",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "0abb01f6e478051c",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/moser-vernet-cie-locations-residentielles-592/appartement-proche-parc-bertrand-1633457",
+   "text": "1 2 3 4 NEW CHF 3'800.-/mois Appartement 4.5 pièces Genève, Rue Crespin 4 98 m2214.5",
+   "pre": "check",
+   "weak": false,
+   "detail": "Afficher toutes les photos Pour visiter Contactez Muriel Abegg-Ghoulem 022.../ Appeler pour visiter loc.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 4.5 pièces CHF 3'800.-/mois 1206 Genève, Rue Crespin 4 98 m² • 2 chambres • 1 salle de bain • 4.5 pièces Votre garantie de loyer Appartement proche du parc Bertrand Description du bien Dans le quartier résidentiel très prisé de Florissant, proche du parc Bertrand, des transports publics, des écoles et de toutes les commodités. Ce bel appartement traversant avec balcon se distribue comme suit : Hall d'entrée, cuisine agencée et équipée (plaques, four, hotte, réfrigérateur, lave-vaisselle) spacieux séjour avec une cheminée décorative, une salle à manger donnant sur un balcon, deux chambres, une salle de bains avec wc , un wc séparé pour les invités. Cave N° 6 à disposition. Parking en sous-sol N° 5 obligatoire : CHF 350.-/mois en sus. Charges mensuelles: CHF 180.- en sus. Disponibilité :15 janvier 2027. Afficher plus Informations complémentaires 3ème étage Construit en 1955 Disponible dès le 15.01.2027 Référence 2131.430010 Équipements Ascenseur Vue Parking Balcon Animaux admis Votre garantie de loyer sans dépôt bancaire En savoir plus Montant(=3x loyer mensuel) CHF Début du bail Prime 2026 OFFRE GRATUITE ou Années suivantes SOUSCRIVEZ ICI Localisation Calculez vos temps de trajet De : 1206 Genève, Rue Crespin 4 À : saisissez votre destination (travail, école…) Bien proposé par Moser Vernet & Cie Locations résidentielles Moser Vernet & Cie Locations résidentielles 10, Chemin Malombré Genève Site internet de Moser Vernet & Cie Locations résidentielles Tous les objets résidentiels à louer Pour visiter Contactez Muriel Abegg-Ghoulem 022.../ Appeler pour visiter loc.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "e11fe73d07c9eb93",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/moser-vernet-cie-locations-residentielles-592/adresse-exeption-1633456",
+   "text": "1 2 3 NEW CHF 4'300.-/mois Appartement 5 pièces Genève, Rue Verdaine 1 125 m2315",
+   "pre": "check",
+   "weak": false,
+   "detail": "Pour visiter Contactez Muriel Abegg-Ghoulem 022.../ Appeler pour visiter loc.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 5 pièces CHF 4'300.-/mois 1204 Genève, Rue Verdaine 1 125 m² • 3 chambres • 1 salle de bain • 5 pièces Votre garantie de loyer Une adresse d'exeption Description du bien Au coeur de Genève, à deux pas de la Vieille-Ville et des Rues-Basses, la rue Verdaine désormais piétonne, offre un cadre de vie privilégié, alliant charme urbain et proximité immédiate des commerces et des transports publics. Ce spacieux appartement se distribue comme suit : Hall d'entrée, un grand séjour agrémenté d'une cheminée fonctionnelle, une cuisine entièrement agencée et équipée (plaques, four, hotte, réfrigérateur et congélateur, lave vaisselle), trois chambres dont une disposant d'un accès direct au balcon, une salle de bains/douche, un réduit ainsi qu'un wc visiteurs. Grenier N°31 à disposition. Charges mensuelles : CHF 201.- en sus. Frais accessoires mensuels : CHF 295.- en sus. Disponibilité : 15 février 2027. Afficher plus Informations complémentaires 3ème étage Disponible dès le 15.02.2027 Référence 2565.430020 Équipements Cheminée Nouvelle construction Votre garantie de loyer sans dépôt bancaire En savoir plus Montant(=3x loyer mensuel) CHF Début du bail Prime 2026 OFFRE GRATUITE ou Années suivantes SOUSCRIVEZ ICI Localisation Calculez vos temps de trajet De : 1204 Genève, Rue Verdaine 1 À : saisissez votre destination (travail, école…) Bien proposé par Moser Vernet & Cie Locations résidentielles Moser Vernet & Cie Locations résidentielles 10, Chemin Malombré Genève Site internet de Moser Vernet & Cie Locations résidentielles Tous les objets résidentiels à louer Pour visiter Contactez Muriel Abegg-Ghoulem 022.../ Appeler pour visiter loc.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "41208ecbaf27d585",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=2&radius=0",
+   "text": "538 appartements de 2 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "6892d304a5dae144",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "473 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "6316a753e00aeb78",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-des-eaux-vives-1207-geneve/86645155/",
+   "text": "Priority Location 2’922 CHF Appartement 3 pièces 1207 Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "9a9ed29bf825c53e",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-marie-brechbuhl-3-5-1202-geneve/86645086/",
+   "text": "Location 3’200 CHF Appartement 4 pièces 1202 Genève",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "4e810edab3a53c31",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-de-savoie-6-1207-geneve/86644415/",
+   "text": "Location 1’840 CHF Appartement 2 pièces 1207 Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "38fdea3cd0178af1",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1206-geneve/86644752/",
+   "text": "Priority Location 1’915 CHF Appartement 3 pièces 1206 Geneve",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "c1177b62cbf5307d",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/champel-1206-genf/86644949/",
+   "text": "Priority Location 1’915 CHF Appartement 3 pièces 1206 Genf",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "a5a8a7d85bbcb706",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1208-geneve/86541383/",
+   "text": "Location 3’000 CHF TemporaireMeublé Appartement meublé 4 pièces 1208 Genève",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "2e5047e52970e0f2",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-des-grottes-1201-geneve/86407372/",
+   "text": "Location 1’570 CHF Appartement 2 pièces 1201 Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
