@@ -1,0 +1,98 @@
+{
+ "at": "2026-12-18T18:11:19+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "cda92f353018cb78",
+   "source_id": "regie-centre",
+   "source": "Régie du Centre",
+   "kind": "regie",
+   "href": "https://regieducentre.ch/location/townhouse-neuve-de-4-pieces-avec-balcon-et-jardin-a-vesenaz/",
+   "text": "Townhouse neuve de 4 pièces avec balcon et jardin à Vésenaz",
+   "pre": "check",
+   "weak": false,
+   "detail": "Townhouse neuve de 4 pièces avec balcon et jardin à Vésenaz Townhouse neuve et lumineuse composé de : Rez-de-chaussée : – Salon avec baies coulissantes donnant accès sur la terrasse et le jardin – Cuisine agencée et équipée avec salle à manger ouverte sur le salon – WC visiteurs – Terrasse – Jardin 1er étage : – Hall d’escalier – Chambre à coucher avec dressing et accès au balcon – Chambre à coucher avec salle de douches privative et accès à une loggia – Salle de bains Sous-sol : – Pièce avec espace buanderie et cave Emplacement de parking inclus dans le prix du loyer Demande de location (s'ouvre dans un nouvel onglet) Imprimer (s'ouvre dans un nouvel onglet) (s'ouvre dans un nouvel onglet) (s'ouvre dans un nouvel onglet) Adresse Route de Thonon 129 B 1222 Vésenaz, Suisse Caractéristiques Prix : CHF 4'500.00 Loyer net : CHF 4'300.00 Charges : CHF 200.00 Nombre de pièces : 4 Etage : Rez-de-chaussée Disponible dès : 16/02/2027 Place de parking, balcon, jardin, accès aux transports publics, proximité des commerces, terrasse, buanderie, interphone. Imprimer Visite RÉGIE DU CENTRE SA, Service location +41(0)22 319 65 65 location@regieducentre.ch"
+  },
+  {
+   "hash": "c1b3c15fa88fbfb2",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/spg-locations-generales-490/appartement-agreable-geneve-1633654",
+   "text": "1 2 3 NEW CHF 1'350.-/mois Appartement 1 pièce Genève, Boulevard de la Cluse 51 22 m211",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "17395a503bb05430",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "475 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "ea4f17292d71b26e",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "475 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "10c17fe893188203",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/gerofinance-siege-location-2216/appartement-2-pieces-1er-etage-1633665",
+   "text": "NEW CHF 1'350.-/mois (+80.- charges) Appartement 2 pièces Genève, Rue Voltaire 27 28 m22",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "79628d610c508e26",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/avenue-de-crozet-38-a-48-1219-chatelaine/86646260/",
+   "text": "Location 2’950 CHF Appartement 5 pièces 1219 Châtelaine",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "89c757cc065de987",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/boulevard-de-la-cluse-51-1205-geneve/86646257/",
+   "text": "Location 1’350 CHF Appartement 1 pièce 1205 Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "dfc4ed3725733169",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/chemin-claire-vue-15-1213-petit-lancy/86350601/",
+   "text": "Location 1’894 CHF Appartement 3 pièces 1213 Petit-Lancy",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "e2ff273d238745c0",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1203-geneve/86646190/",
+   "text": "Priority Location 1’857 CHF Appartement 2 pièces 1203 Geneve",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
