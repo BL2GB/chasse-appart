@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-18T14:10:58+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "91dbeade8d632375",
+   "source_id": "ville-geneve",
+   "source": "Ville de Genève (GIM)",
+   "kind": "regie",
+   "href": "https://www.geneve.ch/themes/logement-finances-vie-economique/portail-location-gerance-immobiliere-municipale?f%5B0%5D=price_range%3A0",
+   "text": "Loyer charges comprises Moins de CHF 1000.- (5)",
+   "pre": "check",
+   "weak": true
+  },
+  {
+   "hash": "a1a93d9dc755f88b",
+   "source_id": "gerofinance",
+   "source": "Gerofinance / Régie du Rhône",
+   "kind": "regie",
+   "href": "https://www.gerofinance.ch/immo-3157-100277606-veritable-petit-bijoux-pieces-3eme-etage-coeur-montreux-avec-une-vue-panoramique-180-sur-lac-leman.html",
+   "text": "Un véritable petit bijoux de 2.5 pièces au 3ème... Montreux 2.5 pièce(s) • CHF 2'850.- Découvrir ce bien",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
