@@ -1,0 +1,17 @@
+{
+ "at": "2026-12-19T18:11:22+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "1ffb2b380b732667",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1200-genf/86647148/",
+   "text": "Priority Location 1’400 CHF Appartement 1 ½ pièces 1200 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  }
+ ]
+}
