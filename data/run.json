@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:10:54+00:00",
+ "at": "2026-12-19T14:10:59+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -364,7 +364,7 @@
     "3 pièces",
     "2 600 CHF.–/mois"
    ],
-   "cards": 26,
+   "cards": 25,
    "new": 0,
    "new_check": 0
   },
@@ -1436,7 +1436,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 34,
+   "cards": 33,
    "new": 0,
    "new_check": 0
   },
@@ -2822,7 +2822,7 @@
     "Place souterraine",
     "Genève, Rue Micheli-du-Crest",
     "Ajouter aux favoris",
-    "CHF 380.-/mois"
+    "CHF 220.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2859,17 +2859,17 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-4?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 4 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 4,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 111,
-   "new": 1,
+   "cards": 61,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2911,7 +2911,7 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2930,7 +2930,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6c655096dd90fdd Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6c70583df79057d Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
