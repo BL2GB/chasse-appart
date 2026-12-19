@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T14:10:59+00:00",
+ "at": "2026-12-19T16:10:57+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -86,7 +86,9 @@
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": [],
+   "nav_hints": [
+    "Louer"
+   ],
    "cards": 32,
    "new": 0,
    "new_check": 0
@@ -1436,7 +1438,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
+   "cards": 34,
    "new": 0,
    "new_check": 0
   },
@@ -2822,7 +2824,7 @@
     "Place souterraine",
     "Genève, Rue Micheli-du-Crest",
     "Ajouter aux favoris",
-    "CHF 220.-/mois"
+    "CHF 300.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2930,7 +2932,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6c70583df79057d Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6c7b5229e16c890 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
