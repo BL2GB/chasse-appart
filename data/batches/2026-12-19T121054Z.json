@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-19T12:10:54+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "f6a74034ba64afd6",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/pilet-renaud-locations-443/-1633462",
+   "text": "NEW CHF 1'070.-/mois (+80.- charges) Studio 1 pièce Genève, Rue Maunoir 8 18 m21",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "ff149d65315dd00a",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1206-genf/86646904/",
+   "text": "Priority Location 1’300 CHF Appartement 3 pièces 1206 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
