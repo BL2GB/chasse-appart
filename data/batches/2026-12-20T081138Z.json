@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-20T08:11:38+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "c6e2aa93cc99a171",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/comptoir-immobilier-geneve-29/bel-appartement-3-piece-balcon-1627487",
+   "text": "CHF 1'800.-/mois (+126.- charges) Appartement 3 piècesCarouge GE, Avenue Industrielle 1160 m23",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "9229435b987008b0",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/agences/geneve/geneve/comptoir-immobilier-geneve-29",
+   "text": "CHF 1'800.-/mois (+126.- charges) Appartement 3 piècesCarouge GE, Avenue Industrielle 1160 m23",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "74b7cc1cc4639146",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/grange-immobilier-34/charmant-3-pieces-2eme-etage-plein-cur-vieille-ville-geneve-1632743",
+   "text": "1 2 3 4 5 6 7 8 9 NEW CHF 3'300.-/mois (+200.- charges) Appartement 3 pièces 1204 Genève, Contactez l'agence pour l'adresse 32 m2113",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "ea1de13bd4436a0a",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1202-genf/86647268/",
+   "text": "Priority Location 2’400 CHF Appartement 3 ½ pièces 1202 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  }
+ ]
+}
