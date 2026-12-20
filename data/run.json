@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T12:10:58+00:00",
+ "at": "2026-12-20T14:10:57+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 23,
+   "cards": 21,
    "new": 0,
    "new_check": 0
   },
@@ -1436,7 +1436,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 35,
+   "cards": 34,
    "new": 0,
    "new_check": 0
   },
@@ -1500,7 +1500,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "Louer Prestige Acheter Nos prestations A propos Nos actualités Contact Votre espace FR|EN Acheter Louer + 0 km + 2 km + 5 km + 10 km + 15 km + 20 km + 30 km + 40 km Tous types de biens et surtout le vôtre Bienvenue sur le site de GEROFINANCE - RÉGIE DU RHÔNE. Présents sur le marché depuis 1886 et leaders immobiliers en Suisse romande, nous gérons plus de 2'006 immeubles pour un état locatif de 864 millions. Pionniers et instigateurs de la gestion de copropriétés en Suisse, nous administrons 481 PPE représentant environ 13'910 lots. Services & Prestations Copropriétés Mises en valeur Achat - Vente GERANCE A la une Au22 En savoir plus LES ACACIAS En savoir plus Velâdzo En savoir plus VOIR TOUS NOS PROJETS NEUFS A LOUER Gerofinance I Régie du Rhône @gerofinance 722 Posts 4.1K Followers 610 Following Follow Dernières actualités Agence immobilière Lausanne location | Gerofinance Marché immobilier , Conseils , 09 déc. 2026 Immobilier Genève Gerofinance - Régie du Rhône -... Marché immobilier , Conseils , 04 déc. 2026 Gestion locative : définition, missions et conseils... Marché immobilier , Conseils , 30 oct. 2026 Plateforme Climat de l'économie Genève x Gerofinance... Actualité , Médias , 21 oct. 2026 Le Grand Tour de Gerofinance - Régie du Rhône Actualité , Médias , 20 oct. 2026 Appartement PPE : tout ce qu’il faut savoir sur la... Marché immobilier , Conseils , 24 août 2026 Copropriété : fonctionnement, règles et rôle de la... Marché immobilier , Conseils , 02 juil. 2026 Géran",
+   "page_excerpt": "Louer Prestige Acheter Nos prestations A propos Nos actualités Contact Votre espace FR|EN Acheter Louer + 0 km + 2 km + 5 km + 10 km + 15 km + 20 km + 30 km + 40 km Tous types de biens et surtout le vôtre Bienvenue sur le site de GEROFINANCE - RÉGIE DU RHÔNE. Présents sur le marché depuis 1886 et leaders immobiliers en Suisse romande, nous gérons plus de 2'006 immeubles pour un état locatif de 864 millions. Pionniers et instigateurs de la gestion de copropriétés en Suisse, nous administrons 481 PPE représentant environ 13'910 lots. Services & Prestations Copropriétés Mises en valeur Achat - Vente GERANCE A la une Au22 En savoir plus LES ACACIAS En savoir plus Velâdzo En savoir plus VOIR TOUS NOS PROJETS NEUFS A LOUER Gerofinance I Régie du Rhône @gerofinance 723 Posts 4.1K Followers 610 Following Follow Dernières actualités Agence immobilière Lausanne location | Gerofinance Marché immobilier , Conseils , 09 déc. 2026 Immobilier Genève Gerofinance - Régie du Rhône -... Marché immobilier , Conseils , 04 déc. 2026 Gestion locative : définition, missions et conseils... Marché immobilier , Conseils , 30 oct. 2026 Plateforme Climat de l'économie Genève x Gerofinance... Actualité , Médias , 21 oct. 2026 Le Grand Tour de Gerofinance - Régie du Rhône Actualité , Médias , 20 oct. 2026 Appartement PPE : tout ce qu’il faut savoir sur la... Marché immobilier , Conseils , 24 août 2026 Copropriété : fonctionnement, règles et rôle de la... Marché immobilier , Conseils , 02 juil. 2026 Géran",
    "nav_hints": [
     "open/close navigation",
     "Louer",
@@ -2819,10 +2819,10 @@
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
     "CHF 300.-/mois",
-    "Garage individuel",
-    "Genève, Avenue Eugène Pittard 7",
+    "Place souterraine",
+    "Genève, Rue Micheli-du-Crest",
     "Ajouter aux favoris",
-    "CHF 50.-/mois"
+    "CHF 300.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2837,18 +2837,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-2?t=rent&c=1&p=c9611&nb=false&gr=1",
-   "title": "Page 2 appartements à louer à Carouge GE (GE)",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540433",
+   "title": "Duplex 7 pces 160 m2 à louer à Carouge GE | CHF 6'300.-/mois",
    "pages": 2,
-   "end": "incremental",
+   "end": "same",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 38,
-   "new": 0,
-   "new_check": 0
+   "new": 2,
+   "new_check": 2
   },
   {
    "id": "immobilier-geneve",
@@ -2859,18 +2859,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 2,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-7?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 7 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 7,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 61,
-   "new": 0,
-   "new_check": 0
+   "cards": 186,
+   "new": 5,
+   "new_check": 5
   },
   {
    "id": "flatfox",
@@ -2911,7 +2911,7 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -2930,7 +2930,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6ce927fbfabcdc4 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6cf42a1081d349c Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
