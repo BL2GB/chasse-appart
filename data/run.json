@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T10:11:19+00:00",
+ "at": "2026-12-20T12:10:58+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -86,9 +86,7 @@
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": [
-    "Louer"
-   ],
+   "nav_hints": [],
    "cards": 32,
    "new": 0,
    "new_check": 0
@@ -1438,7 +1436,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
+   "cards": 35,
    "new": 0,
    "new_check": 0
   },
@@ -2820,9 +2818,9 @@
     "Louer en Suisse romande.",
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
-    "CHF 380.-/mois",
+    "CHF 300.-/mois",
     "Garage individuel",
-    "Genève, Rue Micheli-du-Crest 4",
+    "Genève, Avenue Eugène Pittard 7",
     "Ajouter aux favoris",
     "CHF 50.-/mois"
    ],
@@ -2848,7 +2846,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 37,
+   "cards": 38,
    "new": 0,
    "new_check": 0
   },
@@ -2932,7 +2930,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6cde3d0aa3df29d Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6ce927fbfabcdc4 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
