@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:11:09+00:00",
+ "at": "2026-12-21T16:10:54+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,15 +14,15 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 2,
+   "pages": 4,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
+   "cards": 35,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -410,6 +410,14 @@
     "Salon",
     "Surface du terrain",
     "Surface du terrain",
+    "CHF 3'775.-",
+    "CHF 3'775.-",
+    "CHF 3'775.-",
+    "Meyrin | Meyrin",
+    "1",
+    "1",
+    "1",
+    "1",
     "CHF 8'000.-",
     "CHF 8'000.-",
     "CHF 8'000.-",
@@ -417,18 +425,10 @@
     "CHF 200.-",
     "CHF 200.-",
     "CHF 200.-",
-    "Carouge | Carouge",
-    "CHF 6'300.-",
-    "CHF 6'300.-",
-    "CHF 6'300.-",
-    "Genève | Genève",
-    "3  2  1  70 m2",
-    "3  2  1  70 m2",
-    "3",
-    "3"
+    "Carouge | Carouge"
    ],
    "cards": 34,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -513,8 +513,8 @@
     "3"
    ],
    "cards": 11,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "eam",
@@ -867,8 +867,8 @@
     "−"
    ],
    "cards": 26,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "nettilac-nm",
@@ -1407,15 +1407,15 @@
    "resolved_url": null,
    "final_url": "https://www.bernard-nicod.ch/fr/recherche/residentiel/location",
    "title": "Appartements et maisons à louer en Suisse romande",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
-   "new": 0,
+   "cards": 35,
+   "new": 2,
    "new_check": 0
   },
   {
@@ -1449,17 +1449,17 @@
    "http": 200,
    "url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B%5D=1&type%5B%5D=2&type%5B%5D=9&type%5B%5D=10&type%5B%5D=12&type%5B%5D=14&type%5B%5D=11",
    "resolved_url": null,
-   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=2",
-   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 2",
-   "pages": 2,
+   "final_url": "https://www.gerofinance.ch/p3157-alouer.html?type%5B0%5D=1&type%5B1%5D=2&type%5B2%5D=9&type%5B3%5D=10&type%5B4%5D=12&type%5B5%5D=14&type%5B6%5D=11&modeAchatOrLocation=location&interval_nbr_pieces=0%7C11&fake_maxi_interval_nbr_pieces=11&interval_price=590%7C21000&fake_mini_interval_price=590&fake_maxi_interval_price=21000&interval_surface=0%7C380&fake_maxi_interval_surface=380&interval_etage=0%7C50&fake_maxi_interval_etage=50&p=3",
+   "title": "Appartements, maisons à louer : Gerofinance | Régie du Rhône | page 3",
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
+   "cards": 33,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -1480,9 +1480,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 35,
+   "cards": 36,
    "new": 1,
-   "new_check": 1
+   "new_check": 0
   },
   {
    "id": "dunand",
@@ -2818,11 +2818,11 @@
     "Louer en Suisse romande.",
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
-    "CHF 300.-/mois",
-    "Garage individuel",
-    "Genève, Avenue Eugène Pittard 7",
+    "CHF 220.-/mois",
+    "Place souterraine",
+    "Genève, Rue des Charmilles 28B",
     "Ajouter aux favoris",
-    "CHF 300.-/mois"
+    "CHF 50.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2846,7 +2846,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 37,
+   "cards": 38,
    "new": 0,
    "new_check": 0
   },
@@ -2868,9 +2868,9 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 682,
-   "new": 31,
-   "new_check": 27
+   "cards": 681,
+   "new": 33,
+   "new_check": 28
   },
   {
    "id": "flatfox",
@@ -2911,8 +2911,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
-   "new_check": 0
+   "new": 2,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2930,7 +2930,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6d780a5fedff596 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6d82fc1dc0072e4 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
