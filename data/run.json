@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T10:11:01+00:00",
+ "at": "2026-12-21T10:50:50+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -14,16 +14,16 @@
    "resolved_url": null,
    "final_url": "https://www.spg.ch/location/",
    "title": "Location - SPG",
-   "pages": 2,
+   "pages": 4,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
-   "new": 0,
-   "new_check": 0
+   "cards": 33,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "rosset",
@@ -86,7 +86,48 @@
    "stopped_early": null,
    "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
    "page_excerpt": null,
-   "nav_hints": [],
+   "nav_hints": [
+    "Louer",
+    "Acheter",
+    "Nouvelles constructions",
+    "Services",
+    "Notre régie",
+    "Contact",
+    "Espace personnel",
+    "Contact",
+    "TYPE DE BIENS",
+    "TYPE DE BIENS",
+    "PIÈCES & SURFACES",
+    "PIÈCES & SURFACES",
+    "PRIX",
+    "PRIX",
+    "LOCALITÉS",
+    "LOCALITÉS",
+    "+ DE CRITÈRES",
+    "+ DE CRITÈRES",
+    "+ DE CRITÈRES",
+    "+ DE CRITÈRES",
+    "+ DE CRITÈRES",
+    "Close",
+    "36 Appartements en location à Genève",
+    "AFFICHER LA LISTE",
+    "AFFICHER LA LISTE",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "Slide précédente",
+    "Slide suivante",
+    "CHF 1’270.- / mois",
+    "Chemin de l' Ecu 13",
+    "Châtelaine",
+    "33\nm2\n2p",
+    "33\nm2",
+    "33\nm2",
+    "m2",
+    "2"
+   ],
    "cards": 32,
    "new": 0,
    "new_check": 0
@@ -513,8 +554,8 @@
     "3"
    ],
    "cards": 10,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "eam",
@@ -591,7 +632,7 @@
     "Zoom in",
     "Zoom out"
    ],
-   "cards": 44,
+   "cards": 43,
    "new": 0,
    "new_check": 0
   },
@@ -1125,8 +1166,8 @@
     "Nos valeurs"
    ],
    "cards": 20,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "bersier",
@@ -1407,15 +1448,15 @@
    "resolved_url": null,
    "final_url": "https://www.bernard-nicod.ch/fr/recherche/residentiel/location",
    "title": "Appartements et maisons à louer en Suisse romande",
-   "pages": 2,
+   "pages": 3,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 24,
-   "new": 0,
+   "cards": 36,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -1436,7 +1477,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 34,
+   "cards": 35,
    "new": 0,
    "new_check": 0
   },
@@ -2407,8 +2448,8 @@
     "Le plus proche"
    ],
    "cards": 6,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "iseli",
@@ -2818,11 +2859,11 @@
     "Louer en Suisse romande.",
     "Louer en Suisse romande.",
     "Ajouter aux favoris",
-    "CHF 300.-/mois",
+    "CHF 220.-/mois",
     "Place souterraine",
-    "Genève, Rue Micheli-du-Crest",
+    "Genève, Rue des Charmilles 28B",
     "Ajouter aux favoris",
-    "CHF 220.-/mois"
+    "CHF 50.-/mois"
    ],
    "cards": 6,
    "new": 0,
@@ -2837,8 +2878,8 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540433",
-   "title": "Duplex 7 pces 160 m2 à louer à Carouge GE | CHF 6'300.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540418",
+   "title": "Duplex 5 pces 120 m2 à louer à Carouge GE | CHF 4'650.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2859,18 +2900,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-14?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 14 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 14,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 2,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 361,
-   "new": 14,
-   "new_check": 12
+   "cards": 61,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "flatfox",
@@ -2911,7 +2952,7 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
+   "new": 0,
    "new_check": 0
   },
   {
@@ -2930,7 +2971,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6d6205618867fe2 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6d65bad9f5d5e16 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
