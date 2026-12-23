@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T14:11:02+00:00",
+ "at": "2026-12-23T18:11:00+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 21,
+   "cards": 23,
    "new": 0,
    "new_check": 0
   },
@@ -66,8 +66,8 @@
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 72,
-   "new": 1,
-   "new_check": 1
+   "new": 3,
+   "new_check": 0
   },
   {
    "id": "moser-vernet",
@@ -184,15 +184,15 @@
     "Ecran suivant",
     "Ecran précédent",
     "Ecran suivant",
-    "Ecran précédent",
-    "Ecran suivant",
     "Précédent",
     "Suivant",
     "Louer",
-    "Acheter"
+    "Acheter",
+    "Vendre",
+    "Gérance"
    ],
    "cards": 20,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -757,7 +757,7 @@
     "Page dot 6"
    ],
    "cards": 50,
-   "new": 0,
+   "new": 1,
    "new_check": 0
   },
   {
@@ -778,7 +778,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 7,
+   "cards": 6,
    "new": 0,
    "new_check": 0
   },
@@ -866,9 +866,9 @@
     "+",
     "−"
    ],
-   "cards": 27,
-   "new": 0,
-   "new_check": 0
+   "cards": 31,
+   "new": 5,
+   "new_check": 5
   },
   {
    "id": "nettilac-nm",
@@ -892,8 +892,8 @@
     "−"
    ],
    "cards": 3,
-   "new": 0,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "vimova",
@@ -2717,15 +2717,15 @@
    "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/naef-immobilier-geneve-location-ppe-siege-40/appartement-4-pieces-traversant-sous-les-combles-coeur-vieux-carouge-1615290",
    "title": "Appartement 4 pces 119 m2 à louer à Carouge GE | CHF 3'800.-/mois",
    "pages": 2,
-   "end": "incremental",
+   "end": "same",
    "more_capped": null,
-   "stopped_early": true,
+   "stopped_early": null,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 37,
-   "new": 0,
-   "new_check": 0
+   "cards": 38,
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "immobilier-geneve",
@@ -2736,18 +2736,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-5?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 5 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 5,
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-6?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 6 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 6,
    "end": "incremental",
    "more_capped": null,
    "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 136,
+   "cards": 161,
    "new": 6,
-   "new_check": 1
+   "new_check": 2
   },
   {
    "id": "flatfox",
@@ -2788,8 +2788,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 2,
-   "new_check": 0
+   "new": 1,
+   "new_check": 1
   },
   {
    "id": "homegate",
@@ -2807,7 +2807,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6e7fc70cf692087 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6e95c590e3ba200 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,

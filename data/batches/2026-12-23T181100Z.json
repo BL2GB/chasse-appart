@@ -1,0 +1,204 @@
+{
+ "at": "2026-12-23T18:11:00+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "c3b2fa78cfedde13",
+   "source_id": "comptoir-immo",
+   "source": "Comptoir Immobilier",
+   "kind": "regie",
+   "href": "https://comptoir-immo.ch/location/appartement/valais/sion/grand-2-5-pices-cour-de-gare-r2_b_2-4/",
+   "text": "Ajouter aux favoris CHF 1'474.- / mois Grand 2.5 pièces à Cour de Gare – R2_B_2.4 Appartement 2.5 pièces 67 m2 Sion, Valais Découvrir",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "e192a7e7ee35bdaf",
+   "source_id": "comptoir-immo",
+   "source": "Comptoir Immobilier",
+   "kind": "regie",
+   "href": "https://comptoir-immo.ch/location/appartement/valais/sierre/charmant-studio-proche-du-centre-ville/",
+   "text": "Ajouter aux favoris CHF 850.- / mois Charmant studio proche du centre-ville Appartement 1 pièce Sierre, Valais Découvrir",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "46b233c833c81db5",
+   "source_id": "comptoir-immo",
+   "source": "Comptoir Immobilier",
+   "kind": "regie",
+   "href": "https://comptoir-immo.ch/location/appartement/canton-de-geneve/carouge/trs-joli-appartement-de-2-5-pices-au-3me-tage/",
+   "text": "Ajouter aux favoris CHF 1'050.- / mois Très joli appartement de 2.5 pièces au 3ème étage Appartement 2 pièces 43 m2 Carouge, Genève Découvrir",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "9cc2d4492ba3f635",
+   "source_id": "bory",
+   "source": "Bory & Cie",
+   "kind": "regie",
+   "href": "https://www.bory.ch/louer/121031-charmant-appartement-de-25-pieces-au-coeur-du-quartier-de-la-jonction",
+   "text": "Détails Rue Du Village-Suisse 12 1205 Genève CHF 1'100 / MOIS 2.5 pièces 40.5 m2 5ème étage",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "99b50b1d621b4c48",
+   "source_id": "zimmermann",
+   "source": "Zimmermann Immobilier",
+   "kind": "regie",
+   "href": "https://zimmo.ch/fiche-location.html?ref=4740-303",
+   "text": "1 Genève - Plainpalais Parking Avenue du Mail - 1205 Genève CHF 250.-/mois en savoir plus",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "95c5df1a9cbed85c",
+   "source_id": "nettilac",
+   "source": "Nettilac (meublés)",
+   "kind": "regie",
+   "href": "https://nettilac.ch/Immobilier#",
+   "text": "GENEVE - Studio meublé - loyer CHF 2 200",
+   "pre": "check",
+   "weak": true
+  },
+  {
+   "hash": "b4e11ea6f0c50f62",
+   "source_id": "nettilac",
+   "source": "Nettilac (meublés)",
+   "kind": "regie",
+   "href": "https://nettilac.ch/Immobilier/Description/Fr/Studios_Meubles/WF36QUE1P1",
+   "text": "Studio meublé GENEVE Avenue William-Favre 36 Etage : 1er Surface : 45 m2 Loyer : CHF 2'200 Forfait électricité : CHF 60 Wifi : CHF 90",
+   "pre": "check",
+   "weak": false,
+   "detail": "Studio meublé Quartier des Eaux-Vives. Proche du lac et du Parc de la Grange. Toutes les commodités accessibles. Available February 1st 2027 Joli appartement comprenant : un hall d’entrée, une cuisine équipée et agencée ouverte sur une agréable pièce à vivre (séjour-chambre à coucher) avec sa cheminée décorative - une salle-de-bains/wc. Une cave est à disposition. GENEVE Avenue William-Favre 36 Etage : 1er Surface habitable : 45 m2 Loyer : CHF 2'200 Forfait électricité : CHF 60 Wifi : CHF 90 Référence : WF36QUE1P1 Imprimer cette page Demande de location Google map GENEVE Avenue William-Favre 36 × + − Leaflet | © OpenStreetMap contributors Départ Arrivée Demande de renseignements et de visite Nom * Prénom * Email * Téléphone * Adresse Numéro postal / Localité Pays Message Code de vérification Demande de location... Logements meublés Logements non meublés Parkings et garages Locaux commerciaux Objets en vente Activité +41 22 312 04 75 ^"
+  },
+  {
+   "hash": "df05272f09fffd2a",
+   "source_id": "nettilac",
+   "source": "Nettilac (meublés)",
+   "kind": "regie",
+   "href": "https://nettilac.ch/Immobilier/Description/Fr/Studios_Meubles/LA83VUA062",
+   "text": "Studio meublé GENEVE Rue de Lausanne 83 Etage : 6ème Loyer : CHF 2'400 Forfait électricité : CHF 60",
+   "pre": "check",
+   "weak": false,
+   "detail": "Studio meublé Quartier gare de Cornavin. Proche du lac, du centre-ville et de toutes les commodités. Libre le 8 février Magnifique studio avec vue sur le lac et le Mont Blanc. Il comprend : un hall d’entrée - une agréable pièce à vivre - une cuisine équipée et agencée - une salle de douche/wc Atouts: Lave-linge - Wifi - grenier GENEVE Rue de Lausanne 83 Etage : 6ème Loyer : CHF 2'400 Forfait électricité : CHF 60 Disponible : de suite Référence : LA83VUA062 Imprimer cette page Demande de location Google map GENEVE Rue de Lausanne 83 × + − Leaflet | © OpenStreetMap contributors Départ Arrivée Demande de renseignements et de visite Nom * Prénom * Email * Téléphone * Adresse Numéro postal / Localité Pays Message Code de vérification Demande de location... Logements meublés Logements non meublés Parkings et garages Locaux commerciaux Objets en vente Activité +41 22 312 04 75 ^"
+  },
+  {
+   "hash": "36d5cd531207b4d4",
+   "source_id": "nettilac",
+   "source": "Nettilac (meublés)",
+   "kind": "regie",
+   "href": "https://nettilac.ch/Immobilier/Description/Fr/5Pieces/PEI35GUI5P",
+   "text": "Appartement meublé de 6 pièces Chêne-Bourg Rue Peillonnex 35 c Surface : 123 m2 Loyer : CHF 3'980",
+   "pre": "check",
+   "weak": false,
+   "detail": "Appartement meublé de 6 pièces Situé au 2ème étage d’une résidence en copropriété, ce spacieux appartement de 6 pièces offre une distribution fonctionnelle, parfaitement adaptée à une famille. Il se compose comme suit : Entrée avec placards intégrés Cuisine ouverte, entièrement aménagée et équipée Agréable séjour donnant accès à un balcon Deux chambres à coucher Salle de douche avec WC et raccordements pour lave-linge et sèche-linge Suite parentale bénéficiant d’un dressing et d’une salle de bains privative avec WC Une cave et une place de stationnement dans le parking souterrain viennent compléter les prestations de cet appartement. Chêne-Bourg Rue Peillonnex 35 c Surface habitable : 123 m2 Loyer : CHF 3'980 Référence : PEI35GUI5P Imprimer cette page Demande de location Google map Chêne-Bourg Rue Peillonnex 35 c × + − Leaflet | © OpenStreetMap contributors Départ Arrivée Demande de renseignements et de visite Nom * Prénom * Email * Téléphone * Adresse Numéro postal / Localité Pays Message Code de vérification Demande de location... Logements meublés Logements non meublés Parkings et garages Locaux commerciaux Objets en vente Activité +41 22 312 04 75 ^"
+  },
+  {
+   "hash": "a1adaf1350a74c53",
+   "source_id": "nettilac",
+   "source": "Nettilac (meublés)",
+   "kind": "regie",
+   "href": "https://nettilac.ch/Immobilier/Description/Fr/5Pieces/CB04MBA301",
+   "text": "Appartement meublé de 5.5 pièces GENEVE Parc Chateau-banquet 4 Etage : RDC SUP Surface : 120 m2 Loyer : CHF 4'250 Parking : CHF 250 Forfait électricité : CHF 150 Wifi : CHF 110",
+   "pre": "check",
+   "weak": false,
+   "detail": "Appartement meublé de 5.5 pièces Appartement situé à deux pas du lac, des Organisations Internationales et de la gare de Cornavin. libre le 1er février Appartement meublé se composant d’un grand living / salle à manger - 3 chambres à coucher - cuisine équipée - salle de bains/WC Atouts: 2 grands balcons - machine à laver - wifi - place de parking extérieure GENEVE Parc Chateau-banquet 4 Etage : RDC SUP Surface habitable : 120 m2 Loyer : CHF 4'250 Parking : CHF 250 Forfait électricité : CHF 150 Wifi : CHF 110 Disponible : de suite Référence : CB04MBA301 Imprimer cette page Demande de location Google map GENEVE Parc Chateau-banquet 4 × + − Leaflet | © OpenStreetMap contributors Départ Arrivée Demande de renseignements et de visite Nom * Prénom * Email * Téléphone * Adresse Numéro postal / Localité Pays Message Code de vérification Demande de location... Logements meublés Logements non meublés Parkings et garages Locaux commerciaux Objets en vente Activité +41 22 312 04 75 ^"
+  },
+  {
+   "hash": "8e4bd5dae00fd6ca",
+   "source_id": "nettilac-nm",
+   "source": "Nettilac (non meublés)",
+   "kind": "regie",
+   "href": "https://nettilac.ch/immobilier/Index/Fr/Logements_non_meubles/#",
+   "text": "GENEVE - Studio meublé - loyer CHF 2 200",
+   "pre": "check",
+   "weak": true
+  },
+  {
+   "hash": "188191a41da9d43f",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/spg-locations-generales-490/charmant-appartement-carouge-ge-1635213",
+   "text": "NEW CHF 2'700.-/mois Appartement 3.5 pièces Carouge GE, Place d'Armes 6 63 m2113.5",
+   "pre": "check",
+   "weak": false,
+   "detail": "Pour visiter Contactez Sarah Bessard Madame Sarah Bessard Pour convenir d'une visite, veuillez nous contacter par 058.../ Appeler pour visiter Sar.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 3.5 pièces CHF 2'700.-/mois 1227 Carouge GE, Place d'Armes 6 63 m² • 1 chambre • 1 salle de bain • 3.5 pièces Votre garantie de loyer Charmant appartement - Carouge GE Description du bien Pour de suite ou à convenir, nous proposons à la location ce superbe logement se composant comme suit : - Un hall d'entrée - Une cuisine agencée et équipée (plaques de cuisson, four, lave-vaisselle, frigo et congélateur) - Une lumineuse pièce de vie - Une chambre à coucher - Un bureau - Un petit balcon Situé proche des transports publics, ce logement est également proche de nombreux commerces. Pour convenir d'une visite, merci d'adresser une demande à - Quartier de Carouge - Quartier vivant - Bien à un niveau - Au 3ème étage - Equipé - Cuisine agencée - Cuisine équipée - Objet de charme - Bon état - Balcon - Bail à durée indéterminée - Disponibilité immédiate Afficher plus Informations complémentaires Disponibilité sur demande Référence 12694_43001.12694.43001 Lien vers plus d'informations Équipements Animaux admis Votre garantie de loyer sans dépôt bancaire En savoir plus Montant(=3x loyer mensuel) CHF Début du bail Prime 2026 OFFRE GRATUITE ou Années suivantes SOUSCRIVEZ ICI Localisation Calculez vos temps de trajet De : 1227 Carouge GE, Place d'Armes 6 À : saisissez votre destination (travail, école…) Bien proposé par Locations Générales Locations Générales Route de Chêne 36 Genève Site internet de Locations Générales Tous les objets résidentiels à louer Tous les objets commerciaux à louer Pour visiter Contactez Sarah Bessard Madame Sarah Bessard Pour convenir d'une visite, veuillez nous contacter par 058.../ Appeler pour visiter Sar.../ Voir l'email sbs.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Carouge GE"
+  },
+  {
+   "hash": "470b65cbae93ac88",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nettilac-1751/studio-1635208",
+   "text": "NEW CHF 2'200.-/mois Appartement meublé 1 pièce Genève, Avenue William-Favre 36 45 m21",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "5a0d38e2a7a664e4",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "479 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "116a2d9d2cb901a0",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/for-u-relocation-sarl-810/magnifique-appartement-45-pieces-belle-vue-saint-jean-1634572",
+   "text": "1 2 3 4 5 6 7 8 NEW CHF 2'950.-/mois (+200.- charges) Appartement 4.5 pièces Genève, rue des Ormeaux 90 m224.5",
+   "pre": "check",
+   "weak": false,
+   "detail": "Afficher toutes les photos Pour visiter Contactez Nathalie Manganiello 022.../ Appeler pour visiter inf.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 4.5 pièces CHF 2'950.-/mois (+200.- charges) 1201 Genève, rue des Ormeaux 90 m² • 2 chambres • 4.5 pièces Votre garantie de loyer Magnifique appartement de 4.5 pièces avec belle vue à Saint-Jean Description du bien WWW.FORURELOC.COM Ce bel appartement d'env. 90 m² est situé au cœur de la ville de Genève, à seulement quelques pas du centre-ville et des commerces. Vous bénéficierez d'une vue imprenable sur les jardins et le parc environnant, et le Rhône donnant sur le quai du Seujet. Vous permettant ainsi une vie au rythme de la nature. L'appartement est situé au 4ème étage (avec ascenseur) et comprend 5 pièces lumineuses, idéal pour un couple qui cherche à vivre dans un environnement calme et verdoyant. Les enfants seront ravis du parc et du terrain de jeu juste en face de l'immeuble. • 2 Chambres dont une chambrette 10m2 • Salle à manger ( peut devenir une chambre) • Salon avec Cheminée non active • Cuisine équipée lave linge/séchant inclus •1 Salle d'eau avec baignoire •1 WC séparé nous contacter uniquement par l'email ou l'annonce merci Vous serez également bien connecté avec les transports publics : gare ferroviaire et arrêt de bus à proximité, vous permettant ainsi une mobilité facile et pratique. Loyer: CHF 2'950.- + 200.- (charges) Disponible au 15 janvier 2027 Conditions de location Afficher plus Informations complémentaires 4ème étage Disponible dès le 15.01.2027 Référence Orm544 Lien vers plus d'informations Équipements Adapté aux enfants Garantie de loyer flexible, avec ou sans dépôt bancaire Prévoyez votre garantie de loyer et économisez 20% DÉBUT DE VOTRE BAIL MONTANT (ESTIMÉ) DE LA GARANTIE DE LOYER i CHF VOTRE PRIME 2026 CHF CHF PRIME ANNUELLE DÈS 2027 CHF Obtenir ma remise de 20% À proximité Transports publics 82 m Magasins 223 m Localisation Calculez vos temps de trajet De : 1201 Genève, rue des Ormeaux À : saisissez votre destination (travail, école…) Bien proposé par For U Relocation Sàrl For U Relocation Sàrl Cours de Rive 4 Genève Site internet de For U Relocation Sàrl Tous les objets résidentiels à louer Tous les objets commerciaux à louer Pour visiter Contactez Nathalie Manganiello 022.../ Appeler pour visiter inf.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "f31abac839024d1d",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=3&radius=0",
+   "text": "479 appartements de 3 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "11bc17de14c5d9ff",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nettilac-1751/studio-1635207",
+   "text": "NEW CHF 2'400.-/mois Appartement meublé 1 pièce Genève, Rue de Lausanne 83 1",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "17fcee1180b481e4",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nettilac-1751/appartement-55-pieces-1635206",
+   "text": "NEW CHF 4'250.-/mois Appartement meublé 5.5 pièces Genève, Parc Chateau-banquet 4 120 m25.5",
+   "pre": "check",
+   "weak": false,
+   "detail": "Pour visiter inf.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement meublé 5.5 pièces CHF 4'250.-/mois 1202 Genève, Parc Chateau-banquet 4 120 m² • 5.5 pièces Votre garantie de loyer Appartement de 5.5 pièces Description du bien Appartement situé à deux pas du lac, des Organisations Internationales et de la gare de Cornavin. libre le 1er février Appartement meublé se composant d'un grand living / salle à manger - 3 chambres à coucher - cuisine équipée - salle de bains/WC Atouts: 2 grands balcons - machine à laver - wifi - place de parking extérieure Afficher plus Informations complémentaires Rez-de-chaussée Disponible de suite Référence CB04MBA301 Lien vers plus d'informations Équipements Balcon Meublé Garantie de loyer flexible, avec ou sans dépôt bancaire Prévoyez votre garantie de loyer et économisez 20% DÉBUT DE VOTRE BAIL MONTANT (ESTIMÉ) DE LA GARANTIE DE LOYER i CHF VOTRE PRIME 2026 CHF CHF PRIME ANNUELLE DÈS 2027 CHF Obtenir ma remise de 20% Localisation Calculez vos temps de trajet De : 1202 Genève, Parc Chateau-banquet 4 À : saisissez votre destination (travail, école…) Bien proposé par Nettilac SA Nettilac SA Rue du Parc 4 Genève Site internet de Nettilac SA Tous les objets résidentiels à louer Pour visiter inf.../ Voir l'email Pour envoyer votre dossier Postuler en ligne Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "27f3cc75285aebbb",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/place-darmes-6-1227-carouge-ge/86655479/",
+   "text": "Location 2’700 CHF Appartement 3 ½ pièces 1227 Carouge GE",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  }
+ ]
+}
