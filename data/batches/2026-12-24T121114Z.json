@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-24T12:11:14+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "77ac2f374f0052c1",
+   "source_id": "zimmermann",
+   "source": "Zimmermann Immobilier",
+   "kind": "regie",
+   "href": "https://zimmo.ch/fiche-location.html?ref=6402-103",
+   "text": "2 Satigny - Satigny Dépôt Rue du Pré-Bouvier - 1242 Satigny Surface : 38 Étage : -1 CHF 466.-/mois en savoir plus",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "b31b0bfb939181e4",
+   "source_id": "zimmermann",
+   "source": "Zimmermann Immobilier",
+   "kind": "regie",
+   "href": "https://zimmo.ch/fiche-location.html?ref=6404-106",
+   "text": "2 Satigny - Satigny Dépôt Rue du Pré-Bouvier - 1242 Satigny Surface : 38 Étage : -1 CHF 466.-/mois en savoir plus",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
