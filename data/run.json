@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T16:10:59+00:00",
+ "at": "2026-12-25T18:10:57+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -1395,7 +1395,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
+   "cards": 34,
    "new": 0,
    "new_check": 0
   },
@@ -2755,8 +2755,8 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/naef-immobilier-geneve-location-ppe-siege-40/appartement-4-pieces-traversant-sous-les-combles-coeur-vieux-carouge-1615290",
-   "title": "Appartement 4 pces 119 m2 à louer à Carouge GE | CHF 3'800.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540433",
+   "title": "Duplex 7 pces 160 m2 à louer à Carouge GE | CHF 6'300.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2848,7 +2848,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6f925e98ca00693 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a6f9d5aaee7af370 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
