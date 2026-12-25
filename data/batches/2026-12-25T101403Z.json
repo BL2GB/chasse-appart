@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-25T10:14:03+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "bac853629e6cfbe5",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-gourgas-1205-genf/86657989/",
+   "text": "Priority Location 1’807 CHF Appartement 3 pièces 1205 Genf",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "ae08454687d864bb",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1202-geneve/86448984/",
+   "text": "Location 7’011 CHF Duplex 5 pièces 1202 Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
