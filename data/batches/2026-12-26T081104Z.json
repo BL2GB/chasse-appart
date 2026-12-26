@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-26T08:11:04+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "49f0eb0656822439",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/b5-immobilien-3205/1-zimmer-33-m-4-stock-1635679",
+   "text": "1 2 3 4 5 6 7 8 NEW Annonce recommandée par l'agence CHF 1'280.-/mois Appartement 1 pièce Carouge GE, Rue des Noirettes 20 33 m21",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "8b03f728ff273238",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/agence-acc-sarl-2941/urgent-appartement-3-pieces-meuble-louer-aux-paquis-1542125",
+   "text": "1 2 3 4 5 6 CHF 1'800.-/mois (+280.- charges) Appartement 3 pièces Genève, Rue de Lausanne 52 23",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
