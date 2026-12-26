@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T16:10:55+00:00",
+ "at": "2026-12-26T18:11:01+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -1395,7 +1395,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 32,
+   "cards": 34,
    "new": 0,
    "new_check": 0
   },
@@ -2848,7 +2848,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a70163afef33a207 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a70213a78c205191 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
