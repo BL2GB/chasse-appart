@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T12:10:57+00:00",
+ "at": "2026-12-26T14:11:03+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 20,
+   "cards": 22,
    "new": 0,
    "new_check": 0
   },
@@ -600,7 +600,7 @@
    "name": "Régisseurs du Léman",
    "niveau": 1,
    "status": "ok",
-   "robots": "illisible",
+   "robots": "ok",
    "http": 200,
    "url": "https://www.regisseursduleman.ch/a-louer",
    "resolved_url": null,
@@ -1395,7 +1395,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 35,
+   "cards": 32,
    "new": 0,
    "new_check": 0
   },
@@ -2777,18 +2777,18 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-27?t=rent&c=1&p=c10377&nb=false&gr=1",
-   "title": "Page 27 appartements à louer à Genève (GE) — immobilier.ch",
-   "pages": 27,
-   "end": "no_next",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-2?t=rent&c=1&p=c10377&nb=false&gr=1",
+   "title": "Page 2 appartements à louer à Genève (GE) — immobilier.ch",
+   "pages": 2,
+   "end": "incremental",
    "more_capped": null,
-   "stopped_early": null,
+   "stopped_early": true,
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 665,
-   "new": 31,
-   "new_check": 27
+   "cards": 61,
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "flatfox",
@@ -2829,8 +2829,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 1,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "homegate",
@@ -2848,7 +2848,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a7000523a897e486 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a700b435f9ff53c6 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
