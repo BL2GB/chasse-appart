@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-26T10:11:30+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "1595f7bc61be9b99",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/b5-immobilien-3205/charmant-appartement-4-pieces-1635732",
+   "text": "1 2 3 4 5 6 7 8 9 10 11 NEW Annonce recommandée par l'agence CHF 1'670.-/mois Appartement 4 pièces Genève, Rue Argand 2 4",
+   "pre": "check",
+   "weak": false,
+   "detail": "Afficher toutes les photos Pour visiter Contactez Patrick Berger 077.../ Appeler pour visiter kon.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Contacter l'agence Appartement 4 pièces CHF 1'670.-/mois 1201 Genève, Rue Argand 2 4 pièces Votre garantie de loyer Charmant appartement de 4 pièces Description du bien 4 pièces au 2e étage 2 chambres et un salon Salle de douche avec WC Grande cuisine équipée d'appareils modernes : réfrigérateur/congélateur, lave-linge et lave-vaisselle Cave incluse Appartement d'angle, orienté à l'opposé des axes routiers principaux, bien isolé des bruits extérieurs et du voisinage À 3 minutes à pied de la gare Cornavin Afficher plus Informations complémentaires 2ème étage Disponibilité sur demande Référence B5044 Équipements Ascenseur Adapté aux enfants Vue Accessibilité handicapés Animaux admis Meublé Garantie de loyer flexible, avec ou sans dépôt bancaire Prévoyez votre garantie de loyer et économisez 20% DÉBUT DE VOTRE BAIL MONTANT (ESTIMÉ) DE LA GARANTIE DE LOYER i CHF VOTRE PRIME 2026 CHF CHF PRIME ANNUELLE DÈS 2027 CHF Obtenir ma remise de 20% Localisation Calculez vos temps de trajet De : 1201 Genève, Rue Argand 2 À : saisissez votre destination (travail, école…) Bien proposé par b5 Immobilien b5 Immobilien Buchenweg 5 Mörigen Site internet de b5 Immobilien Tous les objets résidentiels à louer Pour visiter Contactez Patrick Berger 077.../ Appeler pour visiter kon.../ Voir l'email Vous souhaitez des précisions sur ce bien ? Veuillez précisez votre demande * Sélectionnez * Nom * Prénom * E-mail * Votre numéro de téléphone * Votre message Je souhaite recevoir la newsletter d'immobilier.ch Envoyer Annonces similaires à Genève"
+  },
+  {
+   "hash": "2919c598b5815757",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/b5-immobilien-3205/charmant-appartement-3-pieces-cur-geneve-grand-rue-1635716",
+   "text": "1 2 3 4 5 6 7 8 9 10 11 NEW Annonce recommandée par l'agence CHF 1'470.-/mois Appartement 3 pièces Genève, Grand-Rue 29-31 3",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "7874c82d4f9b0d0d",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1200-genf/86534929/",
+   "text": "Location 800 CHF Chambre individuelle 1 pièce 1200 Genf",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "2c34771df5b64d82",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1201-genf/86347760/",
+   "text": "Location 2’120 CHF Appartement 1 pièce 1201 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
