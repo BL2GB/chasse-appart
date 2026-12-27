@@ -1,0 +1,46 @@
+{
+ "at": "2026-12-27T08:11:01+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "42b9a0259779f8ae",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/homenhancement-2562/charmant-studio-meuble-louer-carouge-rue-noirettes-geneve-1178343",
+   "text": "123456 CHF 2'900.-/mois Appartement meublé 1 pièceCarouge GE, Rue des Noirettes 2033 m21",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "7d1fd5a403945c91",
+   "source_id": "immobilier-carouge",
+   "source": "immobilier.ch (Carouge)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/agences/geneve/geneve/homenhancement-2562",
+   "text": "123456 CHF 2'900.-/mois Appartement meublé 1 pièceCarouge GE, Rue des Noirettes 2033 m21",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "25b9a7a4e18a977c",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1255-veyrier/86659048/",
+   "text": "Location 700 CHF Chambre individuelle 1 pièce 1255 Veyrier",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "dc676700af365945",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/route-de-veyrier-1227-les-acacias/86658825/",
+   "text": "Priority Location 1’350 CHF Appartement 2 pièces 1227 Les Acacias",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
