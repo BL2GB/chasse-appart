@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T10:29:23+00:00",
+ "at": "2026-12-27T12:10:58+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 23,
+   "cards": 22,
    "new": 0,
    "new_check": 0
   },
@@ -1573,9 +1573,9 @@
    "id": "psp",
    "name": "PSP Management",
    "niveau": 3,
-   "status": "error",
+   "status": "no_rent_page_found",
    "robots": "illisible",
-   "http": null,
+   "http": 401,
    "url": "https://psp-swissproperty.ch",
    "resolved_url": null,
    "final_url": null,
@@ -1584,7 +1584,7 @@
    "end": null,
    "more_capped": null,
    "stopped_early": null,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://psp-swissproperty.ch/\", waiting until \"domcontentloaded\"\n",
+   "error": null,
    "page_excerpt": null,
    "nav_hints": null,
    "cards": 0,
@@ -2829,7 +2829,7 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 0,
+   "new": 2,
    "new_check": 0
   },
   {
@@ -2848,7 +2848,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a707ac435a08c5bd Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a70840b9a928dc30 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,

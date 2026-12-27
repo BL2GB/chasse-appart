@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-27T12:10:58+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "5a3d01c41a33eeab",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/avenue-du-devin-du-village-1203-genf/86659440/",
+   "text": "Priority Location 2’600 CHF Appartement 1 pièce 1203 Genf",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "a892f773d1911b3b",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1203-geneve/86659428/",
+   "text": "Priority Location 2’850 CHF Meublé Appartement 1 pièce 1203 Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
