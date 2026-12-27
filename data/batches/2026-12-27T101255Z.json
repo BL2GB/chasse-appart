@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-27T10:12:55+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "cc02665244d0c388",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/proche-uni-mail-1205-genf/86659395/",
+   "text": "Priority Location 910 CHF Appartement 1 pièce 1205 Genf",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "8faddeef4f99c7f5",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/place-cornavin-14-20-1201-geneve/86229811/",
+   "text": "Location 2’900 CHF Appartement 4 pièces 1201 Genève",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  }
+ ]
+}
