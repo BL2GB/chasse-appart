@@ -1,0 +1,37 @@
+{
+ "at": "2026-12-28T10:12:52+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "932e4dc9aa38520f",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1202-genf/86660486/",
+   "text": "Priority Location 3’200 CHF Appartement 3 pièces 1202 Genf",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "177a8dd17821b46f",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1213-petit-lancy/86660483/",
+   "text": "Priority Location 1’700 CHF Appartement 1 ½ pièces 1213 Petit-Lancy",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "df54971f38d8e350",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1212-grand-lancy/86660480/",
+   "text": "Location 650 CHF Chambre individuelle 1 pièce 1212 Grand-Lancy",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
