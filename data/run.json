@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T10:12:52+00:00",
+ "at": "2026-12-28T11:49:09+00:00",
  "first_run": false,
  "full": false,
  "sources": [
@@ -21,7 +21,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 22,
+   "cards": 23,
    "new": 0,
    "new_check": 0
   },
@@ -1395,7 +1395,7 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": null,
-   "cards": 33,
+   "cards": 35,
    "new": 0,
    "new_check": 0
   },
@@ -1738,14 +1738,6 @@
    "error": null,
    "page_excerpt": null,
    "nav_hints": [
-    "Warning",
-    "68",
-    "Warning",
-    "69",
-    "Warning",
-    "70",
-    "Warning",
-    "74",
     "Home",
     "Home",
     "Services",
@@ -1777,7 +1769,15 @@
     "Copropriétaire",
     "Découvrez nos\nbiens à la location",
     "logement/parking",
-    "demande-logement-subventionne"
+    "demande-logement-subventionne",
+    "Critères de recherche",
+    "Type d’affichage :\nPhoto\nCarte",
+    "Type d’affichage :",
+    "Photo\nCarte",
+    "Photo",
+    "Photo",
+    "Carte",
+    "Carte"
    ],
    "cards": 19,
    "new": 0,
@@ -2755,8 +2755,8 @@
    "http": 200,
    "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/page-1?clrs=1",
    "resolved_url": null,
-   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540433",
-   "title": "Duplex 7 pces 160 m2 à louer à Carouge GE | CHF 6'300.-/mois",
+   "final_url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/elite-relocation-2982/magnifique-duplex-1540418",
+   "title": "Duplex 5 pces 120 m2 à louer à Carouge GE | CHF 4'650.-/mois",
    "pages": 2,
    "end": "incremental",
    "more_capped": null,
@@ -2829,8 +2829,8 @@
     "Gérer mes préférences"
    ],
    "cards": 400,
-   "new": 3,
-   "new_check": 1
+   "new": 0,
+   "new_check": 0
   },
   {
    "id": "homegate",
@@ -2848,7 +2848,7 @@
    "more_capped": null,
    "stopped_early": null,
    "error": null,
-   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a70fd253ffffe932 Performances et sécurité par Cloudflare Confidentialité",
+   "page_excerpt": "www.homegate.ch Vérification de sécurité en cours Ce site utilise un service de sécurité pour se protéger contre les bots malveillants. Cette page s’affiche pendant que le site vérifie que vous n’êtes pas un bot. Ray ID: a7105e170f41a627 Performances et sécurité par Cloudflare Confidentialité",
    "nav_hints": [],
    "cards": 0,
    "new": 0,
