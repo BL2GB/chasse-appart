@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-29T08:11:38+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "7262bc0f8fff4f51",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1213-petit-lancy/86661628/",
+   "text": "Location 1’450 CHF Chambre individuelle 1 pièce 1213 Petit-Lancy",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "3e76fe4d1a44d52d",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/chemin-rosieres-197-1204-genf/86661624/",
+   "text": "Priority Location 1’200 CHF Appartement 2 pièces 1204 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
