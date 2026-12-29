@@ -1,0 +1,16 @@
+{
+ "at": "2026-12-29T10:10:55+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "0fee2b39f5dd20e8",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/charmilles-3-pieces-meuble-balcon-cuisine-ouverte-1636357",
+   "text": "1 2 3 4 5 6 7 8 9 10 11 12 NEW CHF 2'198.-/mois (+250.- charges) Appartement meublé 3 pièces Genève, Avenue des Tilleuls 28 48 m2113",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
