@@ -1,0 +1,36 @@
+{
+ "at": "2026-12-30T14:11:07+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "10a066e0dc0eefb3",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=2&radius=0",
+   "text": "549 appartements de 2 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": true
+  },
+  {
+   "hash": "1458a0f095810ad6",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/parc-bude-3-pieces-meuble-louer-piscine-toit-loggia-parc-1636546",
+   "text": "1 2 3 4 5 6 7 8 9 10 NEW CHF 3'000.-/mois (+200.- charges) Appartement meublé 3 pièces 1202 Genève, Contactez l'agence pour l'adresse 60 m2113",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "8540d86591da6b2c",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/page-1?clrs=1&numberOfRoomsMin=2&radius=0",
+   "text": "549 appartements de 2 pièces et plus à louer dans la ville de Genève",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
