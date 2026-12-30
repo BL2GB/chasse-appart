@@ -1,0 +1,37 @@
+{
+ "at": "2026-12-30T10:11:38+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "6ad1772a05cdae43",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1218-le-grand-saconnex/86663654/",
+   "text": "Location 750 CHF Chambre individuelle 1 pièce 1218 Le Grand-Saconnex",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "0e739cfe03cb25c1",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1207-genf/86663649/",
+   "text": "Priority Location 2’920 CHF Appartement 5 pièces 1207 Genf",
+   "pre": "check",
+   "weak": false,
+   "detail": null
+  },
+  {
+   "hash": "cdca3bd48ef80cf1",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1201-genf/86663645/",
+   "text": "Location 100 CHF Chambre individuelle 1 pièce 1201 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
