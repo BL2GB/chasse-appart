@@ -1,10 +1,11 @@
 {
-"at": "2026-12-30T08:11:33+00:00",
+"at": "2026-12-31T08:11:10+00:00",
 "sources": {
 "spg": {
 "complete": false,
 "urls": [
 "https://www.spg.ch/location/appartement-et-maison/geneve/charmante-villa-bernex",
+"https://www.spg.ch/location/appartement-et-maison/geneve/charmante-villa-corsier-ge",
 "https://www.spg.ch/location/appartement-et-maison/geneve/splendide-villa-jussy",
 "https://www.spg.ch/location/appartement-et-maison/geneve/villa-epoustouflante-vesenaz",
 "https://www.spg.ch/location/appartement-et-maison/geneve/villa-exceptionnelle-geneve",
@@ -15,6 +16,7 @@
 "https://www.spg.ch/location/appartement-et-maison/vaud/super-villa-renens-vd",
 "https://www.spg.ch/location/appartement-et-maison/vaud/villa-neuve-avec-panorama-spectaculaire-sur-le-lac-a-lutry",
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-agreable-geneve",
+"https://www.spg.ch/location/appt-appartement/geneve/appartement-agreable-geneve-2",
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-agreable-geneve-5",
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-agreable-geneve-6",
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-agreable-plan-les-ouates",
@@ -24,6 +26,7 @@
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-cosy-geneve",
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-exceptionnel-geneve-2",
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-geneve",
+"https://www.spg.ch/location/appt-appartement/geneve/appartement-geneve-2",
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-lumineux-grand-lancy",
 "https://www.spg.ch/location/appt-appartement/geneve/appartement-spacieux-chene-bourg",
 "https://www.spg.ch/location/appt-appartement/geneve/bel-appartement-geneve",
@@ -45,7 +48,6 @@
 "https://www.spg.ch/location/appt-appartement/geneve/magnifique-appartement-geneve-4",
 "https://www.spg.ch/location/appt-appartement/geneve/magnifique-appartement-grand-lancy-2",
 "https://www.spg.ch/location/appt-appartement/geneve/magnifique-appartement-thonex-3",
-"https://www.spg.ch/location/appt-appartement/geneve/petit-appartement-geneve",
 "https://www.spg.ch/location/appt-appartement/vaud/appartement-agreable-gland",
 "https://www.spg.ch/location/appt-appartement/vaud/appartement-burtigny",
 "https://www.spg.ch/location/appt-appartement/vaud/appartement-spacieux-bursins",
@@ -325,14 +327,14 @@
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/chene-bougeries-1224/promotion-montagne-136-3-pieces",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/chene-bougeries-1224/promotion-montagne-136-4-5-pieces",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/collonge-bellerive-1245/collonge-bellerive-chateau-de-bellerive-6-136-m2",
+"https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-1202/grand-pre-vidollet-11-61-m2",
+"https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-1202/servette-rue-liotard-38-52m2-2",
+"https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-1202/servette-rue-liotard-38-69m2",
+"https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-1204/geneve-cours-de-rive-6-64m2",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1201/appartement-a-deux-pas-du-lac",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1201/bel-appartement-dans-les-combles",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1201/lumineux-dans-les-combles",
-"https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1202/grand-pre-vidollet-11-61-m2",
-"https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1202/servette-rue-liotard-38-52m2-2",
-"https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1202/servette-rue-liotard-38-69m2",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1203/appartement-de-charme-avec-deux-balcons",
-"https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1204/geneve-cours-de-rive-6-64m2",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1204/studio-au-coeur-de-la-vieille-ville",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1204/une-adresse-dexeption",
 "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1206/appartement-proche-du-parc-bertrand-10",
@@ -419,8 +421,30 @@
 ]
 },
 "daudin": {
-"complete": false,
-"urls": []
+"complete": true,
+"urls": [
+"https://www.daudin.ch/annonce/0118-000035-0118-000035",
+"https://www.daudin.ch/annonce/0540-061006-0540-061006",
+"https://www.daudin.ch/annonce/0561-000002-0561-000002",
+"https://www.daudin.ch/annonce/0563-000002-0563-000002",
+"https://www.daudin.ch/annonce/appartement-de-4-pieces-au-coeur-du-vignoble-genevois-7152-000101",
+"https://www.daudin.ch/annonce/arcade-bureau-dans-le-quartier-des-grottes-0010-000002",
+"https://www.daudin.ch/annonce/atelier-neuf-sur-2-niveaux-promotion-quarzup-a-vernier-7187-000001",
+"https://www.daudin.ch/annonce/attique-de-45-pieces-au-coeur-du-vieux-carouge-6014-000301",
+"https://www.daudin.ch/annonce/bel-appartement-traversant-avec-deux-jardins-a-cologny-7093-000201",
+"https://www.daudin.ch/annonce/bureaux-de-191-m2-proche-des-organisations-internationales-1081-000505-3",
+"https://www.daudin.ch/annonce/bureaux-de-878-m2-proche-des-organisations-internationales-et-du-lac-1081-000201",
+"https://www.daudin.ch/annonce/charmant-3-pieces-meuble-a-veyrier-7201-000301",
+"https://www.daudin.ch/annonce/depot-denviron-68m2-dans-le-quartier-de-la-jonction-0255-000004",
+"https://www.daudin.ch/annonce/magnifique-arcade-neuve-de-140m2-a-la-jonction-ideal-commerce-ou-service-de-proximite-6246-000002",
+"https://www.daudin.ch/annonce/magnifique-arcade-neuve-de-143m2-a-la-jonction-ideal-commerce-ou-service-de-proximite-6246-000001",
+"https://www.daudin.ch/annonce/paisible-maison-de-5-chambres-a-mies-canton-de-vaud-0902-000001",
+"https://www.daudin.ch/annonce/place-de-parking-a-onex-0514-061027",
+"https://www.daudin.ch/annonce/place-de-parking-dans-un-garage-souterrain-securise-0279-000002",
+"https://www.daudin.ch/annonce/place-de-parking-disponible-dans-un-parking-securise-dans-le-quartier-des-paquis-0623-100180",
+"https://www.daudin.ch/annonce/vos-parkings-a-lentree-du-centre-ville-de-geneve-1081-100009",
+"https://www.daudin.ch/annonce/votre-parking-exterieur-a-proximite-de-lancy-pont-rouge-0427-000402"
+]
 },
 "bdd": {
 "complete": true,
@@ -705,14 +729,14 @@
 "regimo": {
 "complete": true,
 "urls": [
-"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/a-louer-sans-caution--votre-appartement-en-attique-32210020502",
-"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/arcade-situee-entre-cornavin-et-les-nations-34411010001",
-"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/bureaux-lumineux-au-coeur-de-geneve-31406010102",
-"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/bureaux-modernes-et-lumineux-entre-cornavin-et-le-lac-31406010401",
-"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/le-bureau-quil-vous-faut--34411010402",
-"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/louer-sans-caution--appartement-sous-combles-lumineux-et-spacieux-34018010401",
-"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/magnifique-surface-de-bureau-%c3%a0-deux-pas-des-nations-34411010102",
-"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/vos-bureaux-en-plein-quartier-de-saintgervaix",
+"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/a-louer-sans-caution--votre-appartement-en-attique",
+"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/arcade-situee-entre-cornavin-et-les-nations",
+"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/bureaux-lumineux-au-coeur-de-geneve",
+"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/bureaux-modernes-et-lumineux-entre-cornavin-et-le-lac",
+"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/le-bureau-quil-vous-faut-",
+"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/louer-sans-caution--appartement-sous-combles-lumineux-et-spacieux",
+"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/magnifique-surface-de-bureau-%c3%a0-deux-pas-des-nations",
+"https://regimo-geneve.ch/mietinteressenten/mietinteressentendetail/vos-bureaux-en-plein-quartier-de-saintgervaix-31406010603",
 "https://regimo.ch/treffer"
 ]
 },
@@ -782,8 +806,16 @@
 ]
 },
 "argecil": {
-"complete": false,
-"urls": []
+"complete": true,
+"urls": [
+"https://argecil.ch/rental-listings",
+"https://argecil.ch/rental-listings/a-louer-spacieux-duplex-familial-au-coeur-de-la-campagne-genevoise-a-soral",
+"https://argecil.ch/rental-listings/bureau",
+"https://argecil.ch/rental-listings/depot-de-36m2",
+"https://argecil.ch/rental-listings/votre-nouveau-bureau-aux-acacias-au-coeur-du-pav-2",
+"https://argecil.ch/sale-listings",
+"https://argecil.ch/sale-listings/maison-mitoyenne-de-4-5-pieces-jardin-sud-ouest-au-calme"
+]
 },
 "nettilac": {
 "complete": false,
@@ -833,6 +865,7 @@
 "https://vimova.ch/fr/bien-immobilier/1-vermietung-luxurioese-4-5-zimmer-neubauwohnung-mit-195-m2-garten",
 "https://vimova.ch/fr/bien-immobilier/1-vermietung-luxurioese-steuerguenstig-15-min-von-zh",
 "https://vimova.ch/fr/bien-immobilier/1-vermietung-neubauwohnung-3-5-zimmer-mit-balkon-premiumkomfort",
+"https://vimova.ch/fr/bien-immobilier/1-vermietung-neubauwohnung-5-5-zimmer-mit-balkon-premiumkomfort",
 "https://vimova.ch/fr/bien-immobilier/13m2-lagerraum-zu-vermieten",
 "https://vimova.ch/fr/bien-immobilier/2-5-zi-maisonette-mit-dachterrasse-3-min-vom-hauptbahnhof",
 "https://vimova.ch/fr/bien-immobilier/2-5-zimmerwohunng-im-zentrum-zu-vermieten",
@@ -850,7 +883,6 @@
 "https://vimova.ch/fr/bien-immobilier/ab-oktober-2027-neubauwohnungen-mit-gehobenem-ausbaustandard",
 "https://vimova.ch/fr/bien-immobilier/ab-oktober-2027-neubauwohnungen-mit-gehobenem-ausbaustandard-2",
 "https://vimova.ch/fr/bien-immobilier/abstellplatz-aussen-zu-vermieten",
-"https://vimova.ch/fr/bien-immobilier/abstellplatz-aussen-zu-vermieten-2",
 "https://vimova.ch/fr/bien-immobilier/appartement-2-5-pieces-a-louer",
 "https://vimova.ch/fr/bien-immobilier/appartement-2-pieces-2eme-etage-avec-balcon",
 "https://vimova.ch/fr/bien-immobilier/appartement-3-pieces-1er-etage-sans-ascenseur",
@@ -907,7 +939,6 @@
 "https://vimova.ch/fr/bien-immobilier/cressier-3-5-pieces-avec-terrasse",
 "https://vimova.ch/fr/bien-immobilier/das-ist-ihr-neues-zuhause",
 "https://vimova.ch/fr/bien-immobilier/dein-motorrad-verdient-einen-festen-platz",
-"https://vimova.ch/fr/bien-immobilier/delemont-appartement-de-3-5-pces-a-louer-centre-ville-b3-e3-na3",
 "https://vimova.ch/fr/bien-immobilier/delemont-lumineux-4-5-pces-a-louer-centre-ville",
 "https://vimova.ch/fr/bien-immobilier/delemont-lumineux-4-5-pces-a-louer-centre-ville-b2-e2-sa1",
 "https://vimova.ch/fr/bien-immobilier/delemont-magnifique-3-5-pces-avec-tres-grande-terrasse-b3-rs-sa4",
@@ -945,10 +976,8 @@
 "https://vimova.ch/fr/bien-immobilier/familienfreundliches-wohnen-in-ruhiger-lage",
 "https://vimova.ch/fr/bien-immobilier/familienwohnung-mit-balkon-und-sicht-ins-gruene",
 "https://vimova.ch/fr/bien-immobilier/flexible-bueroflaechen-ab-300-m%c2%b2-mit-individuellen-ausbaumoeglichkeiten",
-"https://vimova.ch/fr/bien-immobilier/fribourg-basse-ville-3-pieces",
 "https://vimova.ch/fr/bien-immobilier/fribourg-place-interieure-en-basse-ville",
 "https://vimova.ch/fr/bien-immobilier/frisch-renovierte-4-5-zimmerdachwohnung-im-zentrum",
-"https://vimova.ch/fr/bien-immobilier/frisch-renovierte-wohnung-ihr-neuer-wohntraum",
 "https://vimova.ch/fr/bien-immobilier/frisch-sanierte-gewerbeflaeche-mit-drei-bueroraeumlichkeiten",
 "https://vimova.ch/fr/bien-immobilier/garagenplatz-fuer-motorrad-zu-vermieten",
 "https://vimova.ch/fr/bien-immobilier/garagenplatz-zu-vermieten-2",
@@ -975,6 +1004,7 @@
 "https://vimova.ch/fr/bien-immobilier/haldimand-57-local-commercial-au-centre-de-la-ville",
 "https://vimova.ch/fr/bien-immobilier/helle-1-5-zimmerwohnung-im-2-stock",
 "https://vimova.ch/fr/bien-immobilier/helle-1-5-zimmerwohnung-im-4-stock",
+"https://vimova.ch/fr/bien-immobilier/helle-2-zimmer-wohnung-mit-balkon",
 "https://vimova.ch/fr/bien-immobilier/helle-4-5-zimmerwohnung-im-beliebten-zuerich-wollishofen",
 "https://vimova.ch/fr/bien-immobilier/helle-wohnung-mit-vorteilhafter-lage",
 "https://vimova.ch/fr/bien-immobilier/helle-wohnung-zu-vermieten",
@@ -1110,8 +1140,11 @@
 ]
 },
 "regie-fonciere": {
-"complete": false,
-"urls": []
+"complete": true,
+"urls": [
+"https://regiefonciere.ch/layout/objets_details.php?objet_id=294&type=location&lan=fr",
+"https://regiefonciere.ch/layout/objets_details.php?objet_id=295&type=location&lan=fr"
+]
 },
 "ville-geneve": {
 "complete": false,
@@ -1506,8 +1539,8 @@
 "https://www.naef.ch/location/appartement/1003/rue-haldimand-7-lausanne/271003.5001",
 "https://www.naef.ch/location/appartement/1004/avenue-de-france-9-lausanne/200217.2109",
 "https://www.naef.ch/location/appartement/1004/avenue-de-morges-17-lausanne/218049.1",
-"https://www.naef.ch/location/appartement/1004/avenue-de-riant-mont-3-lausanne/224206.2001",
 "https://www.naef.ch/location/appartement/1004/avenue-dechallens-119-lausanne/214583.2001",
+"https://www.naef.ch/location/appartement/1004/place-chauderon-30-france-9-lausanne/ec.46118",
 "https://www.naef.ch/location/appartement/1006/avenue-du-servan-21-lausanne/200229.1002",
 "https://www.naef.ch/location/appartement/1008/avenue-de-floreal-42-prilly/200220.3032",
 "https://www.naef.ch/location/appartement/1008/chemin-de-lussex-20-jouxtens-mezery/ec.48126",
@@ -1583,7 +1616,6 @@
 "https://www.naef.ch/location/appartement/1208/rue-henri-mussard-14-geneve/202465.7002",
 "https://www.naef.ch/location/appartement/1208/rue-le-corbusier-12-geneve/cp.19782",
 "https://www.naef.ch/location/appartement/1209/avenue-de-trembley-12-c-geneve/269802.2007",
-"https://www.naef.ch/location/appartement/1209/chemin-moise-duboule-29-geneve/202101.9002",
 "https://www.naef.ch/location/appartement/1213/chemin-de-la-traille-13-onex/211198.2001",
 "https://www.naef.ch/location/appartement/1214/chemin-de-lesplanade-22-vernier/211184.4003",
 "https://www.naef.ch/location/appartement/1218/chemin-francois-lehmann-30-le-grand-saconnex/211128.5001",
@@ -1618,15 +1650,12 @@
 "https://www.naef.ch/location/appartement/1373/rue-du-levant-2-chavornay/275978.3004",
 "https://www.naef.ch/location/appartement/1400/rue-des-pres-du-lac-57-t-yverdon-les-bains/269618.3002",
 "https://www.naef.ch/location/appartement/1400/rue-dorbe-45-yverdon-les-bains/208815.4001",
-"https://www.naef.ch/location/appartement/1450/rue-de-lindustrie-21-ste-croix/214053.4406",
-"https://www.naef.ch/location/appartement/1450/rue-de-lindustrie-21-ste-croix/214053.4408",
 "https://www.naef.ch/location/appartement/1510/clos-des-terreaux-3-moudon/208770.3002",
 "https://www.naef.ch/location/appartement/1510/clos-des-terreaux-3-moudon/208770.3003",
 "https://www.naef.ch/location/appartement/1522/chemin-de-la-foret-4-lucens/201345.2001",
 "https://www.naef.ch/location/appartement/1522/chemin-de-la-foret-4-lucens/201345.3001",
 "https://www.naef.ch/location/appartement/1530/place-de-la-concorde-9-payerne/275999.4003",
 "https://www.naef.ch/location/appartement/1580/place-de-la-gare-6-avenches/201369.3001",
-"https://www.naef.ch/location/appartement/1580/rue-des-alpes-59-avenches/267039.2002",
 "https://www.naef.ch/location/appartement/1670/chemin-du-clos-26-mossel/ec.42802",
 "https://www.naef.ch/location/appartement/1700/escaliers-du-court-chemin-21-fribourg/224214.4001",
 "https://www.naef.ch/location/appartement/1700/rue-de-lausanne-83-fribourg/267019.3001",
@@ -1656,6 +1685,7 @@
 "https://www.naef.ch/location/appartement/1907/rue-de-gottefrey-41-saxon/269611.2009",
 "https://www.naef.ch/location/appartement/1907/rue-de-gottefrey-41-saxon/269611.3001",
 "https://www.naef.ch/location/appartement/1920/avenue-de-fully-9-martigny/208763.2003",
+"https://www.naef.ch/location/appartement/1936/chemin-des-vernes-38-verbier/ec.48617",
 "https://www.naef.ch/location/appartement/1950/rue-de-lausanne-67-sion/ec.48127",
 "https://www.naef.ch/location/appartement/1957/rue-des-billonnaires-6-ardon/201356.1",
 "https://www.naef.ch/location/appartement/2000/avenue-des-portes-rouges-133-neuchatel/208617.2",
@@ -1683,7 +1713,6 @@
 "https://www.naef.ch/location/appartement/2000/rue-des-battieux-3-neuchatel/219847.1007",
 "https://www.naef.ch/location/appartement/2000/rue-des-charmettes-36-neuchatel/218402.4002",
 "https://www.naef.ch/location/appartement/2000/rue-des-fausses-brayes-9-neuchatel/208263.2002",
-"https://www.naef.ch/location/appartement/2000/rue-du-rocher-36-neuchatel/224208.3001",
 "https://www.naef.ch/location/appartement/2000/rue-du-rocher-36-neuchatel/260027.3001",
 "https://www.naef.ch/location/appartement/2013/chemin-des-saules-5-colombier/219825.2004",
 "https://www.naef.ch/location/appartement/2013/chemin-des-saules-5-colombier/219825.2006",
@@ -1814,8 +1843,6 @@
 "https://www.naef.ch/location/appartement/2900/rue-des-tilleuls-33-porrentruy/276922.1001",
 "https://www.naef.ch/location/appartement/3963/route-de-tsarbouye-43-crans-montana/ec.48997",
 "https://www.naef.ch/location/appartement/3963/route-du-manege-14-crans-montana/ec.46390",
-"https://www.naef.ch/location/appartement/3963/route-du-pont-du-diable-3-crans-montana/ec.44730",
-"https://www.naef.ch/location/appartement/3963/route-europa-1-crans-montana/ec.49995",
 "https://www.naef.ch/location/appartement/3963/rue-de-la-couronne-3b-crans-montana/ec.46425",
 "https://www.naef.ch/location/appartement/3963/rue-de-la-foret-18-crans-montana/ec.50024",
 "https://www.naef.ch/location/appartement/3963/rue-des-tsintres-8-crans-montana/ec.46519",
@@ -1838,7 +1865,6 @@
 "https://www.naef.ch/location/maison/2206/rue-des-grandes-planches-18-geneveys-coffrane/219158.1",
 "https://www.naef.ch/location/maison/3963/chemin-de-la-digue-15-crans-montana/ec.34170",
 "https://www.naef.ch/location/maison/3963/chemin-des-clojoues-15-crans-montana/ec.44379",
-"https://www.naef.ch/location/maison/3963/route-de-plans-mayens-39-crans-montana/cp.19642",
 "https://www.naef.ch/location/maison/3975/route-cantonale-sierre-montana-23-randogne/cp.19643"
 ]
 },
@@ -2161,16 +2187,42 @@
 ]
 },
 "regisseurs": {
-"complete": false,
-"urls": []
+"complete": true,
+"urls": [
+"https://www.regisseurs.ch/bien-immobilier/location-appartement-chene-bougeries-3381",
+"https://www.regisseurs.ch/bien-immobilier/location-appartement-geneve-1097",
+"https://www.regisseurs.ch/bien-immobilier/location-appartement-geneve-3115",
+"https://www.regisseurs.ch/bien-immobilier/location-appartement-geneve-3362",
+"https://www.regisseurs.ch/bien-immobilier/location-appartement-geneve-3420",
+"https://www.regisseurs.ch/bien-immobilier/location-appartement-geneve-3421",
+"https://www.regisseurs.ch/bien-immobilier/location-appartement-geneve-3435",
+"https://www.regisseurs.ch/bien-immobilier/location-commerce-carouge-3344",
+"https://www.regisseurs.ch/bien-immobilier/location-commerce-carouge-3344-2",
+"https://www.regisseurs.ch/bien-immobilier/location-commerce-chene-bourg-9700",
+"https://www.regisseurs.ch/bien-immobilier/location-commerce-geneve-2078",
+"https://www.regisseurs.ch/bien-immobilier/location-commerce-geneve-3421",
+"https://www.regisseurs.ch/bien-immobilier/location-commerce-geneve-3423",
+"https://www.regisseurs.ch/bien-immobilier/location-place-de-parking-chene-bougeries-3375",
+"https://www.regisseurs.ch/bien-immobilier/location-place-de-parking-chene-bougeries-3375-2",
+"https://www.regisseurs.ch/bien-immobilier/location-place-de-parking-chene-bougeries-3375-3",
+"https://www.regisseurs.ch/bien-immobilier/location-place-de-parking-geneve-3229",
+"https://www.regisseurs.ch/bien-immobilier/location-place-de-parking-geneve-3229-2",
+"https://www.regisseurs.ch/bien-immobilier/location-place-de-parking-meyrin-2052"
+]
 },
 "barde": {
 "complete": false,
 "urls": []
 },
 "florissante": {
-"complete": false,
-"urls": []
+"complete": true,
+"urls": [
+"https://regieflorissante.ch/property/appartement-meuble-au-grand-saconnex",
+"https://regieflorissante.ch/property/charmante-maison-rustico-a-choulex",
+"https://regieflorissante.ch/property/jolie-appartement-a-champel",
+"https://regieflorissante.ch/property/jolie-maison-a-vessy",
+"https://regieflorissante.ch/property/maison-jumelle-a-vessy"
+]
 },
 "kedros": {
 "complete": false,
@@ -2298,7 +2350,11 @@
 },
 "lemanik": {
 "complete": false,
-"urls": []
+"urls": [
+"https://lemanikhome.ch/rental-listings/2-chambres-appartement",
+"https://lemanikhome.ch/rental-listings/place-de-parking-interieure-jonction",
+"https://lemanikhome.ch/sale-listings"
+]
 },
 "ribordy": {
 "complete": false,
@@ -2321,14 +2377,14 @@
 "complete": true,
 "urls": [
 "https://nestya.ch/rental-listings",
-"https://nestya.ch/rental-listings/appartement-en-duplex-en-vielle-ville",
+"https://nestya.ch/rental-listings/3-rooms-appartement",
 "https://nestya.ch/rental-listings/appartement-meuble-de-2-pieces-proche-du-centre-balexert",
 "https://nestya.ch/rental-listings/bureau-de-haut-standing-au-coeur-de-la-vieille-ville",
 "https://nestya.ch/rental-listings/bureau-de-standing-de-160m2-au-coeur-de-la-vieille-ville",
 "https://nestya.ch/rental-listings/local-en-vieille-ville",
 "https://nestya.ch/rental-listings/lumineuse-villa-individuelle-de-5-pieces",
+"https://nestya.ch/rental-listings/magnifique-appartement-de-4-pieces-a-chene-bougeries",
 "https://nestya.ch/rental-listings/magnifique-villa-avec-jardin-et-piscine-a-vernier",
-"https://nestya.ch/rental-listings/superbe-appartement-de-6-pieces-au-coeur-de-geneve",
 "https://nestya.ch/sale-listings"
 ]
 },
@@ -2819,7 +2875,6 @@
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/magnifique-appartement-1601254",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/magnifique-appartement-jardin-pied-parc-bertrand-1601744",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/magnifique-appartement-les-quais-vue-lac-1626231",
-"https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/magnifique-appartement-renove-5-pieces-env-121-1591918",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/spacieux-appartement-5-pieces-proche-gare-geneve-1587821",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/spacieux-lumineux-appartement-plein-cur-geneve-1599532",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/superbe-appartement-traversant-renove-loggias-cur-champel-1486494",
@@ -2827,8 +2882,8 @@
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-prestige-knight-frank-geneve-1307/bel-attique-7-pieces-renove-1911-quai-mont-blanc-1629965",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nessell-international-luxury-real-estate-918/appartement-haussmannien-6-pieces-dernier-etage-1630501",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nessell-international-luxury-real-estate-918/residence-exception-coeur-geneve-1474419",
+"https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nestya-2531/appartement-caractere-coeur-vieille-ville-1636589",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nestya-2531/appartement-meuble-2-pieces-proche-centre-balexert-1574831",
-"https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nestya-2531/duplex-rare-coeur-vieille-ville-grand-rue-1552728",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nettilac-1751/appartement-15-pieces-664768",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nettilac-1751/appartement-15-pieces-701114",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nettilac-1751/appartement-2-pieces-1519061",
@@ -2919,6 +2974,7 @@
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/paquis-35-pieces-meuble-troisieme-etage-1617437",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/paquis-4-pieces-meuble-78-m-deux-chambres-parquet-point-hongrie-1623094",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/paquis-studio-meuble-cuisine-separee-1636432",
+"https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/parc-bude-3-pieces-meuble-louer-piscine-toit-loggia-parc-1636546",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/saint-jean-studio-meuble-cuisine-separee-dressing-1636442",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/servette-2-pieces-meuble-5e-grand-balcon-1628053",
 "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/servette-2-pieces-non-meuble-5e-grand-balcon-1628010",
@@ -3067,7 +3123,6 @@
 "flatfox": {
 "complete": false,
 "urls": [
-"https://flatfox.ch/fr/flat/1200-genf/86591294",
 "https://flatfox.ch/fr/flat/1200-genf/86626632",
 "https://flatfox.ch/fr/flat/1200-genf/86647148",
 "https://flatfox.ch/fr/flat/1201-1201-geneve/86628578",
@@ -3077,6 +3132,7 @@
 "https://flatfox.ch/fr/flat/1201-geneve/86632581",
 "https://flatfox.ch/fr/flat/1201-geneve/86659700",
 "https://flatfox.ch/fr/flat/1201-genf/86347760",
+"https://flatfox.ch/fr/flat/1201-genf/86664573",
 "https://flatfox.ch/fr/flat/1202-geneva/86600902",
 "https://flatfox.ch/fr/flat/1202-geneve/86503154",
 "https://flatfox.ch/fr/flat/1202-geneve/86521334",
@@ -3088,8 +3144,6 @@
 "https://flatfox.ch/fr/flat/1202-genf/86585472",
 "https://flatfox.ch/fr/flat/1202-genf/86615440",
 "https://flatfox.ch/fr/flat/1202-genf/86634221",
-"https://flatfox.ch/fr/flat/1202-genf/86660486",
-"https://flatfox.ch/fr/flat/1203-geneve/86429336",
 "https://flatfox.ch/fr/flat/1203-geneve/86481600",
 "https://flatfox.ch/fr/flat/1203-geneve/86545401",
 "https://flatfox.ch/fr/flat/1203-geneve/86557791",
@@ -3116,7 +3170,6 @@
 "https://flatfox.ch/fr/flat/1205-genf/86632810",
 "https://flatfox.ch/fr/flat/1205-genf/86652138",
 "https://flatfox.ch/fr/flat/1206-geneve/86218204",
-"https://flatfox.ch/fr/flat/1206-geneve/86503159",
 "https://flatfox.ch/fr/flat/1206-geneve/86523014",
 "https://flatfox.ch/fr/flat/1206-geneve/86563458",
 "https://flatfox.ch/fr/flat/1206-geneve/86627861",
@@ -3124,10 +3177,11 @@
 "https://flatfox.ch/fr/flat/1206-genf/86537270",
 "https://flatfox.ch/fr/flat/1206-genf/86621337",
 "https://flatfox.ch/fr/flat/1206-genf/86650434",
+"https://flatfox.ch/fr/flat/1206-genf/86664571",
 "https://flatfox.ch/fr/flat/1207-geneve/86607883",
 "https://flatfox.ch/fr/flat/1207-geneve/86616739",
 "https://flatfox.ch/fr/flat/1207-genf/86625501",
-"https://flatfox.ch/fr/flat/1207-genf/86629553",
+"https://flatfox.ch/fr/flat/1207-genf/86663649",
 "https://flatfox.ch/fr/flat/1208-geneve/86109693",
 "https://flatfox.ch/fr/flat/1208-geneve/86481574",
 "https://flatfox.ch/fr/flat/1208-geneve/86541383",
@@ -3152,6 +3206,7 @@
 "https://flatfox.ch/fr/flat/1218-le-grand-saconnex/86564107",
 "https://flatfox.ch/fr/flat/1218-le-grand-saconnex/86579840",
 "https://flatfox.ch/fr/flat/1218-le-grand-saconnex/86663062",
+"https://flatfox.ch/fr/flat/1218-le-grand-saconnex/86663654",
 "https://flatfox.ch/fr/flat/1219-chatelaine/86632333",
 "https://flatfox.ch/fr/flat/1223-cologny/86401318",
 "https://flatfox.ch/fr/flat/1223-cologny/86662654",
@@ -3204,6 +3259,7 @@
 "https://flatfox.ch/fr/flat/avenue-giuseppe-motta-48-1202-geneve/85808604",
 "https://flatfox.ch/fr/flat/avenue-giuseppe-motta-48-1202-geneve/85808615",
 "https://flatfox.ch/fr/flat/avenue-giuseppe-motta-48-1202-geneve/86534501",
+"https://flatfox.ch/fr/flat/avenue-henri-golay-12d-1219-chatelaine/86604662",
 "https://flatfox.ch/fr/flat/avenue-jules-crosnier-2-1206-geneve/86517089",
 "https://flatfox.ch/fr/flat/avenue-krieg-21-1206-geneve/86056160",
 "https://flatfox.ch/fr/flat/avenue-leon-gaud-14-1206-geneve/86609120",
@@ -3225,6 +3281,7 @@
 "https://flatfox.ch/fr/flat/boulevard-du-pont-darve-16-1205-geneve/86511176",
 "https://flatfox.ch/fr/flat/boulevard-st-georges-60-1205-genf/86202946",
 "https://flatfox.ch/fr/flat/carouge-ge-1227-carouge-ge/86544663",
+"https://flatfox.ch/fr/flat/carrefour-de-rive-1207-genf/86606560",
 "https://flatfox.ch/fr/flat/ch-de-la-tourelle-6-1209-geneve/86083498",
 "https://flatfox.ch/fr/flat/ch-de-vert-pre-1231-conches/86533675",
 "https://flatfox.ch/fr/flat/ch-des-bucherons-10a-10-10a-1234-vessy/86480451",
@@ -3249,9 +3306,7 @@
 "https://flatfox.ch/fr/flat/chemin-de-la-mairie-6b-1223-cologny/86550960",
 "https://flatfox.ch/fr/flat/chemin-de-la-vendee-27-1213-petit-lancy/86663047",
 "https://flatfox.ch/fr/flat/chemin-de-la-vigne-rouge-1227-les-acacias/86338431",
-"https://flatfox.ch/fr/flat/chemin-des-anemones-6-1213-petit-lancy/86291629",
 "https://flatfox.ch/fr/flat/chemin-des-coudriers-1209-genf/86454137",
-"https://flatfox.ch/fr/flat/chemin-des-coudriers-1209-genf/86605607",
 "https://flatfox.ch/fr/flat/chemin-des-fraisiers-19-1212-grand-lancy/86660049",
 "https://flatfox.ch/fr/flat/chemin-des-marais-59a-1255-veyrier/86568135",
 "https://flatfox.ch/fr/flat/chemin-des-marais-59a-1255-veyrier/86650348",
@@ -3277,6 +3332,7 @@
 "https://flatfox.ch/fr/flat/ferney-voltaire-1205-genf/86654905",
 "https://flatfox.ch/fr/flat/florissant-62-1206-geneve/85790179",
 "https://flatfox.ch/fr/flat/gare-cornavin-1201-genf/86428474",
+"https://flatfox.ch/fr/flat/geneve-1200-genf/86443000",
 "https://flatfox.ch/fr/flat/geneve-1203-genf/86537359",
 "https://flatfox.ch/fr/flat/geneve-1212-grand-lancy/86405190",
 "https://flatfox.ch/fr/flat/grand-lancy-1212-grand-lancy/86535162",
@@ -3294,7 +3350,6 @@
 "https://flatfox.ch/fr/flat/petit-lancy-1213-petit-lancy/86559395",
 "https://flatfox.ch/fr/flat/place-camoletti-1207-genf/86304374",
 "https://flatfox.ch/fr/flat/place-cornavin-14-20-1201-geneve/86088219",
-"https://flatfox.ch/fr/flat/place-cornavin-14-20-1201-geneve/86229811",
 "https://flatfox.ch/fr/flat/place-darmes-6-1227-carouge-ge/86655479",
 "https://flatfox.ch/fr/flat/place-de-grenus-4-1201-geneve/86518994",
 "https://flatfox.ch/fr/flat/place-de-la-metropole-2-1204-geneve/86157884",
@@ -3329,6 +3384,7 @@
 "https://flatfox.ch/fr/flat/rue-benjamin-franklin-2-1201-genf/86630523",
 "https://flatfox.ch/fr/flat/rue-caroline-8-1227-les-acacias/86438483",
 "https://flatfox.ch/fr/flat/rue-caroline-8-1227-les-acacias/86498007",
+"https://flatfox.ch/fr/flat/rue-caroline-9-1227-les-acacias/86537023",
 "https://flatfox.ch/fr/flat/rue-cavour-4-1203-geneve/86620083",
 "https://flatfox.ch/fr/flat/rue-chaponniere-2-1201-genf/86544319",
 "https://flatfox.ch/fr/flat/rue-charles-amat-9-1202-geneve/86655909",
