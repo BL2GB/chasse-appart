@@ -1,0 +1,36 @@
+{
+ "at": "2026-12-31T14:10:56+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "32fcfa520e25bf19",
+   "source_id": "immobilier-geneve",
+   "source": "immobilier.ch (Genève)",
+   "kind": "portail",
+   "href": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/room-estate-1443/coliving-elegant-confort-espace-verdure-geneve-champel-1636783",
+   "text": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 NEW CHF 1'390.-/mois Chambre 1.5 pièces Genève, Avenue de Champel 16 m21.5",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "c609c41774064d90",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-de-moraines-1227-les-acacias/86665454/",
+   "text": "Location 1’200 CHF Chambre individuelle 1 pièce 1227 Les Acacias",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "ea1595cf94a9f279",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/boulevard-de-saint-georges-38-1205-genf/86650630/",
+   "text": "Location 700 CHF Chambre individuelle 1 pièce 1205 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
