@@ -1,0 +1,16 @@
+{
+ "at": "2026-12-31T10:11:00+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "3abb859c3c5f4165",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/1205-genf/86665305/",
+   "text": "Location 600 CHF Chambre individuelle 1 pièce 1205 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
