@@ -1,0 +1,48 @@
+{
+ "at": "2027-01-01T08:11:00+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "6ef00e0706a92704",
+   "source_id": "bordier-schmidhauser",
+   "source": "Bordier & Schmidhauser",
+   "kind": "regie",
+   "href": "https://www.bordier-schmidhauser.ch/rental-listings/111-rue-de-geneve-parking/",
+   "text": "CHF 120.- Thônex | Thônex 111 Rue de Genève, Parking à Thônex | Thônex",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "47cb61ede9bd6afa",
+   "source_id": "vimova",
+   "source": "Vimova (ex-Brolliet)",
+   "kind": "regie",
+   "href": "https://vimova.ch/fr/bien-immobilier/frisch-renovierte-wohnung-ihr-neuer-wohntraum/",
+   "text": "Frisch renovierte Wohnung! Ihr neuer Wohntraum 9500 Wil SG 4.0 pièces 85.0 m2 Animaux de compagnie autorisés Garage Prix sur demande CHF",
+   "pre": "check",
+   "weak": false,
+   "detail": "Frisch renovierte Wohnung! Ihr neuer Wohntraum Weinbergstrasse 11a 9500 Wil SG Date de disponibilité : 16.01.2027 Ref : 3562.02.2012 Prix sur demande CHF/mois Partager 85.0 m2 Surface 4.0 Nombre de pièces 1 Étage 16.01.2027 Date de disponibilité À propos du bien 1 Une question ou envie de visiter ? Contacter l’agence Vanessa Werner Vimova Wangen-Brüttisellen Ruchstuckstrasse 21 8306 Wangen-Brüttisellen +41 58 123 64 58 bruettisellen@vimova.ch 2 Vous avez déjà visité le bien ? Transmettre le dossier Caractéristiques Surface habitable 85.0 m2 Nombre de pièces 4.0 Étage 1 Résidence secondaire Non Détails de la construction Année 1968 Équipements Animaux de compagnie autorisés Garage"
+  },
+  {
+   "hash": "0bdaaf8529269b18",
+   "source_id": "naef",
+   "source": "Naef Immobilier",
+   "kind": "regie",
+   "href": "https://www.naef.ch/location/maison/1275/chemin-des-uttins-16-cheserex/EC.49704/?origin=https://www.naef.ch/louer/appartements-maisons/page-2/?sortingField=prix_desc&zoom=8",
+   "text": "CHF 7'200.- Maison - Chéserex Charmante villa de 5.5 pièces d'env. 195m2 avec jardin... 4 5.5 195m2",
+   "pre": "out",
+   "weak": false
+  },
+  {
+   "hash": "772b0729c9b8ae06",
+   "source_id": "naef",
+   "source": "Naef Immobilier",
+   "kind": "regie",
+   "href": "https://www.naef.ch/location/maison/1273/chemin-des-abeilles-4-arzier-le-muids/EC.48298/?origin=https://www.naef.ch/louer/appartements-maisons/page-3/?sortingField=prix_desc&zoom=8",
+   "text": "CHF 4'470.- Maison - Arzier Le Muids Belle maison individuelle d'env. 180m2 de 6.5 pièces ... 4 6.5 180m2",
+   "pre": "check",
+   "weak": false,
+   "detail": "Retour aux résultats 13 Maison 6.5 pièces - Chemin des Abeilles 4 Arzier Le Muids CHF 4'470.- Belle maison individuelle d'env. 180m2 de 6.5 pièces avec jardin jacuzzi et vue lac Ref : EC.48298 Disponibilité : A convenir Adresse : Chemin des Abeilles 4, 1273 Arzier Le Muids 4 6.5 ~180 m2 Situé dans un environnement résidentiel paisible à Arzier-Le Muids, ce bien bénéficie d’un cadre verdoyant et privilégié, entre nature et montagnes. À proximité des commodités et des transports vers Nyon et la région lémanique. Cette maison d’env. 180 m² se compose comme suit : Au rez-de-chaussée : - 2 chambres à coucher - 1 grande salle de bains - 1 buanderie avec machine à laver et sèche-linge - 1 cave Au 1er étage : - Cuisine - Séjour avec cheminée et accès à la terrasse et au jardin avec jacuzzi et potager - Salle à manger ou bureau - 1 WC visiteurs Au 2e étage : - 2 chambres à... Lire le descriptif complet Caractéristiques Village Cuisine équipée Triple vitrage Buanderie privée Terrasse Jardin Parking CONTACT Visites : Service location Nyon location.ny@naef.ch Afficher le téléphone Renseignement sur l'objet : Service location Nyon Afficher le téléphone VOTRE DOSSIER D’INSCRIPTION EN LIGNE SUR NOTRE PLATEFORME Déposez votre dossier en ligne Votre garantie de loyer sans dépôt bancaire Dès CHF 25.- Calculez votre prime Découvrez les commodités proches de votre futur quartier Ecoles Commerces Transports Sante Parkings Restaurants Plan Satellite Raccourcis clavier Données cartographiques ©2027 Google Signaler une erreur cartographique"
+  }
+ ]
+}
