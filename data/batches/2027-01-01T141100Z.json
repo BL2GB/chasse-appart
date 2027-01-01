@@ -1,0 +1,16 @@
+{
+ "at": "2027-01-01T14:11:00+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "2cdec3fb9fca8f1d",
+   "source_id": "rosset",
+   "source": "Rosset & Cie",
+   "kind": "regie",
+   "href": "https://www.rosset.ch/louer/appartement/appartement-de-3-pieces-au-2eme-etage-9821-000024",
+   "text": "Nouveau Onex, Rue du Vieux-Moulin 13 Appartement de 3 pièces au 2ème étage CHF 1’420/mois (+ CHF 120 charges) Régime: Libre 52 m2 3 p. 01-02-2027",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
