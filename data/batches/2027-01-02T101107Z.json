@@ -1,0 +1,16 @@
+{
+ "at": "2027-01-02T10:11:07+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "11f46c2c0abdf7db",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-de-lindiennerie-1207-genf/86666957/",
+   "text": "Location 950 CHF Chambre individuelle 1 pièce 1207 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
