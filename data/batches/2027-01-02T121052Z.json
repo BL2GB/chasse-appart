@@ -1,0 +1,16 @@
+{
+ "at": "2027-01-02T12:10:52+00:00",
+ "first_run": false,
+ "cards": [
+  {
+   "hash": "a0a0c82d00b7f794",
+   "source_id": "flatfox",
+   "source": "Flatfox",
+   "kind": "portail",
+   "href": "https://flatfox.ch/fr/flat/rue-charles-humbert-1205-genf/86667068/",
+   "text": "Location 950 CHF Chambre individuelle 1 pièce 1205 Genf",
+   "pre": "out",
+   "weak": false
+  }
+ ]
+}
